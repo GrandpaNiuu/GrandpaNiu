@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T23:36:40.425672Z",
+  "generated_at": "2026-12-08T05:24:05.131985Z",
   "algorithm": "sha256",
   "count": 418,
   "files": [
@@ -16,7 +16,7 @@
     {
       "path": "Release/Module.sgmodule",
       "size": 2911239,
-      "sha256": "12942fbe0e0e01dcb11ea90b0812c3f1f46ef8c1323942ba144f811c7d14df2f"
+      "sha256": "b66a997468d77c92ace1e87ecb188e17608647ef3bac15a8e4836f3af19af325"
     },
     {
       "path": "Release/Modules/123-net-work-disk.sgmodule",
@@ -2011,7 +2011,7 @@
     {
       "path": "Release/Ronghemokuai.sgmodule",
       "size": 2911239,
-      "sha256": "12942fbe0e0e01dcb11ea90b0812c3f1f46ef8c1323942ba144f811c7d14df2f"
+      "sha256": "b66a997468d77c92ace1e87ecb188e17608647ef3bac15a8e4836f3af19af325"
     },
     {
       "path": "Release/Rules.conf",
@@ -2026,7 +2026,7 @@
     {
       "path": "Release/Stable/Module.sgmodule",
       "size": 2911239,
-      "sha256": "12942fbe0e0e01dcb11ea90b0812c3f1f46ef8c1323942ba144f811c7d14df2f"
+      "sha256": "b66a997468d77c92ace1e87ecb188e17608647ef3bac15a8e4836f3af19af325"
     },
     {
       "path": "Release/Stable/README.md",
@@ -2036,7 +2036,7 @@
     {
       "path": "Release/Stable/Ronghemokuai.sgmodule",
       "size": 2911239,
-      "sha256": "12942fbe0e0e01dcb11ea90b0812c3f1f46ef8c1323942ba144f811c7d14df2f"
+      "sha256": "b66a997468d77c92ace1e87ecb188e17608647ef3bac15a8e4836f3af19af325"
     },
     {
       "path": "Release/Stable/Rules.conf",
