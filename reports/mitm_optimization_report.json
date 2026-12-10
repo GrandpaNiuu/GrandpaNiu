@@ -28792,7 +28792,7 @@
     },
     {
       "action": "https://raw.githubusercontent.com/Keywos/rule/main/script/wy/js/wyres.js",
-      "expression": "(?:^https?:\\/\\/(ipv4|interface\\d?)\\.music\\.163\\.com\\/e?api\\/(batch|v\\d\\/resource\\/comment\\/floor\\/get)|^https?:\\/\\/(ipv4|interface\\d?)\\.music\\.163\\.com\\/e?api\\/link\\/page\\/discovery\\/resource\\/show|^https?:\\/\\/(ipv4|interface\\d?)\\.music\\.163\\.com\\/e?api\\/link\\/position\\/show\\/resource|^https?:\\/\\/(ipv4|interface\\d?)\\.music\\.163\\.com\\/e?api\\/user\\/follow\\/users\\/mixed\\/get)",
+      "expression": "(?:^https?:\\/\\/(ipv4|interface\\d?)\\.music\\.163\\.com\\/e?api\\/link\\/page\\/discovery\\/resource\\/show|^https?:\\/\\/(ipv4|interface\\d?)\\.music\\.163\\.com\\/e?api\\/link\\/position\\/show\\/resource|^https?:\\/\\/(ipv4|interface\\d?)\\.music\\.163\\.com\\/e?api\\/user\\/follow\\/users\\/mixed\\/get)",
       "host_constraints": [],
       "name": "app.netease-music.1_merged",
       "opaque": true,
@@ -34837,7 +34837,7 @@
     "spclient.wg.spotify.com",
     "youtubei.googleapis.com"
   ],
-  "generated_at": "2026-12-10T14:25:27.800561+08:00",
+  "generated_at": "2026-12-10T14:27:37.934003+08:00",
   "host_entries": [
     {
       "normalized": "api.zhihu.com",
@@ -43514,7 +43514,7 @@
   "mode": "equivalent",
   "non_mitm_fingerprint": {
     "line_count": 2764,
-    "sha256": "5642e270ab1245d1c53a2e9422ca9e41e35a3e78d07b3420b73b9faa9f19b679"
+    "sha256": "a86fdf75f6a5cfe49ba1683b8e22bbf05bacd8335ab290b19a8eb88d1336e775"
   },
   "normalized_hostname_token_count": 1192,
   "opaque_retained_count": 169,

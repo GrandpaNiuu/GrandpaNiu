@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T06:25:21.911127Z",
+  "generated_at": "2026-12-10T06:27:39.217625Z",
   "algorithm": "sha256",
   "count": 418,
   "files": [
@@ -15,8 +15,8 @@
     },
     {
       "path": "Release/Module.sgmodule",
-      "size": 2911239,
-      "sha256": "3a2234735ab07aa9c9c4282ab8b654d1a9f23c88597c93b81b04e981a8847ffa"
+      "size": 2911139,
+      "sha256": "d312a809ab5f309366410cbe7dc270cf13fcdcb0bd702196ddea5bf02b9c73a6"
     },
     {
       "path": "Release/Modules/123-net-work-disk.sgmodule",
@@ -1270,8 +1270,8 @@
     },
     {
       "path": "Release/Modules/netease-music.sgmodule",
-      "size": 4366,
-      "sha256": "e202ce37fe6b52a836d4c78382df0e50d8f62ab0fe72ead14826f0d61d38696a"
+      "size": 4079,
+      "sha256": "9ddd528b15973b38bf57bb3df474740b52084b6a9082aa2b043f3fc9b572f934"
     },
     {
       "path": "Release/Modules/netease-news.sgmodule",
@@ -2010,8 +2010,8 @@
     },
     {
       "path": "Release/Ronghemokuai.sgmodule",
-      "size": 2911239,
-      "sha256": "3a2234735ab07aa9c9c4282ab8b654d1a9f23c88597c93b81b04e981a8847ffa"
+      "size": 2911139,
+      "sha256": "d312a809ab5f309366410cbe7dc270cf13fcdcb0bd702196ddea5bf02b9c73a6"
     },
     {
       "path": "Release/Rules.conf",
@@ -2025,8 +2025,8 @@
     },
     {
       "path": "Release/Stable/Module.sgmodule",
-      "size": 2911239,
-      "sha256": "3a2234735ab07aa9c9c4282ab8b654d1a9f23c88597c93b81b04e981a8847ffa"
+      "size": 2911139,
+      "sha256": "d312a809ab5f309366410cbe7dc270cf13fcdcb0bd702196ddea5bf02b9c73a6"
     },
     {
       "path": "Release/Stable/README.md",
@@ -2035,8 +2035,8 @@
     },
     {
       "path": "Release/Stable/Ronghemokuai.sgmodule",
-      "size": 2911239,
-      "sha256": "3a2234735ab07aa9c9c4282ab8b654d1a9f23c88597c93b81b04e981a8847ffa"
+      "size": 2911139,
+      "sha256": "d312a809ab5f309366410cbe7dc270cf13fcdcb0bd702196ddea5bf02b9c73a6"
     },
     {
       "path": "Release/Stable/Rules.conf",
@@ -2056,7 +2056,7 @@
     {
       "path": "Web/catalog.md",
       "size": 102975,
-      "sha256": "1b83b18cf0aec7dd51afeeb3a919d6c1460246e29a9dbcf850b26af2d3d61b41"
+      "sha256": "c3fe63e8a2d5bfc50a4cfc77cc81188b67b9854956548804086c55457946eb2f"
     },
     {
       "path": "Web/index.html",
@@ -2066,7 +2066,7 @@
     {
       "path": "Web/modules.html",
       "size": 401464,
-      "sha256": "5cb376491a3f78c70b8e6c67237c04192a6bc4f08adb46610dcf24d88c3331bd"
+      "sha256": "62c38c2f39fd55a9f6dce37f86fbb21db396b405b34786c7fba960bacd6aef99"
     },
     {
       "path": "Web/registry.md",
@@ -2076,7 +2076,7 @@
     {
       "path": "Web/release-links.json",
       "size": 147244,
-      "sha256": "1653bf613895069227ff5edcb5557bf23a2ba39395dbe8ddff5c659872dd8b95"
+      "sha256": "008e93f6dbdc902dafcf7f262b960d1282b21256d970d31fff7d97bf6a4c292c"
     },
     {
       "path": "Web/remotes.md",

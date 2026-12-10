@@ -16,7 +16,7 @@ Capability is derived from static sections and does not certify runtime effectiv
 | GrandpaNiu Pinduoduo | `pinduoduo.sgmodule` | `Rewrite/Sources/Apps/pinduoduo.conf` | deep | Rule:17, Body Rewrite:16, Map Local:19, MITM:1 |
 | GrandpaNiu JD | `jd.sgmodule` | `Rewrite/Sources/Apps/jd.conf` | deep | Rule:1, Body Rewrite:3, Map Local:1, Script:1, MITM:1 |
 | GrandpaNiu Taobao | `taobao.sgmodule` | `Rewrite/Sources/Apps/taobao.conf` | deep | Rule:5, Map Local:11, Script:2, MITM:1 |
-| GrandpaNiu Netease Music | `netease-music.sgmodule` | `Rewrite/Sources/Apps/netease-music.conf` | deep | Rule:3, Map Local:6, Script:7, MITM:1 |
+| GrandpaNiu Netease Music | `netease-music.sgmodule` | `Rewrite/Sources/Apps/netease-music.conf` | deep | Rule:3, Map Local:6, Script:6, MITM:1 |
 | GrandpaNiu MGTV | `mgtv.sgmodule` | `Rewrite/Sources/Apps/mgtv.conf` | deep | Rule:13, Body Rewrite:23, Map Local:7, MITM:1 |
 | GrandpaNiu Huya | `huya.sgmodule` | `Rewrite/Sources/Apps/huya.conf` | rule | Rule:6, MITM:1 |
 | GrandpaNiu Yiche | `yiche.sgmodule` | `Rewrite/Sources/Apps/yiche.conf` | rule | Rule:3, MITM:1 |
