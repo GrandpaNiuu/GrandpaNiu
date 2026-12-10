@@ -1,6 +1,6 @@
 # Profile Validation Report
 
-Generated: 2026-12-09 10:26:46 +0800
+Generated: 2026-12-10 14:25:28 +0800
 
 This script validates the single public Fusion profile only.
 
