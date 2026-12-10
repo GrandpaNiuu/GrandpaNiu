@@ -7,7 +7,7 @@
 
 ## Summary
 
-- generated_at: `2026-12-10T14:27:37.934003+08:00`
+- generated_at: `2026-12-10T14:43:20.798195+08:00`
 - mode: `equivalent`
 - baseline hostname tokens: `2054`
 - baseline unique hostname tokens: `1237`
