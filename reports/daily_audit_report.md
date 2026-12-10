@@ -1,6 +1,6 @@
 # Daily Invalid Rule Audit Report
 
-- 日期：2026-12-09
+- 日期：2026-12-10
 - 模块总行数：2780
 - 扫描到的外部链接数量：57
 - 正常链接数量：56
@@ -15,7 +15,7 @@
 本阶段只审计生成产物，不直接修改模块；源文件修复由 audit_repair_invalid_sources.py 在构建前完成。
 
 ## 连续失败 2 天的链接
-- 无
+- `https://raw.githubusercontent.com/Keywos/rule/main/script/wy/js/wyres.js`
 
 ## 连续失败 3 天及以上的链接
 - 无
