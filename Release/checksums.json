@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T08:11:25.315085Z",
+  "generated_at": "2026-12-11T08:14:47.036520Z",
   "algorithm": "sha256",
   "count": 418,
   "files": [
@@ -1270,8 +1270,8 @@
     },
     {
       "path": "Release/Modules/netease-music.sgmodule",
-      "size": 4079,
-      "sha256": "9ddd528b15973b38bf57bb3df474740b52084b6a9082aa2b043f3fc9b572f934"
+      "size": 3746,
+      "sha256": "a662f763dfeecda757c763de220a24269dd9c1ea8c40a816df27affa0254d530"
     },
     {
       "path": "Release/Modules/netease-news.sgmodule",
@@ -2056,7 +2056,7 @@
     {
       "path": "Web/catalog.md",
       "size": 102975,
-      "sha256": "c3fe63e8a2d5bfc50a4cfc77cc81188b67b9854956548804086c55457946eb2f"
+      "sha256": "2c07e2319aa0287d78b46705874dc7c0a6fb25aac2f3a1bfed09a9c7170eadf6"
     },
     {
       "path": "Web/index.html",
@@ -2066,7 +2066,7 @@
     {
       "path": "Web/modules.html",
       "size": 401464,
-      "sha256": "62c38c2f39fd55a9f6dce37f86fbb21db396b405b34786c7fba960bacd6aef99"
+      "sha256": "99200dfcc29eade15d3767c57f26eec7c672749ee96da2216baa11ad3979589b"
     },
     {
       "path": "Web/registry.md",
@@ -2076,7 +2076,7 @@
     {
       "path": "Web/release-links.json",
       "size": 147244,
-      "sha256": "008e93f6dbdc902dafcf7f262b960d1282b21256d970d31fff7d97bf6a4c292c"
+      "sha256": "0f275e52f7ff643ded2886c48e72a8a24ab4866a22c649d5fe686fc418e197c1"
     },
     {
       "path": "Web/remotes.md",

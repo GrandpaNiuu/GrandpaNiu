@@ -139,7 +139,7 @@
       "file": "Release/Modules/netease-music.sgmodule",
       "source": "Rewrite/Sources/Apps/netease-music.conf",
       "capability": "deep",
-      "sections": "Rule:3, Map Local:6, Script:6, MITM:1",
+      "sections": "Rule:3, Map Local:6, Script:5, MITM:1",
       "raw_url": "https://raw.githubusercontent.com/GrandpaNiuu/GrandpaNiu/main/Release/Modules/netease-music.sgmodule"
     },
     {
