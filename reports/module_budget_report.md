@@ -1,6 +1,6 @@
 # Fusion Module Complexity Budget
 
-- Generated at: `2026-12-13T06:38:48.209663Z`
+- Generated at: `2026-12-13T06:48:48.741805Z`
 - Status: `passed`
 - Scope: generated Fusion complexity only; this validator does not rewrite module content.
 - Module bytes: `2911139` / `3500000`
