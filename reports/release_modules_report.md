@@ -127,7 +127,7 @@
 - Capability: deep
 - Rule: 3
 - Map Local: 6
-- Script: 2
+- Script: 1
 - MITM: 1
 
 ## GrandpaNiu MGTV
