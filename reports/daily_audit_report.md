@@ -1,10 +1,10 @@
 # Daily Invalid Rule Audit Report
 
-- 日期：2026-12-16
-- 模块总行数：2780
-- 扫描到的外部链接数量：57
+- 日期：2026-12-17
+- 模块总行数：2779
+- 扫描到的外部链接数量：56
 - 正常链接数量：56
-- 当天失败链接数量：1
+- 当天失败链接数量：0
 - [Rule] 存在：yes
 - [Script] 存在：yes
 - [MITM] 存在：yes
@@ -18,7 +18,7 @@
 - 无
 
 ## 连续失败 3 天及以上的链接
-- `https://raw.githubusercontent.com/Keywos/rule/main/script/wy/js/wyres.js`
+- 无
 
 ## 本阶段直接注释的链接（应始终为空）
 - 无
@@ -30,10 +30,10 @@
 - 无
 
 ## 需要人工确认的链接
-- `https://raw.githubusercontent.com/Keywos/rule/main/script/wy/js/wyres.js`
+- 无
 
 ## 当天失败明细
-- `https://raw.githubusercontent.com/Keywos/rule/main/script/wy/js/wyres.js (HTTP 404 NOT_FOUND)`
+- 无
 
 ## 不执行删除的说明
 - 最终模块是生成产物，本脚本不会直接注释、替换或删除其中的行。
