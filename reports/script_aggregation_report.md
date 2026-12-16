@@ -1,11 +1,11 @@
 # Script Aggregation Report
 
-- generated: 2026-12-16T07:46:09Z
+- generated: 2026-12-16T07:48:10Z
 - enabled: True
-- input script entries: 231
-- output script entries: 181
-- unique script-path before: 92
-- unique script-path after: 41
+- input script entries: 230
+- output script entries: 180
+- unique script-path before: 91
+- unique script-path after: 40
 - bundled entries: 52
 - bundled upstream sources: 52
 - bundle chunks: 2
@@ -73,7 +73,7 @@
 - `https://kelee.one/Resource/JavaScript/Amap/Amap_remove_ads.js`: HTTP Error 404: Not Found
 
 ## Preserved Reasons
-- preserved: binary body: 2
+- preserved: binary body: 1
 - preserved: no response body: 4
 - preserved: not http-response: 5
 - preserved: protected app or account/payment token: 16

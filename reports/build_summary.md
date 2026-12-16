@@ -1,13 +1,13 @@
 # Build Summary
 
-- Generated at: `2026-12-16T07:46:04.764671Z`
+- Generated at: `2026-12-16T07:48:12.844503Z`
 - Main module: `Release/Ronghemokuai.sgmodule`
-- Main module size: `2910945` bytes
+- Main module size: `2910665` bytes
 - Release modules: `398`
 - Checksum entries: `418`
-- Semantic SHA-256: `7095a6e3af5f66dcf5724622b9a916a3a65aeca74f92df01e45cc754e182f99e`
-- Change classification: `metadata-only`
-- Comparison baseline: `HEAD` commit `a9090f76fe97d08c4e29464c45cccc036fbd06c4` / module blob `3e216e154ef1fe2097c64ca53e9d3d30fb3fb942`
+- Semantic SHA-256: `222303dcc59af444918aa2a24e59022ea3b274097daa6419841d9316d828daeb`
+- Change classification: `module-semantic-changed`
+- Comparison baseline: `HEAD` commit `fa77ef886c29813b8ffbcdb90d2db39039f3ea9f` / module blob `6265913f055f2a3fcd159cc3222535049c16a052`
 
 ## Section counts
 
@@ -18,13 +18,13 @@
 | `MITM` | 1 |
 | `Map Local` | 37 |
 | `Rule` | 1196 |
-| `Script` | 45 |
+| `Script` | 44 |
 | `URL Rewrite` | 40 |
 
 ## Semantic change
 
-- Classification: `metadata-only`
-- Changed sections: `none`
+- Classification: `module-semantic-changed`
+- Changed sections: `Script`
 - Stable metadata changed: `False`
 - Volatile date text in `#!desc` is excluded from the semantic fingerprint.
 - Boundary: this fingerprint covers module configuration text, not runtime behavior or remote content changing behind an unchanged URL.

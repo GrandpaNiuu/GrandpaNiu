@@ -2,11 +2,11 @@
   "status": "passed",
   "errors": [],
   "module": {
-    "bytes": 2910945,
+    "bytes": 2910665,
     "max_bytes": 3500000,
-    "lines": 2780,
+    "lines": 2779,
     "max_lines": 3300,
-    "active_lines": 2772,
+    "active_lines": 2771,
     "max_default_line_chars": 50000
   },
   "section_counts": {
@@ -16,7 +16,7 @@
     "Map Local": 37,
     "Meta": 7,
     "Rule": 1196,
-    "Script": 45,
+    "Script": 44,
     "URL Rewrite": 40
   },
   "section_budgets": {
@@ -74,7 +74,7 @@
       "exception_id": null
     },
     {
-      "line": 2780,
+      "line": 2779,
       "section": "MITM",
       "chars": 22504,
       "sha256": "0fcd7bc5ee77983f9104004166c820a2e0f41c8f45796ec0d9ad9a72713427c5",
@@ -143,7 +143,7 @@
       "reason": "Existing auto-synced Xiaojukeji Charge JavaScript payload; preserve until an equivalent Shadowrocket resource form is proven."
     }
   ],
-  "generated_at": "2026-12-16T07:46:13.195659Z",
+  "generated_at": "2026-12-16T07:48:12.923108Z",
   "module_path": "Release/Ronghemokuai.sgmodule",
   "config_path": "Rewrite/Generator/module-budgets.json"
 }
