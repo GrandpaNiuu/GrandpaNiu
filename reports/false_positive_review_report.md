@@ -1,6 +1,6 @@
 # 误伤复核队列报告
 
-- 生成时间：2026-12-16 15:46:16 +0800
+- 生成时间：2026-12-17 07:14:38 +0800
 - 风险台账条目：2981
 - high：73
 - medium：2908
@@ -230,10 +230,10 @@
 | MITM | medium | 视频 / 音乐播放链路 | Rewrite/Sources/Apps/mgtv.conf:64 | final-exact | mobile-thor.api.mgtv.com | 命中敏感链路关键词 |
 | MITM | medium | 视频 / 音乐播放链路 | Rewrite/Sources/Apps/mgtv.conf:64 | final-exact | mobile.api.mgtv.com | 命中敏感链路关键词 |
 | MITM | medium | 视频 / 音乐播放链路 | Rewrite/Sources/Apps/mgtv.conf:64 | final-exact | mobileso.bz.mgtv.com | 命中敏感链路关键词 |
-| MITM | medium | 视频 / 音乐播放链路 | Rewrite/Sources/Apps/netease-music.conf:77 | final-exact | interface.music.163.com | 命中敏感链路关键词 |
-| MITM | medium | 视频 / 音乐播放链路 | Rewrite/Sources/Apps/netease-music.conf:77 | final-exact | interface3.music.163.com | 命中敏感链路关键词 |
-| MITM | medium | 视频 / 音乐播放链路 | Rewrite/Sources/Apps/netease-music.conf:77 | final-exact | interface9.music.163.com | 命中敏感链路关键词 |
-| MITM | medium | 视频 / 音乐播放链路 | Rewrite/Sources/Apps/netease-music.conf:77 | final-exact | ipv4.music.163.com | 命中敏感链路关键词 |
+| MITM | medium | 视频 / 音乐播放链路 | Rewrite/Sources/Apps/netease-music.conf:79 | final-exact | interface.music.163.com | 命中敏感链路关键词 |
+| MITM | medium | 视频 / 音乐播放链路 | Rewrite/Sources/Apps/netease-music.conf:79 | final-exact | interface3.music.163.com | 命中敏感链路关键词 |
+| MITM | medium | 视频 / 音乐播放链路 | Rewrite/Sources/Apps/netease-music.conf:79 | final-exact | interface9.music.163.com | 命中敏感链路关键词 |
+| MITM | medium | 视频 / 音乐播放链路 | Rewrite/Sources/Apps/netease-music.conf:79 | final-exact | ipv4.music.163.com | 命中敏感链路关键词 |
 | MITM | medium | 视频 / 音乐播放链路 | Rewrite/Sources/Apps/netease-news.conf:29 | final-exact | interface.music.163.com | 命中敏感链路关键词 |
 | MITM | medium | 视频 / 音乐播放链路 | Rewrite/Sources/Apps/netease-news.conf:29 | final-exact | interface3?.music.163.com | 命中敏感链路关键词 |
 | MITM | medium | 视频 / 音乐播放链路 | Rewrite/Sources/Apps/spotify.conf:17 | final-exact | spclient.wg.spotify.com | 命中敏感链路关键词 |

@@ -1,6 +1,6 @@
 # Rule Overlap Report
 
-- Generated at: 2026-12-16 15:46:13 +0800
+- Generated at: 2026-12-17 07:14:36 +0800
 - Rule files: 19
 - Active source rules: 3407
 - Unique source rules: 2039
