@@ -1,10 +1,10 @@
 {
   "https://raw.githubusercontent.com/Keywos/rule/main/script/wy/js/wyres.js": {
-    "fail_count": 7,
+    "fail_count": 8,
     "first_seen": "2026-12-09",
     "last_error": "HTTP 404 NOT_FOUND",
-    "last_seen": "2026-12-15",
-    "line_preview": "app.netease-music.1_merged = type=http-response,pattern=(?:^https?:\\/\\/(ipv4|interface\\d?)\\.music\\.163\\.com\\/e?api\\/link\\/position\\/show\\/resource|^https?:\\/\\/(ipv4|interface\\d?)\\.music\\.163\\.com\\/e?api\\/user\\/follow\\/users\\/mixed\\/get),req",
+    "last_seen": "2026-12-16",
+    "line_preview": "app.netease-music.1 = type=http-response,pattern=^https?:\\/\\/(ipv4|interface\\d?)\\.music\\.163\\.com\\/e?api\\/user\\/follow\\/users\\/mixed\\/get,requires-body=1,max-size=0,timeout=20,binary-body-mode=1,script-path=https://raw.githubusercontent.com",
     "section": "Script"
   }
 }
