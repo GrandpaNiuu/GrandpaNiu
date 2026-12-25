@@ -1,6 +1,6 @@
 # Script Aggregation Report
 
-- generated: 2026-12-24T21:55:16Z
+- generated: 2026-12-25T21:32:43Z
 - enabled: True
 - input script entries: 230
 - output script entries: 180
@@ -70,7 +70,7 @@
 - None
 
 ## Cache Fallbacks
-- `https://kelee.one/Resource/JavaScript/Amap/Amap_remove_ads.js`: HTTP Error 404: Not Found
+- None
 
 ## Preserved Reasons
 - preserved: binary body: 1
