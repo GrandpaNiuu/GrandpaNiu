@@ -1,22 +1,22 @@
 # Workflow Health Report
 
-- Generated at: 2026-12-26 05:32:48 +0800
+- Generated at: 2026-12-27 04:23:23 +0800
 - Repository: `GrandpaNiuu/GrandpaNiu`
 - Workflows checked: 11
 
 | Workflow | File | Purpose | Triggers | Latest run | Status | Conclusion | Run URL | Advice |
 |---|---|---|---|---|---|---|---|---|
 | Module Factory Build | `.github/workflows/module-factory-build.yml` | Build Release and sync Root | manual / push | 2026-10-18T21:30:34Z | completed | success | [open](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/39168147515) | passed |
-| Daily Module Update | `.github/workflows/daily-module-update.yml` | Daily module date, build, report and validation | manual / schedule | 2026-12-25T21:31:57Z | in_progress | pending | [open](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/51851013813) | Run is not completed; check again after it finishes |
-| Daily invalid rule audit and safe repair | `.github/workflows/daily-audit-and-repair.yml` | Report-only generated module integrity audit | manual / schedule | 2026-12-24T21:29:41Z | completed | success | [open](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/51670287123) | passed |
-| Daily invalid source audit and repair | `.github/workflows/daily-invalid-source-repair.yml` | Daily invalid source audit and repair | manual / schedule | 2026-12-24T21:37:39Z | completed | success | [open](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/51671418159) | passed |
-| Scheduled Module Factory Update | `.github/workflows/scheduled-module-update.yml` | Scheduled module factory build and publish | manual / schedule | 2026-12-24T21:54:37Z | completed | success | [open](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/51673738868) | passed |
-| Upstream app module sync | `.github/workflows/upstream-app-module-sync.yml` | Sync upstream app modules and validate build | manual / schedule | 2026-12-24T22:02:06Z | completed | failure | [open](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/51674760742) | open the run log and fix the failed step |
-| Upstream candidate collect | `.github/workflows/upstream-collect.yml` | Collect trusted upstream candidates | manual / schedule | 2026-12-24T21:39:17Z | completed | success | [open](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/51671639646) | passed |
-| Daily schedule watchdog | `.github/workflows/daily-schedule-watchdog.yml` | Recover the daily module refresh if GitHub drops a scheduled run | manual / schedule | 2026-12-25T00:28:45Z | completed | failure | [open](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/51694121990) | open the run log and fix the failed step |
+| Daily Module Update | `.github/workflows/daily-module-update.yml` | Daily module date, build, report and validation | manual / schedule | 2026-12-26T20:22:19Z | in_progress | pending | [open](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/52003526370) | Run is not completed; check again after it finishes |
+| Daily invalid rule audit and safe repair | `.github/workflows/daily-audit-and-repair.yml` | Report-only generated module integrity audit | manual / schedule | 2026-12-25T21:34:53Z | completed | success | [open](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/51851356391) | passed |
+| Daily invalid source audit and repair | `.github/workflows/daily-invalid-source-repair.yml` | Daily invalid source audit and repair | manual / schedule | 2026-12-25T21:38:59Z | completed | success | [open](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/51851834929) | passed |
+| Scheduled Module Factory Update | `.github/workflows/scheduled-module-update.yml` | Scheduled module factory build and publish | manual / schedule | 2026-12-25T21:54:10Z | completed | success | [open](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/51853563691) | passed |
+| Upstream app module sync | `.github/workflows/upstream-app-module-sync.yml` | Sync upstream app modules and validate build | manual / schedule | 2026-12-25T21:58:42Z | completed | failure | [open](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/51854064647) | open the run log and fix the failed step |
+| Upstream candidate collect | `.github/workflows/upstream-collect.yml` | Collect trusted upstream candidates | manual / schedule | 2026-12-25T21:39:51Z | completed | success | [open](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/51851930312) | passed |
+| Daily schedule watchdog | `.github/workflows/daily-schedule-watchdog.yml` | Recover the daily module refresh if GitHub drops a scheduled run | manual / schedule | 2026-12-26T00:21:01Z | completed | failure | [open](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/51870084534) | open the run log and fix the failed step |
 | Repository Health Check | `.github/workflows/repository-health.yml` | Repository governance health check | manual / schedule | 2026-12-20T20:40:38Z | completed | success | [open](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/50677234141) | passed |
-| Deploy GitHub Pages | `.github/workflows/pages-deploy.yml` | Publish the static Pages artifact with serialized deploy retries | manual / workflow_run | 2026-12-25T00:29:36Z | completed | success | [open](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/51694231058) | passed |
-| Workflow failure issue | `.github/workflows/workflow-failure-issue.yml` | Create or update issues for failed Actions | workflow_run | 2026-12-25T00:29:51Z | completed | success | [open](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/51694260882) | passed |
+| Deploy GitHub Pages | `.github/workflows/pages-deploy.yml` | Publish the static Pages artifact with serialized deploy retries | manual / workflow_run | 2026-12-26T00:21:43Z | completed | success | [open](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/51870164659) | passed |
+| Workflow failure issue | `.github/workflows/workflow-failure-issue.yml` | Create or update issues for failed Actions | workflow_run | 2026-12-26T00:21:55Z | completed | success | [open](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/51870186251) | passed |
 
 ## Notes
 
