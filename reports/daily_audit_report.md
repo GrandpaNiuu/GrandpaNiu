@@ -1,10 +1,10 @@
 # Daily Invalid Rule Audit Report
 
-- 日期：2026-12-26
+- 日期：2026-12-27
 - 模块总行数：2779
 - 扫描到的外部链接数量：56
-- 正常链接数量：56
-- 当天失败链接数量：0
+- 正常链接数量：48
+- 当天失败链接数量：8
 - [Rule] 存在：yes
 - [Script] 存在：yes
 - [MITM] 存在：yes
@@ -27,13 +27,22 @@
 - 无
 
 ## 受保护但失败的链接
-- 无
+- `https://raw.githubusercontent.com/Maasea/sgmodule/master/Script/Youtube/youtube.response.js - PROTECTED_FAILED_NEEDS_MANUAL_CONFIRMATION`
+- `https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/yunda.js - PROTECTED_FAILED_NEEDS_MANUAL_CONFIRMATION`
+- `https://raw.githubusercontent.com/app2smile/rules/master/js/vgtime.js - PROTECTED_FAILED_NEEDS_MANUAL_CONFIRMATION`
 
 ## 需要人工确认的链接
 - 无
 
 ## 当天失败明细
-- 无
+- `https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblocksurge.list (HTTP 503 HTTP 503)`
+- `https://raw.githubusercontent.com/Maasea/sgmodule/master/Script/Youtube/youtube.response.js (HTTP 503 HTTP 503)`
+- `https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/yunda.js (HTTP 503 HTTP 503)`
+- `https://raw.githubusercontent.com/GrandpaNiuu/GrandpaNiu/main/Scripts/zhihu-enhance.js (HTTP 503 HTTP 503)`
+- `https://raw.githubusercontent.com/kokoryh/Sparkle/refs/heads/master/dist/bilibili.protobuf.request.js (HTTP 503 HTTP 503)`
+- `https://raw.githubusercontent.com/kokoryh/Sparkle/refs/heads/master/dist/bilibili.json.js (HTTP 503 HTTP 503)`
+- `https://raw.githubusercontent.com/kokoryh/Sparkle/refs/heads/master/dist/bilibili.protobuf.response.js (HTTP 503 HTTP 503)`
+- `https://raw.githubusercontent.com/app2smile/rules/master/js/vgtime.js (HTTP 503 HTTP 503)`
 
 ## 不执行删除的说明
 - 最终模块是生成产物，本脚本不会直接注释、替换或删除其中的行。

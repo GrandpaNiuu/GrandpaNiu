@@ -1,1 +1,66 @@
-{}
+{
+  "https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblocksurge.list": {
+    "fail_count": 1,
+    "first_seen": "2026-12-27",
+    "last_error": "HTTP 503 HTTP 503",
+    "last_seen": "2026-12-27",
+    "line_preview": "DOMAIN-SET,https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblocksurge.list,REJECT",
+    "section": "Rule"
+  },
+  "https://raw.githubusercontent.com/GrandpaNiuu/GrandpaNiu/main/Scripts/zhihu-enhance.js": {
+    "fail_count": 1,
+    "first_seen": "2026-12-27",
+    "last_error": "HTTP 503 HTTP 503",
+    "last_seen": "2026-12-27",
+    "line_preview": "zhihu-enhance = type=http-response,pattern=^https?:\\/\\/api\\.zhihu\\.com\\/(topstory|moments|feed|notifications|v\\d+\\/questions\\/\\d+\\/(feeds|answers)|questions\\/\\d+\\/(feeds|answers)|search\\/top_search|search\\/recommend_query|commercial|market|",
+    "section": "Script"
+  },
+  "https://raw.githubusercontent.com/Maasea/sgmodule/master/Script/Youtube/youtube.response.js": {
+    "fail_count": 1,
+    "first_seen": "2026-12-27",
+    "last_error": "HTTP 503 HTTP 503",
+    "last_seen": "2026-12-27",
+    "line_preview": "youtube.response = type=http-response,pattern=^https:\\/\\/youtubei\\.googleapis\\.com\\/(youtubei\\/v1\\/(browse|next|player|search|reel\\/reel_watch_sequence|guide|account\\/get_setting|get_watch))(\\?(.*))?$,requires-body=1,max-size=-1,binary-body",
+    "section": "Script"
+  },
+  "https://raw.githubusercontent.com/app2smile/rules/master/js/vgtime.js": {
+    "fail_count": 1,
+    "first_seen": "2026-12-27",
+    "last_error": "HTTP 503 HTTP 503",
+    "last_seen": "2026-12-27",
+    "line_preview": "app.vgtime.1 = type=http-response,pattern=^http:\\/\\/app02\\.vgtime\\.com:8080\\/vgtime-app\\/api\\/v2\\/init\\/ad\\.json,requires-body=1,max-size=0,script-path=https://raw.githubusercontent.com/app2smile/rules/master/js/vgtime.js",
+    "section": "Script"
+  },
+  "https://raw.githubusercontent.com/kokoryh/Sparkle/refs/heads/master/dist/bilibili.json.js": {
+    "fail_count": 1,
+    "first_seen": "2026-12-27",
+    "last_error": "HTTP 503 HTTP 503",
+    "last_seen": "2026-12-27",
+    "line_preview": "bilibili.json = type=http-response,pattern=^https:\\/\\/app\\.bilibili\\.com\\/x\\/(?:resource\\/show\\/tab\\/v2|v2\\/(?:splash\\/(?:list|show|event\\/list2)|feed\\/index(?:\\/story)?|account\\/(?:mine(?:\\/ipad)?|myinfo)))\\?,argument=\"{\"showCreatorHub\":{{",
+    "section": "Script"
+  },
+  "https://raw.githubusercontent.com/kokoryh/Sparkle/refs/heads/master/dist/bilibili.protobuf.request.js": {
+    "fail_count": 1,
+    "first_seen": "2026-12-27",
+    "last_error": "HTTP 503 HTTP 503",
+    "last_seen": "2026-12-27",
+    "line_preview": "{{{优化评论区加载}}} = type=http-request,pattern=^https:\\/\\/(?:grpc\\.biliapi\\.net|app\\.bilibili\\.com)\\/bilibili\\.(?:app\\.viewunite\\.v1\\.View\\/View|main\\.community\\.reply\\.v1\\.Reply\\/MainList)$,argument=\"{\"purifyComment\":{{{过滤置顶评论广告}}},\"logLevel\":\"",
+    "section": "Script"
+  },
+  "https://raw.githubusercontent.com/kokoryh/Sparkle/refs/heads/master/dist/bilibili.protobuf.response.js": {
+    "fail_count": 1,
+    "first_seen": "2026-12-27",
+    "last_error": "HTTP 503 HTTP 503",
+    "last_seen": "2026-12-27",
+    "line_preview": "bilibili.protobuf.response = type=http-response,pattern=^https:\\/\\/(?:grpc\\.biliapi\\.net|app\\.bilibili\\.com)\\/bilibili\\.(?:app\\.(?:show\\.v1\\.Popular\\/Index|dynamic\\.v2\\.Dynamic\\/DynAll|view(?:unite)?\\.v1\\.View\\/(?:View|ViewProgress|RelatesF",
+    "section": "Script"
+  },
+  "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/yunda.js": {
+    "fail_count": 1,
+    "first_seen": "2026-12-27",
+    "last_error": "HTTP 503 HTTP 503",
+    "last_seen": "2026-12-27",
+    "line_preview": "cmp_allad_080_yunda = type=http-request,pattern=^https?:\\/\\/mbpxapi\\.yundasys\\.com(:\\d+)?\\/gateway\\/interface,requires-body=1,max-size=0,script-path=https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/yunda.js,script-",
+    "section": "Script"
+  }
+}
