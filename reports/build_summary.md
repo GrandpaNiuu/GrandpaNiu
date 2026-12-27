@@ -1,13 +1,13 @@
 # Build Summary
 
-- Generated at: `2026-12-27T20:58:24.256233Z`
+- Generated at: `2026-12-27T21:20:49.092646Z`
 - Main module: `Release/Ronghemokuai.sgmodule`
 - Main module size: `2910665` bytes
 - Release modules: `398`
 - Checksum entries: `418`
 - Semantic SHA-256: `222303dcc59af444918aa2a24e59022ea3b274097daa6419841d9316d828daeb`
-- Change classification: `metadata-only`
-- Comparison baseline: `HEAD` commit `2ef7589d6b2e69ed0134988d81f76783e91dd1e2` / module blob `614ee99766fc7ae22f29cd4fd5ac62b186094c26`
+- Change classification: `unchanged`
+- Comparison baseline: `HEAD` commit `3fb98d2722e948b81d9cd5ddad0516d965e0ee74` / module blob `4ca8ec42fe4037a6689dfd77523927ea7ab3665a`
 
 ## Section counts
 
@@ -23,7 +23,7 @@
 
 ## Semantic change
 
-- Classification: `metadata-only`
+- Classification: `unchanged`
 - Changed sections: `none`
 - Stable metadata changed: `False`
 - Volatile date text in `#!desc` is excluded from the semantic fingerprint.
