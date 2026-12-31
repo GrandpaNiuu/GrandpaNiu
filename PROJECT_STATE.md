@@ -2,6 +2,12 @@
 
 Last updated: 2026-12-31 23:20 +08:00
 
+## 2027-01-01 Local-Source + YouTube Update Check
+
+- Checked the 7 local-only modules (huya, meituan, pcauto, qqnews, xiaopeng, yiche, zuoyebang; all last touched 2026-06-12/13, manifest `missing-upstream-source`) plus YouTube (sync-disabled, remote-script-level).
+- No maintained upstream exists for huya/pcauto/xiaopeng/yiche/zuoyebang (kelee hub catalog has none of them; local fragments are rule-only and still valid). Meituan has a third-party 美团外卖 module (xingjiu29) but that is a different app and a new admission decision, not a sync. QQ News script (app2smile) is alive but unchanged since 2022-11; remote-script interval already pulls it daily.
+- YouTube upstream Maasea updated 2026-07: response pattern now also covers `log_event|config` — synced into both `Rewrite/Sources/Apps/youtube.conf` and the identical duplicate in `Scripts/youtube.conf`. Upstream's new `youtube.request.js` was intentionally NOT adopted: it sends initplayback data to `init-stream.maasea.workers.dev` (third-party worker); the local Map Local oad stub is retained. The response script itself already auto-updates daily via script-update-interval, so July script fixes were already reaching users.
+
 ## 2027-01-01 Module Audit Cleanup
 
 - Count clarified: 399 files in `Rewrite/Sources/Apps` include `_TEMPLATE.conf`; manifest has 397 modules after cleanup (398 before), 390 sync-enabled, 7 local-only/disabled plus YouTube sync-disabled. The earlier 442 figure was local kelee hub discovery, not admitted modules.

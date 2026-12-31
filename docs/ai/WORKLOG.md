@@ -2398,3 +2398,31 @@ git diff --check
 - Risks: Netease script-based cleanup lost until upstream replaces dead script; crunchyroll body replace needs device confirmation.
 - Self-review: removal limited to conclusive no-op; duplicates and unadmitted hub apps watchlisted, not deleted on suspicion.
 - Next: scheduled sync confirms no reintroduction; audit 44 hub apps before admission.
+
+## 2027-01-01 - Local-Source Modules + YouTube Update Check
+
+### Task
+
+User asked whether the 7 local-source modules plus YouTube have updates; apply safe updates, sync upstream where it exists.
+
+### Starting State
+
+- Branch: detached at origin/main 6be3497 (worktree), clean.
+- huya/meituan/pcauto/xiaopeng/yiche/zuoyebang last touched 2026-06-12, qqnews 2026-06-13, youtube 2026-06-19. Manifest: 7x missing-upstream-source, youtube remote-script-only.
+
+### Findings And Changes
+
+- kelee hub catalog (list.json) contains none of huya/meituan/pcauto/xiaopeng/yiche/zuoyebang; fragments are rule-only, no dead script URLs. Kept as is.
+- qqnews remote script app2smile/rules qq-news.js alive (200), last upstream commit 2022-11-16; daily script-update-interval already covers it.
+- meituan: xingjiu29/Meituan-Waimai exists but targets 美团外卖, script-heavy; new admission decision, not applied.
+- youtube: Maasea module/script updated 2026-07-12/19. Synced response pattern `log_event|config` into Apps/youtube.conf and Scripts/youtube.conf (identical duplicate; changing only one fails duplicate-script-name validation). Did not adopt youtube.request.js (third-party worker init-stream.maasea.workers.dev); retained local Map Local oad stub and UDP REJECT rules and lyricLang argument.
+
+### Validation
+
+- Builder --profile fusion --release --check passed (2,886,784 bytes, 2781 lines, MITM 1191, budget passed).
+- validate_repository passed; 106 unit tests passed. Generated outputs reverted for Module Factory.
+
+### Risks / Self-Review
+
+- Pattern widening lets the existing remote response script also process log_event/config responses, matching upstream intent; playback endpoints unchanged. No device test; static validation only.
+- Next step: owner decision on Maasea request script and meituan upstream admission; reporter retest for #255/#256 still pending.

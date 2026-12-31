@@ -2,6 +2,12 @@
 
 Last updated: 2026-12-31 23:20 +08:00
 
+## 2027-01-01 Local-Source + YouTube Handoff
+
+- `youtube.response` script line exists identically in `Rewrite/Sources/Apps/youtube.conf` and `Scripts/youtube.conf`; update both or validation fails with duplicate script names.
+- Do not adopt Maasea `youtube.request.js` without owner decision: it routes initplayback through `init-stream.maasea.workers.dev`. Local Map Local oad stub is the deliberate substitute.
+- 7 local-only modules have no sync upstream; meituan candidate upstream (xingjiu29 美团外卖) needs admission audit before any adoption.
+
 ## 2027-01-01 Module Audit Handoff
 
 - Do not re-add flightradar24 unless an ad-removal-focused upstream with functional content appears; the fmz200 snippet is unlock-only (commented out).
