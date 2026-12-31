@@ -1,6 +1,19 @@
 # AI Maintenance Tasks
 
-Last updated: 2026-07-16 03:58 +08:00
+Last updated: 2026-12-31 22:20 +08:00
+
+## Current Watchdog Self-Check Task
+
+Status: implemented and locally validated; pending remote Actions confirmation.
+
+Scope:
+
+- Stop `check_automation_status.py` from blocking on the watchdog's own past failures.
+- Keep other required workflows (including Upstream app module sync) blocking in strict mode.
+- Widen the run-history window from 20 to 50 runs.
+- Add a regression test proving the watchdog cannot deadlock itself.
+
+Next task: diagnose the Upstream app module sync build-validation failure from its authenticated run log.
 
 ## Current Conservative Module Complexity Task
 

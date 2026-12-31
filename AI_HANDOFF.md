@@ -1,6 +1,12 @@
 # GrandpaNiu AI Handoff
 
-Last updated: 2026-07-16 03:58 +08:00
+Last updated: 2026-12-31 22:20 +08:00
+
+## 2026-12-31 Watchdog Self-Check Handoff
+
+- The watchdog deadlock is fixed in `scripts/check_automation_status.py`: self-check findings are warnings, never blockers. Do not reintroduce the watchdog as a blocking expectation; a checker blocking on its own history cannot recover.
+- Upstream app module sync still fails in "Build and validate synced release" (since 2026-10-02). Next step is reading that step's authenticated run log to identify the upstream module/check that fails, then fixing the module selection, sync conversion, or the check itself. Do not simply remove `--check`.
+- Until sync is fixed, the watchdog strict step will still fail because of sync's blockers; that is intended signal, not the deadlock.
 
 ## 2026-07-16 Conservative Module Complexity Handoff
 

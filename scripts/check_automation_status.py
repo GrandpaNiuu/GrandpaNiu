@@ -31,6 +31,10 @@ class WorkflowExpectation:
     cadence: str
     max_success_age_hours: int | None
     required: bool = True
+    # A workflow that runs this checker must not block on its own past
+    # failures: the current run succeeding is exactly how it recovers,
+    # so treating its own history as a blocker deadlocks it forever.
+    self_check: bool = False
 
 
 WORKFLOWS: tuple[WorkflowExpectation, ...] = (
@@ -40,7 +44,7 @@ WORKFLOWS: tuple[WorkflowExpectation, ...] = (
     WorkflowExpectation("upstream-collect.yml", "Upstream candidate collect", "daily, Beijing 00:55", 40),
     WorkflowExpectation("scheduled-module-update.yml", "Scheduled Module Factory Update", "daily, Beijing 01:07", 40),
     WorkflowExpectation("upstream-app-module-sync.yml", "Upstream app module sync", "daily, Beijing 01:19", 40),
-    WorkflowExpectation("daily-schedule-watchdog.yml", "Daily schedule watchdog", "daily, Beijing 04:30", 48),
+    WorkflowExpectation("daily-schedule-watchdog.yml", "Daily schedule watchdog", "daily, Beijing 04:30", 48, self_check=True),
     WorkflowExpectation("repository-health.yml", "Repository Health Check", "weekly, Sunday Beijing 01:37", 9 * 24),
     WorkflowExpectation("module-factory-build.yml", "Module Factory Build", "push/manual", None, required=False),
     WorkflowExpectation("pages-deploy.yml", "Deploy GitHub Pages", "Module Factory / watchdog / manual", None, required=False),
@@ -121,7 +125,7 @@ def github_api_json(url: str) -> dict[str, Any]:
 
 def fetch_runs(repo: str, workflow_file: str) -> list[dict[str, Any]]:
     quoted = urllib.parse.quote(workflow_file, safe="")
-    url = f"https://api.github.com/repos/{repo}/actions/workflows/{quoted}/runs?per_page=20&branch=main"
+    url = f"https://api.github.com/repos/{repo}/actions/workflows/{quoted}/runs?per_page=50&branch=main"
     payload = github_api_json(url)
     runs = payload.get("workflow_runs", [])
     return runs if isinstance(runs, list) else []
@@ -158,14 +162,19 @@ def evaluate_workflow(
 
     blockers: list[str] = []
     warnings: list[str] = []
+    # Self-check findings are reported as warnings, never blockers, so the
+    # watchdog can recover by succeeding once other workflows are healthy.
+    findings = warnings if expectation.self_check else blockers
+    prefix = "self-check (non-blocking): " if expectation.self_check else ""
     if expectation.required and not runs:
-        blockers.append("no runs found")
+        findings.append(prefix + "no runs found")
     if expectation.required and expectation.max_success_age_hours is not None:
         if last_success is None:
-            blockers.append("no successful completed run found")
+            findings.append(prefix + "no successful completed run found")
         elif success_age is not None and success_age > expectation.max_success_age_hours:
-            blockers.append(
-                f"last success is stale ({fmt_age(success_age)} > {expectation.max_success_age_hours}h)"
+            findings.append(
+                prefix
+                + f"last success is stale ({fmt_age(success_age)} > {expectation.max_success_age_hours}h)"
             )
     if expectation.required and latest_completed_conclusion in BAD_CONCLUSIONS:
         failed_sha = str(latest_completed.get("head_sha") or "") if latest_completed else ""
@@ -180,7 +189,7 @@ def evaluate_workflow(
                 f"latest completed run is {latest_completed_conclusion} on older commit {failed_sha[:8]}; current commit {current_sha[:8]} will be checked by the next run"
             )
         else:
-            blockers.append(f"latest completed run is {latest_completed_conclusion}")
+            findings.append(prefix + f"latest completed run is {latest_completed_conclusion}")
     if latest and latest.get("status") != "completed":
         success_is_fresh = (
             last_success is not None
@@ -279,7 +288,7 @@ def markdown_report(repo: str, rows: list[dict[str, Any]], api_error: str | None
         "## Policy",
         "",
         "- Daily maintenance workflows should have a successful completed run within 40 hours.",
-        "- The watchdog itself is allowed 48 hours because it validates the previous run while the current run is still in progress.",
+        "- The watchdog itself is allowed 48 hours, and its own status is reported as a non-blocking warning: a checker must not deadlock on its own past failures, because the current run succeeding is how it recovers.",
         "- Repository health is weekly and should have a successful completed run within 9 days.",
         "- Push-triggered and workflow-run issue workflows are observed but do not block on age.",
         "- A latest failure on an older commit is a warning, not a blocker, when a fresh successful run still exists and the current commit is newer.",

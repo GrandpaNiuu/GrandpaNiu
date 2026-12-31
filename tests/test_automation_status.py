@@ -107,6 +107,35 @@ class AutomationStatusTests(unittest.TestCase):
         self.assertEqual(["latest completed run is failure"], rows["blockers"])
         self.assertEqual("fail", rows["state"])
 
+    def test_watchdog_self_check_never_blocks_its_own_recovery(self) -> None:
+        reference = dt.datetime(2026, 12, 31, 4, 0, tzinfo=dt.timezone.utc)
+        expectation = next(
+            item for item in status.WORKFLOWS if item.file == "daily-schedule-watchdog.yml"
+        )
+        self.assertTrue(expectation.self_check)
+        row = status.evaluate_workflow(
+            expectation,
+            [
+                {
+                    "status": "completed",
+                    "conclusion": "failure",
+                    "head_sha": "currentsha0000000000000000000000000000000",
+                    "updated_at": "2026-12-30T04:00:00Z",
+                },
+                {
+                    "status": "completed",
+                    "conclusion": "failure",
+                    "head_sha": "oldersha00000000000000000000000000000000",
+                    "updated_at": "2026-12-29T04:00:00Z",
+                },
+            ],
+            reference,
+            current_sha="currentsha0000000000000000000000000000000",
+        )
+        self.assertEqual([], row["blockers"])
+        self.assertEqual("warn", row["state"])
+        self.assertTrue(all("non-blocking" in warning for warning in row["warnings"]))
+
 
 if __name__ == "__main__":
     unittest.main()

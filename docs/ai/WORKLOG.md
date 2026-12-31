@@ -2311,3 +2311,21 @@ git diff --check
 - Authenticated remote automation report: `ok`, blockers `0`, warnings `0`.
 - Deploy GitHub Pages `29442610625`: passed.
 - Workflow failure monitor runs `29442610276` and `29442645332`: passed.
+
+## 2026-12-31 Watchdog Self-Check Deadlock Fix
+
+- Task summary: fix the Daily schedule watchdog so its strict automation-status check cannot deadlock on its own past failures.
+- Starting branch and git status: `main`, clean tree at `fc70398` (fresh clone for this task).
+- Files changed: `scripts/check_automation_status.py`, `tests/test_automation_status.py`, `PROJECT_STATE.md`, `AI_HANDOFF.md`, `docs/ai/TASKS.md`, `docs/ai/WORKLOG.md`.
+- Reason: Upstream app module sync has failed build validation since 2026-10-02; the watchdog strict check included both sync and the watchdog itself, and only inspected the latest 20 runs, so the watchdog could never return to green even after sync recovers.
+- Change: watchdog expectation carries `self_check=True`; self-check findings become non-blocking warnings in the report. Other required workflows still block. Run-history window widened from 20 to 50.
+- Commands run: `git status`, `git branch --show-current`, `python3 -m py_compile scripts/check_automation_status.py tests/test_automation_status.py`, `python3 -m unittest tests.test_automation_status -v`, `python3 scripts/check_automation_status.py --strict --no-write` against live Actions data.
+- Validation result: see final task report; unit tests pass, and strict mode should now fail only on Upstream app module sync blockers, not watchdog blockers.
+- Risks: low. No traffic policy, module content, or public entry changed. The watchdog report still shows its own failures as warnings, so visibility is preserved.
+- Next step: read the authenticated "Build and validate synced release" log for Upstream app module sync and fix the upstream module/check that fails; then dispatch sync and watchdog once to restore green status and close issues #260/#261.
+
+### Self-Review
+
+- What was not good enough: the original checker design let a workflow block on its own history, which is unrecoverable by construction.
+- What I changed to reduce that risk: self-check findings are structurally non-blocking and covered by a regression test.
+- What I would check first next time: whether any health checker includes itself in its own blocking set, and whether its history window can age out the last success.

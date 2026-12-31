@@ -1,6 +1,13 @@
 # GrandpaNiu Project State
 
-Last updated: 2026-07-16 03:58 +08:00
+Last updated: 2026-12-31 22:20 +08:00
+
+## 2026-12-31 Watchdog Self-Check Deadlock Fix
+
+- `scripts/check_automation_status.py` no longer treats the Daily schedule watchdog's own past failures as blocking findings. The watchdog expectation is marked `self_check=True`; its findings are reported as non-blocking warnings so a successful current run can restore a green status once other workflows recover.
+- Root cause: Upstream app module sync has failed its build validation since 2026-10-02, the watchdog's strict check then failed daily, and because the check included the watchdog itself (with only the latest 20 runs inspected), it could never recover even after sync is fixed.
+- `fetch_runs` now reads the latest 50 runs per workflow instead of 20, reducing false "no successful run" findings when a success ages out of a small window.
+- No Rules, Rewrite sources, Scripts behavior, MITM declarations, Android/Windows policy, release outputs, or public URLs changed. Upstream app module sync itself is not fixed yet; its failing validation step still needs run-log diagnosis.
 
 ## 2026-07-16 Conservative Module Complexity Snapshot
 
