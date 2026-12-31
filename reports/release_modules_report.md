@@ -1843,7 +1843,7 @@
 - Source: `Rewrite/Sources/Apps/meituan.conf`
 - Discovery: auto
 - Capability: rewrite
-- Rule: 11
+- Rule: 16
 - URL Rewrite: 9
 - MITM: 1
 

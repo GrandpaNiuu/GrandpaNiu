@@ -313,6 +313,11 @@
 ||sdk.e.qq.com^
 ||sdkconfig.ad.xiaomi.com^
 ||sensors.umetrip.com.cn^
+||shark-default.meituan.com^
+||shark-mt.meituan.com^
+||shark-wm.meituan.com^
+||shark-wm.sankuai.com^
+||shark.dianping.com^
 ||sin3-ib.adnxs.com^
 ||smad.ms.zhangyue.net^
 ||smartop-sdkapi-ipv6.jiguang.cn^

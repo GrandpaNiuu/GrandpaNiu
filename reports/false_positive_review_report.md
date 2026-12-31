@@ -1,11 +1,11 @@
 # 误伤复核队列报告
 
-- 生成时间：2027-01-01 00:28:16 +0800
-- 风险台账条目：2982
+- 生成时间：2027-01-01 00:41:48 +0800
+- 风险台账条目：2987
 - high：73
-- medium：2909
+- medium：2914
 - MITM：166
-- REJECT：2816
+- REJECT：2821
 - 保护链路台账：存在
 
 ## 复核原则
@@ -19,9 +19,9 @@
 
 | category | count |
 | --- | --- |
-| 未分类 REJECT | 1896 |
+| 未分类 REJECT | 1897 |
 | 图片 / 静态 CDN | 522 |
-| 国内 App 核心 API | 215 |
+| 国内 App 核心 API | 219 |
 | 视频 / 音乐播放链路 | 165 |
 | 通配 MITM | 42 |
 | 登录 / 账号 / 鉴权 | 38 |
@@ -149,12 +149,12 @@
 | MITM | medium | 国内 App 核心 API | Rewrite/Sources/Apps/i-mai-cai.conf:22 | final-exact | portal-portm.meituan.com | 命中敏感链路关键词 |
 | MITM | medium | 国内 App 核心 API | Rewrite/Sources/Apps/jd.conf:23 | final-exact | api.m.jd.com | 命中敏感链路关键词 |
 | MITM | medium | 国内 App 核心 API | Rewrite/Sources/Apps/jdwaimai.conf:19 | final-exact | api.m.jd.com | 命中敏感链路关键词 |
-| MITM | medium | 国内 App 核心 API | Rewrite/Sources/Apps/meituan.conf:30 | final-exact | apimobile.meituan.com | 命中敏感链路关键词 |
-| MITM | medium | 国内 App 核心 API | Rewrite/Sources/Apps/meituan.conf:30 | final-exact | cdb.meituan.com | 命中敏感链路关键词 |
-| MITM | medium | 国内 App 核心 API | Rewrite/Sources/Apps/meituan.conf:30 | final-exact | mall.meituan.com | 命中敏感链路关键词 |
-| MITM | medium | 国内 App 核心 API | Rewrite/Sources/Apps/meituan.conf:30 | final-exact | rms.meituan.com | 命中敏感链路关键词 |
-| MITM | medium | 国内 App 核心 API | Rewrite/Sources/Apps/meituan.conf:30 | final-exact | web.meituan.com | 命中敏感链路关键词 |
-| MITM | medium | 国内 App 核心 API | Rewrite/Sources/Apps/meituan.conf:30 | final-exact | wmapi.meituan.com | 命中敏感链路关键词 |
+| MITM | medium | 国内 App 核心 API | Rewrite/Sources/Apps/meituan.conf:38 | final-exact | apimobile.meituan.com | 命中敏感链路关键词 |
+| MITM | medium | 国内 App 核心 API | Rewrite/Sources/Apps/meituan.conf:38 | final-exact | cdb.meituan.com | 命中敏感链路关键词 |
+| MITM | medium | 国内 App 核心 API | Rewrite/Sources/Apps/meituan.conf:38 | final-exact | mall.meituan.com | 命中敏感链路关键词 |
+| MITM | medium | 国内 App 核心 API | Rewrite/Sources/Apps/meituan.conf:38 | final-exact | rms.meituan.com | 命中敏感链路关键词 |
+| MITM | medium | 国内 App 核心 API | Rewrite/Sources/Apps/meituan.conf:38 | final-exact | web.meituan.com | 命中敏感链路关键词 |
+| MITM | medium | 国内 App 核心 API | Rewrite/Sources/Apps/meituan.conf:38 | final-exact | wmapi.meituan.com | 命中敏感链路关键词 |
 | MITM | medium | 国内 App 核心 API | Rewrite/Sources/Apps/pinduoduo.conf:85 | final-exact | api.pinduoduo.com | 命中敏感链路关键词 |
 | MITM | medium | 国内 App 核心 API | Rewrite/Sources/Apps/robo-taxi.conf:14 | final-exact | idgdata.baidu.com | 命中敏感链路关键词 |
 | MITM | medium | 国内 App 核心 API | Rewrite/Sources/Apps/taobao-travel.conf:16 | final-exact | acs.m.taobao.com | 命中敏感链路关键词 |
@@ -167,7 +167,7 @@
 | MITM | medium | 国内 App 核心 API | Rewrite/Sources/Apps/wechat-official-accounts.conf:16 | final-exact | mp.weixin.qq.com | 命中敏感链路关键词 |
 | MITM | medium | 国内 App 核心 API | Rewrite/Sources/Apps/wechat.conf:17 | final-exact | mp.weixin.qq.com | 命中敏感链路关键词 |
 | MITM | medium | 国内 App 核心 API / 通配 MITM | Rewrite/Sources/Apps/amap.conf:81 | final-exact | *.amap.com | 命中敏感链路关键词；包含通配 MITM 范围 |
-| MITM | medium | 国内 App 核心 API / 通配 MITM | Rewrite/Sources/Apps/meituan.conf:30 | final-exact | *.dianping.com | 命中敏感链路关键词；包含通配 MITM 范围 |
+| MITM | medium | 国内 App 核心 API / 通配 MITM | Rewrite/Sources/Apps/meituan.conf:38 | final-exact | *.dianping.com | 命中敏感链路关键词；包含通配 MITM 范围 |
 | MITM | medium | 图片 / 静态 CDN | Rewrite/Sources/Apps/baby-tree-parenting.conf:16 | final-exact | aimg.babytreeimg.com | 命中敏感链路关键词 |
 | MITM | medium | 图片 / 静态 CDN | Rewrite/Sources/Apps/caiyun-weather.conf:22 | final-exact | cdn-w.caiyunapp.com | 命中敏感链路关键词 |
 | MITM | medium | 图片 / 静态 CDN | Rewrite/Sources/Apps/che-lai-le.conf:23 | final-exact | pic1.chelaile.net.cn | 命中敏感链路关键词 |

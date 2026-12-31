@@ -18,7 +18,7 @@
 
 | Section | Active line 数 |
 |---|---:|
-| `Rule` | 1196 |
+| `Rule` | 1201 |
 | `URL Rewrite` | 40 |
 | `Header Rewrite` | 2 |
 | `Body Rewrite` | 1447 |

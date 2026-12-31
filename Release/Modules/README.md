@@ -250,7 +250,7 @@ Capability is derived from static sections and does not certify runtime effectiv
 | GrandpaNiu 美图秀秀 Source | `mei-tu.sgmodule` | `Rewrite/Sources/Apps/mei-tu.conf` | deep | Rule:1, Body Rewrite:1, MITM:1 |
 | GrandpaNiu 美颜相机 Source | `mei-yan-xiang-ji.sgmodule` | `Rewrite/Sources/Apps/mei-yan-xiang-ji.conf` | rule | Rule:2 |
 | GrandpaNiu 美颜相机 Source | `meitu-myxj.sgmodule` | `Rewrite/Sources/Apps/meitu-myxj.conf` | deep | Rule:1, URL Rewrite:2, Body Rewrite:2, Script:1, MITM:1 |
-| GrandpaNiu Meituan Source | `meituan.sgmodule` | `Rewrite/Sources/Apps/meituan.conf` | rewrite | Rule:11, URL Rewrite:9, MITM:1 |
+| GrandpaNiu Meituan Source | `meituan.sgmodule` | `Rewrite/Sources/Apps/meituan.conf` | rewrite | Rule:16, URL Rewrite:9, MITM:1 |
 | GrandpaNiu 美丽修行 Source | `meizhixiuxing.sgmodule` | `Rewrite/Sources/Apps/meizhixiuxing.conf` | deep | URL Rewrite:4, Body Rewrite:4, MITM:1 |
 | GrandpaNiu 米游社 Source | `mi-ho-yo-bbs.sgmodule` | `Rewrite/Sources/Apps/mi-ho-yo-bbs.conf` | deep | URL Rewrite:3, Body Rewrite:3, MITM:1 |
 | GrandpaNiu 秒拍 Source | `miao-pai.sgmodule` | `Rewrite/Sources/Apps/miao-pai.conf` | rewrite | URL Rewrite:1, MITM:1 |

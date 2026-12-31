@@ -14,6 +14,11 @@ DOMAIN-SUFFIX,wmlog.meituan.com,REJECT,pre-matching
 DOMAIN-SUFFIX,ad.e.waimai.sankuai.com,REJECT,pre-matching
 DOMAIN-SUFFIX,mads.meituan.com,REJECT,pre-matching
 DOMAIN-KEYWORD,report.meituan,REJECT,pre-matching
+DOMAIN,shark.dianping.com,REJECT,pre-matching
+DOMAIN,shark-default.meituan.com,REJECT,pre-matching
+DOMAIN,shark-mt.meituan.com,REJECT,pre-matching
+DOMAIN,shark-wm.meituan.com,REJECT,pre-matching
+DOMAIN,shark-wm.sankuai.com,REJECT,pre-matching
 
 [URL Rewrite]
 ^https?:\/\/apimobile\.meituan\.com\/appupdate - reject

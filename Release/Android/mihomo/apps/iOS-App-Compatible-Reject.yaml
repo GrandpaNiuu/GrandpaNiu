@@ -200,6 +200,11 @@ payload:
   - DOMAIN,sdk.ad.sfys365.com
   - DOMAIN,sdk.e.qq.com
   - DOMAIN,sdkconfig.ad.xiaomi.com
+  - DOMAIN,shark-default.meituan.com
+  - DOMAIN,shark-mt.meituan.com
+  - DOMAIN,shark-wm.meituan.com
+  - DOMAIN,shark-wm.sankuai.com
+  - DOMAIN,shark.dianping.com
   - DOMAIN,sin3-ib.adnxs.com
   - DOMAIN,smad.ms.zhangyue.net
   - DOMAIN,soul-ad.soulapp.cn

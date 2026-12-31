@@ -1,8 +1,8 @@
 # Android rules build report
 
-- generated: 2027-01-01 00:28:01 Asia/Shanghai
+- generated: 2027-01-01 00:41:29 Asia/Shanghai
 - app rule files: 22
-- main Android rules: 955
+- main Android rules: 960
 - source: Android/mihomo/apps/*.yaml
 - iOS common source: Rules/reject.list -> iOS-Compatible-Reject
 - iOS app source: Rewrite/Sources/Apps/*.conf [Rule] REJECT -> iOS-App-Compatible-Reject
@@ -19,7 +19,7 @@
 | Bilibili | 1 | yes |
 | Domestic-Apps | 146 | yes |
 | Douyin | 12 | yes |
-| iOS-App-Compatible-Reject | 685 | yes |
+| iOS-App-Compatible-Reject | 690 | yes |
 | iOS-Compatible-Reject | 91 | yes |
 | iOS-Rewrite-Compatible-Reject | 10 | yes |
 | iQiyi | 2 | yes |
@@ -124,7 +124,7 @@
 | mei-tu | 1 |
 | mei-yan-xiang-ji | 2 |
 | meitu-myxj | 1 |
-| meituan | 11 |
+| meituan | 16 |
 | mgtv | 12 |
 | mijia | 1 |
 | mop | 2 |

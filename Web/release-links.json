@@ -2011,7 +2011,7 @@
       "file": "Release/Modules/meituan.sgmodule",
       "source": "Rewrite/Sources/Apps/meituan.conf",
       "capability": "rewrite",
-      "sections": "Rule:11, URL Rewrite:9, MITM:1",
+      "sections": "Rule:16, URL Rewrite:9, MITM:1",
       "raw_url": "https://raw.githubusercontent.com/GrandpaNiuu/GrandpaNiu/main/Release/Modules/meituan.sgmodule"
     },
     {

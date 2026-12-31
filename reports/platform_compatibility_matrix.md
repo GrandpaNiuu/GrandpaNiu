@@ -1,6 +1,6 @@
 # 平台兼容矩阵
 
-- 生成时间：2027-01-01 00:28:11 +0800
+- 生成时间：2027-01-01 00:41:44 +0800
 
 ## 核心结论
 
@@ -21,10 +21,10 @@
 
 ## Android 分支
 
-- `mihomo`：`Android/mihomo/GrandpaNiu-Ads.yaml` / `Release/Android/mihomo/GrandpaNiu-Ads.yaml`，规则数 `955`
-- `sing-box`：`Android/sing-box/GrandpaNiu-Ads.json` / `Release/Android/sing-box/GrandpaNiu-Ads.json`，规则数 `955`
-- `adguard`：`Android/adguard/GrandpaNiu-DNS.txt` / `Release/Android/adguard/GrandpaNiu-DNS.txt`，规则数 `894`
-- `v2rayng`：`Android/v2rayng/GrandpaNiu-v2rayng-routing.json` / `Release/Android/v2rayng/GrandpaNiu-v2rayng-routing.json`，规则数 `955`
+- `mihomo`：`Android/mihomo/GrandpaNiu-Ads.yaml` / `Release/Android/mihomo/GrandpaNiu-Ads.yaml`，规则数 `960`
+- `sing-box`：`Android/sing-box/GrandpaNiu-Ads.json` / `Release/Android/sing-box/GrandpaNiu-Ads.json`，规则数 `960`
+- `adguard`：`Android/adguard/GrandpaNiu-DNS.txt` / `Release/Android/adguard/GrandpaNiu-DNS.txt`，规则数 `899`
+- `v2rayng`：`Android/v2rayng/GrandpaNiu-v2rayng-routing.json` / `Release/Android/v2rayng/GrandpaNiu-v2rayng-routing.json`，规则数 `960`
 
 ## 使用边界
 

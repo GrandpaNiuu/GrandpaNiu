@@ -34852,7 +34852,7 @@
     "spclient.wg.spotify.com",
     "youtubei.googleapis.com"
   ],
-  "generated_at": "2027-01-01T00:28:09.196901+08:00",
+  "generated_at": "2027-01-01T00:41:42.020199+08:00",
   "host_entries": [
     {
       "normalized": "api.zhihu.com",
@@ -43521,8 +43521,8 @@
   },
   "mode": "equivalent",
   "non_mitm_fingerprint": {
-    "line_count": 2765,
-    "sha256": "6434aad66b47f9ae30dc46a3de62b9be1dd2597030a34f0ef07e437dae3b5c06"
+    "line_count": 2770,
+    "sha256": "eea604e06e8491ff0049c82d2e6b5563b576433609c321f958c3b582781221a9"
   },
   "normalized_hostname_token_count": 1191,
   "opaque_retained_count": 168,

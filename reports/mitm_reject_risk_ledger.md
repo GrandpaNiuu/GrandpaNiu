@@ -1,14 +1,14 @@
 # MITM / REJECT 风险台账
 
-- 生成时间：2027-01-01 00:28:11 +0800
+- 生成时间：2027-01-01 00:41:44 +0800
 - 扫描 MITM hostname：800
 - 标记 MITM 风险项：166
-- 扫描 REJECT / rewrite reject 条目：4225
-- 标记 REJECT 风险项：2816
+- 扫描 REJECT / rewrite reject 条目：4230
+- 标记 REJECT 风险项：2821
 - 高风险项：73
-- 中风险项：2909
+- 中风险项：2914
 - 已映射到最终 MITM 合同的风险项：166
-- 最终成品中精确存在的 REJECT 风险项：813
+- 最终成品中精确存在的 REJECT 风险项：818
 
 ## 使用边界
 
@@ -51,12 +51,12 @@
 | MITM | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/i-mai-cai.conf:22` | `final-exact` | `portal-portm.meituan.com` | 命中敏感链路关键词 |
 | MITM | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/jd.conf:23` | `final-exact` | `api.m.jd.com` | 命中敏感链路关键词 |
 | MITM | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/jdwaimai.conf:19` | `final-exact` | `api.m.jd.com` | 命中敏感链路关键词 |
-| MITM | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/meituan.conf:30` | `final-exact` | `apimobile.meituan.com` | 命中敏感链路关键词 |
-| MITM | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/meituan.conf:30` | `final-exact` | `cdb.meituan.com` | 命中敏感链路关键词 |
-| MITM | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/meituan.conf:30` | `final-exact` | `mall.meituan.com` | 命中敏感链路关键词 |
-| MITM | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/meituan.conf:30` | `final-exact` | `rms.meituan.com` | 命中敏感链路关键词 |
-| MITM | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/meituan.conf:30` | `final-exact` | `web.meituan.com` | 命中敏感链路关键词 |
-| MITM | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/meituan.conf:30` | `final-exact` | `wmapi.meituan.com` | 命中敏感链路关键词 |
+| MITM | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/meituan.conf:38` | `final-exact` | `apimobile.meituan.com` | 命中敏感链路关键词 |
+| MITM | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/meituan.conf:38` | `final-exact` | `cdb.meituan.com` | 命中敏感链路关键词 |
+| MITM | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/meituan.conf:38` | `final-exact` | `mall.meituan.com` | 命中敏感链路关键词 |
+| MITM | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/meituan.conf:38` | `final-exact` | `rms.meituan.com` | 命中敏感链路关键词 |
+| MITM | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/meituan.conf:38` | `final-exact` | `web.meituan.com` | 命中敏感链路关键词 |
+| MITM | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/meituan.conf:38` | `final-exact` | `wmapi.meituan.com` | 命中敏感链路关键词 |
 | MITM | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/pinduoduo.conf:85` | `final-exact` | `api.pinduoduo.com` | 命中敏感链路关键词 |
 | MITM | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/robo-taxi.conf:14` | `final-exact` | `idgdata.baidu.com` | 命中敏感链路关键词 |
 | MITM | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/taobao-travel.conf:16` | `final-exact` | `acs.m.taobao.com` | 命中敏感链路关键词 |
@@ -69,7 +69,7 @@
 | MITM | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/wechat-official-accounts.conf:16` | `final-exact` | `mp.weixin.qq.com` | 命中敏感链路关键词 |
 | MITM | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/wechat.conf:17` | `final-exact` | `mp.weixin.qq.com` | 命中敏感链路关键词 |
 | MITM | medium | 国内 App 核心 API / 通配 MITM | `Rewrite/Sources/Apps/amap.conf:81` | `final-exact` | `*.amap.com` | 命中敏感链路关键词；包含通配 MITM 范围 |
-| MITM | medium | 国内 App 核心 API / 通配 MITM | `Rewrite/Sources/Apps/meituan.conf:30` | `final-exact` | `*.dianping.com` | 命中敏感链路关键词；包含通配 MITM 范围 |
+| MITM | medium | 国内 App 核心 API / 通配 MITM | `Rewrite/Sources/Apps/meituan.conf:38` | `final-exact` | `*.dianping.com` | 命中敏感链路关键词；包含通配 MITM 范围 |
 | MITM | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/baby-tree-parenting.conf:16` | `final-exact` | `aimg.babytreeimg.com` | 命中敏感链路关键词 |
 | MITM | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/caiyun-weather.conf:22` | `final-exact` | `cdn-w.caiyunapp.com` | 命中敏感链路关键词 |
 | MITM | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/che-lai-le.conf:23` | `final-exact` | `pic1.chelaile.net.cn` | 命中敏感链路关键词 |
@@ -311,14 +311,18 @@
 | REJECT | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/meituan.conf:13` | `final-exact` | `DOMAIN-SUFFIX,wmlog.meituan.com,REJECT,pre-matching` | 命中敏感链路关键词 |
 | REJECT | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/meituan.conf:15` | `final-exact` | `DOMAIN-SUFFIX,mads.meituan.com,REJECT,pre-matching` | 命中敏感链路关键词 |
 | REJECT | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/meituan.conf:16` | `final-exact` | `DOMAIN-KEYWORD,report.meituan,REJECT,pre-matching` | 命中敏感链路关键词 |
-| REJECT | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/meituan.conf:19` | `source-only-or-compiled` | `^https?:\/\/apimobile\.meituan\.com\/appupdate - reject` | 命中敏感链路关键词 |
-| REJECT | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/meituan.conf:20` | `source-only-or-compiled` | `^https?:\/\/apimobile\.meituan\.com\/group\/v\d\/recommend\/unity\/recommends - reject` | 命中敏感链路关键词 |
-| REJECT | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/meituan.conf:21` | `source-only-or-compiled` | `^https?:\/\/cdb\.meituan\.com\/marketing\/source\/getPageSlotList - reject-dict` | 命中敏感链路关键词 |
-| REJECT | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/meituan.conf:22` | `source-only-or-compiled` | `^https?:\/\/mall\.meituan\.com\/api\/c\/homepage\/splash - reject-dict` | 命中敏感链路关键词 |
-| REJECT | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/meituan.conf:23` | `source-only-or-compiled` | `^https?:\/\/mapi\.dianping\.com\/adshopping - reject` | 命中敏感链路关键词 |
-| REJECT | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/meituan.conf:24` | `source-only-or-compiled` | `^https?:\/\/mapi\.dianping\.com\/mapi\/operating\/(?:indexopsmodules\|loadsplashconfig) - reject` | 命中敏感链路关键词 |
-| REJECT | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/meituan.conf:25` | `source-only-or-compiled` | `^https?:\/\/rms\.meituan\.com\/api\/v\d\/rmsmina\/c\/queryWechatAdvertisement - reject-dict` | 命中敏感链路关键词 |
-| REJECT | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/meituan.conf:26` | `source-only-or-compiled` | `^https?:\/\/web\.meituan\.com\/newUser\/returnMoney\/popWindow - reject-dict` | 命中敏感链路关键词 |
+| REJECT | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/meituan.conf:20` | `final-exact` | `DOMAIN,shark.dianping.com,REJECT,pre-matching` | 命中敏感链路关键词 |
+| REJECT | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/meituan.conf:21` | `final-exact` | `DOMAIN,shark-default.meituan.com,REJECT,pre-matching` | 命中敏感链路关键词 |
+| REJECT | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/meituan.conf:22` | `final-exact` | `DOMAIN,shark-mt.meituan.com,REJECT,pre-matching` | 命中敏感链路关键词 |
+| REJECT | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/meituan.conf:23` | `final-exact` | `DOMAIN,shark-wm.meituan.com,REJECT,pre-matching` | 命中敏感链路关键词 |
+| REJECT | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/meituan.conf:27` | `source-only-or-compiled` | `^https?:\/\/apimobile\.meituan\.com\/appupdate - reject` | 命中敏感链路关键词 |
+| REJECT | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/meituan.conf:28` | `source-only-or-compiled` | `^https?:\/\/apimobile\.meituan\.com\/group\/v\d\/recommend\/unity\/recommends - reject` | 命中敏感链路关键词 |
+| REJECT | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/meituan.conf:29` | `source-only-or-compiled` | `^https?:\/\/cdb\.meituan\.com\/marketing\/source\/getPageSlotList - reject-dict` | 命中敏感链路关键词 |
+| REJECT | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/meituan.conf:30` | `source-only-or-compiled` | `^https?:\/\/mall\.meituan\.com\/api\/c\/homepage\/splash - reject-dict` | 命中敏感链路关键词 |
+| REJECT | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/meituan.conf:31` | `source-only-or-compiled` | `^https?:\/\/mapi\.dianping\.com\/adshopping - reject` | 命中敏感链路关键词 |
+| REJECT | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/meituan.conf:32` | `source-only-or-compiled` | `^https?:\/\/mapi\.dianping\.com\/mapi\/operating\/(?:indexopsmodules\|loadsplashconfig) - reject` | 命中敏感链路关键词 |
+| REJECT | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/meituan.conf:33` | `source-only-or-compiled` | `^https?:\/\/rms\.meituan\.com\/api\/v\d\/rmsmina\/c\/queryWechatAdvertisement - reject-dict` | 命中敏感链路关键词 |
+| REJECT | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/meituan.conf:34` | `source-only-or-compiled` | `^https?:\/\/web\.meituan\.com\/newUser\/returnMoney\/popWindow - reject-dict` | 命中敏感链路关键词 |
 | REJECT | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/meituan.conf:6` | `final-exact` | `DOMAIN,dpmtpush.dianping.com,REJECT,pre-matching` | 命中敏感链路关键词 |
 | REJECT | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/meituan.conf:8` | `source-only-or-compiled` | `DOMAIN,layout.meituan.net,REJECT,pre-matching` | 命中敏感链路关键词 |
 | REJECT | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/pinduoduo.conf:11` | `final-exact` | `AND,((DOMAIN,api.pinduoduo.com,extended-matching),(PROTOCOL,QUIC)),REJECT` | 命中敏感链路关键词 |
@@ -920,7 +924,7 @@
 | REJECT | medium | 图片 / 静态 CDN / 国内 App 核心 API | `Rewrite/Sources/Apps/aiinquiry.conf:11` | `source-only-or-compiled` | `^https://aiqicha\.baidu\.com/app/getHotTopicAjax - reject-dict` | 命中敏感链路关键词 |
 | REJECT | medium | 图片 / 静态 CDN / 国内 App 核心 API | `Rewrite/Sources/Apps/aiinquiry.conf:9` | `source-only-or-compiled` | `^https://aiqicha\.baidu\.com/app/bannerPicAjax - reject-dict` | 命中敏感链路关键词 |
 | REJECT | medium | 图片 / 静态 CDN / 国内 App 核心 API | `Rewrite/Sources/Apps/amap.conf:10` | `source-only-or-compiled` | `DOMAIN,free-aos-cdn-image.amap.com,REJECT,extended-matching,pre-matching` | 命中敏感链路关键词 |
-| REJECT | medium | 图片 / 静态 CDN / 国内 App 核心 API | `Rewrite/Sources/Apps/meituan.conf:27` | `source-only-or-compiled` | `^https?:\/\/wmapi\.meituan\.com\/api\/v\d+\/(?:loadInfo\|openscreen\|startpicture) - reject` | 命中敏感链路关键词 |
+| REJECT | medium | 图片 / 静态 CDN / 国内 App 核心 API | `Rewrite/Sources/Apps/meituan.conf:35` | `source-only-or-compiled` | `^https?:\/\/wmapi\.meituan\.com\/api\/v\d+\/(?:loadInfo\|openscreen\|startpicture) - reject` | 命中敏感链路关键词 |
 | REJECT | medium | 图片 / 静态 CDN / 国内 App 核心 API | `Rewrite/Sources/Apps/robo-taxi.conf:10` | `source-only-or-compiled` | `^https://idgdata\.baidu\.com/operation/api/announce/screen/image_manage\? - reject-dict` | 命中敏感链路关键词 |
 | REJECT | medium | 图片 / 静态 CDN / 国内 App 核心 API | `Rewrite/Sources/Rule.conf:79` | `source-only-or-compiled` | `DOMAIN,free-aos-cdn-image.amap.com,REJECT,pre-matching` | 命中敏感链路关键词 |
 | REJECT | medium | 图片 / 静态 CDN / 国内 App 核心 API | `Rewrite/Sources/URL-Rewrite.conf:1197` | `source-only-or-compiled` | `^https?:\/\/p\d\.meituan\.net\/(\d+\.\d+\.\d+\/)?wmbanner\/(?!fb51b9d\|4e9d3c4).+\.gif - reject-img` | 命中敏感链路关键词 |
@@ -1533,6 +1537,7 @@
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/meet-you.conf:14` | `source-only-or-compiled` | `^https://circle\.(xm)?seeyouyima\.com/v\d/article_recommend\? - reject` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/meitu-myxj.conf:13` | `source-only-or-compiled` | `^https://api\.meiyan\.com/operation/home_banner\.json\? - reject-dict` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/meitu-myxj.conf:14` | `source-only-or-compiled` | `^https://api\.meiyan\.com/vip/permission_update_popup\.json\? - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/meituan.conf:24` | `final-exact` | `DOMAIN,shark-wm.sankuai.com,REJECT,pre-matching` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/meituan.conf:7` | `final-exact` | `DOMAIN,dynamicf.sankuai.com,REJECT,pre-matching` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/meituan.conf:9` | `final-exact` | `DOMAIN,live-monitor-broker.sankuai.com,REJECT,pre-matching` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/meizhixiuxing.conf:10` | `source-only-or-compiled` | `^https://api\.bevol\.com/appmain/app/home/popup$ - reject-dict` | 非明确广告关键词，需人工复核 |
