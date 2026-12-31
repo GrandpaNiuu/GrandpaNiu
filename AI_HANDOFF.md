@@ -2,6 +2,12 @@
 
 Last updated: 2026-12-31 23:20 +08:00
 
+## 2027-01-01 Performance Optimization Handoff
+
+- Builder merges same-pattern delpaths and drops https-only subsets covered by https? supersets; do not re-add per-path Quark lines or remove the merge without checking Body Rewrite line count (654 after, 1447 before).
+- app-cleaner pattern is host-anchored on purpose; dong-hua-feng script is http-only on purpose (bahamut-anime covers https). Converter postprocess keeps the latter across sync.
+- 211 MITM tokens lack a statically parsed consumer; deletion still needs per-host proof per 2026-07-10 decision, not batch removal.
+
 ## 2027-01-01 Spotify Removal Handoff
 
 - No Spotify module by owner decision: do not re-add LOWERTOP, app2smile, or kelee Spotify sources, arguments, MITM hosts, or core-token checks without a new owner decision. `Spotify_remove_ads.lpx` stays in converter `KELEE_EXCLUDED_BASES`.

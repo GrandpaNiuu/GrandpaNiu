@@ -2,6 +2,14 @@
 
 Last updated: 2026-12-31 23:20 +08:00
 
+## Current Performance Optimization Task
+
+Status: implemented and locally validated; pending push and Module Factory output.
+
+Scope: delpaths merge in builder, app-cleaner host anchor, Bahamut duplicate script narrowing. No script disabled, no module dropped, no MITM host removed.
+
+Next task: owner decision on tradeoffs (heavy script defaults, Xiaojukeji split, QUIC scope, 211 no-consumer MITM review); device spot-check Quark home/search and Bahamut playback.
+
 ## Current Spotify Removal Task
 
 Status: implemented and locally validated; pending push, browser deletion of residual files, and Module Factory output.

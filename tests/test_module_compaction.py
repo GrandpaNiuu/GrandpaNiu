@@ -41,6 +41,39 @@ class ModuleCompactionTests(unittest.TestCase):
         self.assertIn(r"http-response (?:^https?:\/\/a\.example\.com\/api)|(?:^https?:\/\/b\.example\.com\/api) ad_list []", compacted)
         self.assertIn(r"http-response (?:^https?:\/\/c\.example\.com\/api) ad_list {}", compacted)
 
+    def test_body_rewrite_compaction_merges_same_pattern_delpaths(self) -> None:
+        body = "\n".join(
+            [
+                r"""http-response-jq ^https:\/\/api\.example\.com\/cms\? 'delpaths([["result","ad_banner"]])'""",
+                r"""http-response-jq ^https:\/\/api\.example\.com\/cms\? 'delpaths([["result","ad_popup"],["result","ad_banner"]])'""",
+                r"""http-response-jq ^https:\/\/api\.example\.com\/other\? 'delpaths([["result","ad_banner"]])'""",
+            ]
+        )
+
+        compacted = build_module.compact_body_rewrite(body)
+        lines = [line for line in compacted.splitlines() if line.strip()]
+
+        self.assertEqual(len(lines), 2)
+        self.assertIn(r"""'delpaths([["result","ad_banner"],["result","ad_popup"]])'""", compacted)
+
+    def test_body_rewrite_compaction_drops_https_delpaths_covered_by_https_optional(self) -> None:
+        body = "\n".join(
+            [
+                r"""http-response-jq ^https:\/\/api\.example\.com\/cms\? 'delpaths([["result","ad_banner"]])'""",
+                r"""http-response-jq ^https?:\/\/api\.example\.com\/cms\? 'delpaths([["result","ad_banner"],["result","ad_popup"]])'""",
+                r"""http-response-jq ^https:\/\/api\.example\.com\/keep\? 'delpaths([["result","only_here"]])'""",
+                r"""http-response-jq ^https?:\/\/api\.example\.com\/keep\? 'delpaths([["result","other"]])'""",
+            ]
+        )
+
+        compacted = build_module.compact_body_rewrite(body)
+        lines = [line for line in compacted.splitlines() if line.strip()]
+
+        # cms https-only group is a strict subset of the https? group: dropped.
+        # keep https-only group has a path the broader group lacks: retained.
+        self.assertEqual(len(lines), 3)
+        self.assertIn("only_here", compacted)
+
     def test_map_local_compaction_only_merges_identical_responses(self) -> None:
         body = "\n".join(
             [

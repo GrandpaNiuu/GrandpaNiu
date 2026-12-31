@@ -1,5 +1,33 @@
 # AI Maintenance Worklog
 
+## 2027-01-01 Performance Burden Audit + Safe Optimizations
+
+### Task summary
+Audit Fusion phone burden (scripts, MITM, size, rules) and implement conclusive function-preserving optimizations only.
+
+### Starting branch and status
+main, clean tree at 2871272.
+
+### Files changed
+scripts/build_module.py (delpaths merge + https-subset drop), Scripts/app-cleaner-active.conf (host-anchored pattern), Rewrite/Sources/Apps/dong-hua-feng.conf + scripts/sync_upstream_app_modules.py postprocess (http-only), tests, records.
+
+### Reason
+Quark open-cms had 703 single-path delpaths lines duplicating a merged legacy line with the identical path set; app-cleaner `.*(token)` body-buffered any URL containing a token in path/query; Bahamut script ran twice on https token/m3u8.
+
+### Commands and validation
+Builder --profile fusion --release --check passed (2,784,508 bytes, 1990 lines, Body Rewrite 654, MITM 1188, Script 41/70); 111 unit tests passed; quality_gate and validate_repository passed; Quark path set identical before/after (703). Generated outputs reverted.
+
+### Risks
+Merged delpaths line is ~30KB (within 50KB line budget); jq delpaths union semantics verified locally. No-consumer MITM hosts (211) intentionally not removed without proof. Static validation cannot prove device behavior; Quark/Bahamut spot-check pending.
+
+### Self-Review
+- Not good enough: burden ranking is static (pattern breadth/frequency class), no on-device profiling.
+- Risk reduced: only equivalence-provable changes implemented; tradeoffs listed for owner instead of silently disabling features.
+- Check first next time: Module Factory result and Quark/Bahamut device behavior.
+
+### Next step
+Push, confirm Module Factory green, owner decides tradeoffs.
+
 ## 2027-01-01 Spotify Upstream Switch
 
 ### Task summary

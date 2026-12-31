@@ -753,8 +753,29 @@ def compact_url_rewrite(body: str) -> str:
     return "\n".join(lines).strip() + ("\n" if lines else "")
 
 
+DELPATHS_OPERATION_RE = re.compile(r"^'delpaths\((\[.*\])\)'$")
+
+
+def parse_delpaths_operation(operation: str) -> list[list[Any]] | None:
+    match = DELPATHS_OPERATION_RE.match(operation.strip())
+    if not match:
+        return None
+    try:
+        paths = json.loads(match.group(1))
+    except json.JSONDecodeError:
+        return None
+    if not isinstance(paths, list) or not all(isinstance(path, list) for path in paths):
+        return None
+    return paths
+
+
 def compact_body_rewrite(body: str) -> str:
     groups: dict[tuple[str, str], list[str]] = {}
+    # Same verb+pattern delpaths lines (e.g. Quark open-cms shipped 703
+    # single-path lines) merge into one delpaths union: jq delpaths is
+    # idempotent and order-insensitive for a path set, so one regex match
+    # plus one jq run replaces hundreds of duplicate evaluations.
+    delpaths_groups: dict[tuple[str, str], list[list[Any]]] = {}
     passthrough: list[str] = []
     for raw in body.splitlines():
         line = raw.strip()
@@ -766,10 +787,38 @@ def compact_body_rewrite(body: str) -> str:
             passthrough.append(raw.rstrip())
             continue
         verb, pattern, operation = parts
-        groups.setdefault((verb, operation), []).append(pattern)
+        paths = parse_delpaths_operation(operation) if verb.endswith("-jq") else None
+        if paths is not None:
+            merged = delpaths_groups.setdefault((verb, pattern), [])
+            seen = {json.dumps(path, ensure_ascii=False) for path in merged}
+            for path in paths:
+                key = json.dumps(path, ensure_ascii=False)
+                if key not in seen:
+                    seen.add(key)
+                    merged.append(path)
+            continue
+        patterns = groups.setdefault((verb, operation), [])
+        if pattern not in patterns:
+            patterns.append(pattern)
+    # Drop an https-only delpaths group fully covered by the http-or-https
+    # variant of the same pattern with a superset of paths (legacy merged
+    # Quark line vs per-path app lines): it can never delete anything the
+    # broader line does not already delete on the same response.
+    for (verb, pattern), paths in list(delpaths_groups.items()):
+        if "https:" not in pattern or "https?:" in pattern:
+            continue
+        broader = delpaths_groups.get((verb, pattern.replace("https:", "https?:", 1)))
+        if broader is None:
+            continue
+        broader_keys = {json.dumps(path, ensure_ascii=False) for path in broader}
+        if all(json.dumps(path, ensure_ascii=False) in broader_keys for path in paths):
+            del delpaths_groups[(verb, pattern)]
     lines = [line for line in passthrough if line.strip()]
     for (verb, operation), patterns in sorted(groups.items()):
         lines.extend(compact_regex_group(patterns, prefix=f"{verb} ", suffix=f" {operation}"))
+    for (verb, pattern), paths in sorted(delpaths_groups.items()):
+        operation = "'delpaths(" + json.dumps(paths, ensure_ascii=False, separators=(",", ":")) + ")'"
+        lines.append(f"{verb} (?:{pattern}) {operation}")
     return "\n".join(lines).strip() + ("\n" if lines else "")
 
 

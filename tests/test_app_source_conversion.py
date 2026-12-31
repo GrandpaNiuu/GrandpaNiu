@@ -284,6 +284,20 @@ class ModuleAuditCleanupTests(unittest.TestCase):
         netease = (ROOT / "Rewrite/Sources/Apps/netease-music.conf").read_text(encoding="utf-8")
         self.assertNotIn("wyres.js", netease)
 
+    def test_dong_hua_feng_script_narrowed_to_http_only(self) -> None:
+        # bahamut-anime already runs the same script on https endpoints;
+        # the fmz200 copy must not run it a second time there.
+        source = r"x = type=http-response,pattern=^https?://api\.gamer\.com\.tw/mobile_app/anime/v\d/(token|m3u8).php\?,requires-body=1,script-path=https://example.com/BahamutAnimeAds.js"
+        converted = sync.postprocess_converted_source({"id": "dong-hua-feng"}, source)
+        self.assertIn(r"pattern=^http://api\.gamer\.com\.tw/mobile_app/anime", converted)
+        dong = (ROOT / "Rewrite/Sources/Apps/dong-hua-feng.conf").read_text(encoding="utf-8")
+        self.assertIn(r"pattern=^http://api\.gamer\.com\.tw/mobile_app/anime", dong)
+
+    def test_app_cleaner_pattern_is_host_anchored(self) -> None:
+        active = (ROOT / "Scripts/app-cleaner-active.conf").read_text(encoding="utf-8")
+        self.assertIn(r"pattern=^https?:\/\/[^\/]*(", active)
+        self.assertNotIn(r"pattern=^https?:\/\/.*(", active)
+
     def test_spotify_module_removed(self) -> None:
         manifest = (ROOT / "Rewrite/Remotes/app-modules.json").read_text(encoding="utf-8")
         self.assertNotIn('"id": "spotify"', manifest)

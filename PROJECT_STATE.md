@@ -2,7 +2,17 @@
 
 Last updated: 2026-12-31 23:20 +08:00
 
+## 2027-01-01 Performance Burden Audit + Safe Optimizations
+
+- Audit: Fusion burden is MITM scope (1188 tokens, 33 canonical wildcards, 79 `*` tokens) + per-request scripts/body rewrites, not rule count (1201 rules, 512 pre-matching, 28 IP-CIDR, 3 QUIC AND rules). Section bytes before: Map Local 79.7% (Xiaojukeji payload 2,269,910 chars = 78.6% of module), Body Rewrite 10.2%, URL Rewrite 6.5%, Rule 2.0%, Script 0.8%, MITM line 0.8%. 211 MITM tokens have no statically parsed consumer, but repo decision (2026-07-10) forbids deleting no-consumer hosts without proof; left as owner tradeoff.
+- Biggest conclusive win: Quark open-cms shipped 703 single-path delpaths lines duplicating one merged legacy line with the identical 703-path set. Builder `compact_body_rewrite` now merges same verb+pattern delpaths into one union and drops https-only delpaths groups covered by the https? superset variant. Body Rewrite 1447 -> 654 lines, module 2,886,181 -> 2,784,508 bytes, lines 2783 -> 1990, MITM/Script unchanged.
+- app-cleaner pattern host-anchored (`[^/]*(tokens)[^/]*(/|$)` instead of `.*(tokens)`): tokens must be in hostname, unrelated URLs containing a token in path/query are no longer body-buffered. Intended host matches verified.
+- Bahamut duplicate script: dong-hua-feng copy narrowed to http-only (converter postprocess + source), bahamut-anime already runs same script on https token/m3u8/video_src.
+- Validation: Builder fusion --check passed, 111 unit tests, quality_gate and validate_repository passed; Quark delpaths path set verified identical (703 paths, 704 lines -> 1). Generated outputs reverted for Module Factory.
+- Tradeoffs left for owner: disable/narrow heavy scripts (YouTube/Bilibili/Zhihu duplicates, app-cleaner generic batch, 571KB script bundle routes), Xiaojukeji split/optional module, QUIC scope, 211 no-consumer MITM tokens review.
+
 ## 2027-01-01 Spotify Module Removed (Owner Decision)
+
 
 - Owner decided against keeping any Spotify module after the LOWERTOP switch excluded the premium-unlock proto entry: neither LOWERTOP nor the previous app2smile module is retained. Removed manifest/sync entries, Apps/Scripts sources, Script.conf entries, Meta.conf lyrics arguments, Spotify MITM hostnames, header rewrite, core-token checks, release-module spec, and converter Spotify postprocessing/upstream allowlist. Kelee `Spotify_remove_ads.lpx` is in `KELEE_EXCLUDED_BASES` so discovery cannot re-add it.
 - Validation: Builder fusion --check passed, generated Fusion contains zero spotify/spclient references (2,886,181 bytes, 2783 lines, MITM 1188, Script 41/70); 107 unit tests and validate_repository passed. Generated outputs reverted for Module Factory; residual deleted files require browser deletion (connector cannot delete).

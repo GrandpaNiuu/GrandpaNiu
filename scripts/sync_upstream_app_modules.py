@@ -1514,6 +1514,19 @@ def postprocess_kfc_source(text: str) -> str:
     return text.replace(r"res\.kfc\.com.\cn", r"res\.kfc\.com\.cn")
 
 
+def postprocess_dong_hua_feng_source(text: str) -> str:
+    """Avoid running the Bahamut script twice on HTTPS playback endpoints.
+
+    bahamut-anime (NobyDa) already covers https token/m3u8/video_src with the
+    same script-path; this fmz200 copy only adds plain-http coverage, so
+    narrow its script pattern to http-only.
+    """
+    return text.replace(
+        r"pattern=^https?://api\.gamer\.com\.tw/mobile_app/anime",
+        r"pattern=^http://api\.gamer\.com\.tw/mobile_app/anime",
+    )
+
+
 def inline_remote_jq_file(text: str) -> str:
     """Replace __REMOTE_JQ__:<url> placeholders with the fetched jq program."""
     if "__REMOTE_JQ__:" not in text:
@@ -1547,6 +1560,8 @@ def postprocess_converted_source(record: dict[str, Any], text: str) -> str:
         return apply_bilibili_comic_overlay(text)
     if str(record.get("id")) == "kfc":
         return postprocess_kfc_source(text)
+    if str(record.get("id")) == "dong-hua-feng":
+        return postprocess_dong_hua_feng_source(text)
     return text
 
 

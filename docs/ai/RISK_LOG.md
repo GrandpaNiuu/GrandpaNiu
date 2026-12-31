@@ -2,6 +2,10 @@
 
 Last updated: 2026-12-31 22:55 +08:00
 
+## 2027-01-01 Performance Optimization Risk Note
+
+Risk level: low. Changes are equivalence-preserving by construction (delpaths union, https-subset drop only under superset proof, host-anchored cleaner pattern, duplicate script narrowing to http where https already covered by identical script). Playback-adjacent Bahamut endpoint keeps https coverage via bahamut-anime. Remaining risk: merged ~30KB jq line client parsing, and static-only validation; device spot-check Quark and Bahamut.
+
 ## 2027-01-01 Spotify LOWERTOP Risk Note
 
 Risk level: medium. Playback-adjacent scripts (connect-state, scrollsita, extended-metadata) and MITM on spclient hosts; lyrics/translation sends song metadata and lyrics text to third-party translation/lyrics APIs by upstream default. Paid-tier account-attribute patching entry excluded in converter postprocess; previous app2smile entry with same behavior removed. QUIC reject for spotify.com kept as upstream. Rollback: revert manifest source_url and Spotify script sources to previous commit.
