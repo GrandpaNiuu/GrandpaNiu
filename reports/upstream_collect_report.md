@@ -1,6 +1,6 @@
 # 候选源收集报告
 
-- 日期：2026-12-31
+- 日期：2027-01-01
 - 候选总数：12
 - 新增远程规则源：0
 - 新增本地规则组：0
@@ -10,7 +10,7 @@
 - 收集前 Root/Release 是否一致：是
 - 收集后 Root/Release 是否一致：是
 
-本收集器保持保守：不搜索全网，只读取 `Rewrite/Remotes/candidates.json`，拒绝风险词和不可信仓库，pending 脚本不会进入模块，也不会自动替换 Spotify / YouTube / 知乎核心项。
+本收集器保持保守：不搜索全网，只读取 `Rewrite/Remotes/candidates.json`，拒绝风险词和不可信仓库，pending 脚本不会进入模块，也不会自动替换 YouTube / 知乎核心项。
 
 ## 新增远程规则源
 - 无
