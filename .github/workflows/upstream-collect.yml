@@ -59,13 +59,11 @@ jobs:
             Rewrite/Remotes \
             Rewrite/Sources/Meta.conf \
             Rules/direct.list \
-            Rules/spotify-direct.list \
             Rules/youtube-direct.list \
             Rules/reject.list \
             Rules/app-clean.list \
             Rules/web-ads.list \
             Rules/converted \
-            Scripts/spotify.conf \
             Scripts/youtube.conf \
             Scripts/app-clean.conf \
             Scripts/generated \
