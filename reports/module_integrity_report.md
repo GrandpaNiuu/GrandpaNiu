@@ -21,7 +21,7 @@
 | `Rule` | 1201 |
 | `URL Rewrite` | 40 |
 | `Header Rewrite` | 1 |
-| `Body Rewrite` | 1447 |
+| `Body Rewrite` | 654 |
 | `Map Local` | 37 |
 | `Script` | 41 |
 | `MITM` | 1 |
