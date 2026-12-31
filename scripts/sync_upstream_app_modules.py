@@ -29,7 +29,7 @@ BACKUP_ROOT = ROOT / "backup" / "upstream-app-modules"
 KELEE_CATALOG_URL = "https://hub.kelee.one/list.json"
 KELEE_UPSTREAM_PROJECT = "Kelee PluginHub"
 KELEE_USER_AGENT = "Loon/889 CFNetwork/1496.0.7 Darwin/23.5.0"
-SPOTIFY_STABLE_UPSTREAM_URL = "https://raw.githubusercontent.com/app2smile/rules/master/module/spotify.module"
+SPOTIFY_STABLE_UPSTREAM_URL = "https://raw.githubusercontent.com/LOWERTOP/Shadowrocket-First/main/Spotify.sgmodule"
 
 ALLOWED_SECTIONS = [
     "General",
@@ -668,7 +668,7 @@ def suspicious_reason(text: str) -> str:
 
 
 def allow_known_spotify_upstream(module_id: str, source_url: str, reason: str) -> bool:
-    """Allow the pinned app2smile Spotify source despite upstream wording."""
+    """Allow the pinned LOWERTOP Spotify source despite upstream wording."""
     return module_id == "spotify" and source_url == SPOTIFY_STABLE_UPSTREAM_URL and bool(reason)
 
 
@@ -1544,6 +1544,39 @@ def inline_remote_jq_file(text: str) -> str:
     return "\n".join(lines).rstrip() + "\n"
 
 
+def postprocess_spotify_source(text: str) -> str:
+    """Drop the upstream spotify-proto entry: it patches account attributes
+    to premium (catalogue/type/player-license=premium, offline/on-demand
+    true, product-expiry +1 year), i.e. paid-membership unlock, which repo
+    policy forbids. The header-del rewrite only supports that patch (bypasses
+    304 on customize/nebula/remote-config), so it is dropped with it. All
+    other upstream content (rules, URL/Map Local rewrites, home/search/
+    lyrics scripts, arguments and defaults) is kept unmodified; the shared
+    Spotify.js dispatcher only runs the proto patch for those endpoints, so
+    excluding the entry fully disables it."""
+    out: list[str] = []
+    for raw in text.splitlines():
+        stripped = raw.strip()
+        if stripped.startswith("spotify-proto") and "type=http-response" in stripped:
+            out.append("# spotify-proto excluded: upstream entry patches account attributes to paid tier; not admitted per repo policy")
+            continue
+        if "header-del if-none-match" in stripped and (
+            "user-customization-service" in stripped or "nebula" in stripped or "remote-config-resolver" in stripped
+        ):
+            continue
+        out.append(raw)
+    # Drop section headers left empty by the exclusion above.
+    cleaned: list[str] = []
+    for index, line in enumerate(out):
+        if line.strip().startswith("[") and line.strip().endswith("]"):
+            following = [item.strip() for item in out[index + 1 :]]
+            active = next((item for item in following if item), "")
+            if not active or active.startswith("["):
+                continue
+        cleaned.append(line)
+    return "\n".join(cleaned).rstrip() + "\n"
+
+
 def postprocess_converted_source(record: dict[str, Any], text: str) -> str:
     text = inline_remote_jq_file(text)
     text = inline_remote_map_local_data(text)
@@ -1553,6 +1586,8 @@ def postprocess_converted_source(record: dict[str, Any], text: str) -> str:
         return apply_bilibili_comic_overlay(text)
     if str(record.get("id")) == "kfc":
         return postprocess_kfc_source(text)
+    if str(record.get("id")) == "spotify":
+        return postprocess_spotify_source(text)
     return text
 
 

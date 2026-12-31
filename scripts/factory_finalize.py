@@ -15,7 +15,7 @@ REPORT = ROOT / "reports" / "factory_finalize_report.md"
 FACTORY_REPORT = ROOT / "reports" / "module_factory_report.md"
 DIFF_REPORT = ROOT / "reports" / "module_factory_diff_report.md"
 EXPECTED_UPDATE_URL = "#!update-url=https://grandpaniuu.github.io/GrandpaNiu/Ronghemokuai.sgmodule"
-CORE_TOKENS = ("spotify-json", "spotify-proto", "youtube.response", "zhihu-enhance")
+CORE_TOKENS = ("spotify-home", "spotify-lyrics", "youtube.response", "zhihu-enhance")
 
 
 def read(path: Path) -> str:
@@ -83,7 +83,7 @@ def script_name(line: str) -> str:
 def is_spotify_script(line: str) -> bool:
     name = script_name(line)
     low = line.lower()
-    return name in {"spotify-json", "spotify-proto"} or "spclient" in low and "spotify" in low
+    return name.startswith("spotify-") or "spclient" in low and "spotify" in low
 
 
 def is_youtube_script(line: str) -> bool:
@@ -172,7 +172,7 @@ def patch_factory_report(stats: dict[str, int | bool]) -> None:
         f"- Release 已同步回根目录主模块：{'yes' if stats['same'] else 'no'}",
         f"- 同步后 diff lines：{stats['diff_lines']}",
         "- Scripts/spotify.conf 仅保留 Spotify 核心脚本。",
-        "- 其他 app2smile 脚本归入 Scripts/app-clean.conf。",
+        "- 其他 app 脚本归入 Scripts/app-clean.conf。",
         "",
     ])
     if "## Finalize 后状态" not in text:

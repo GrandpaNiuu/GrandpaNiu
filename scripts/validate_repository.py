@@ -28,8 +28,8 @@ REQUIRED_MARKERS = (
     "[Map Local]",
     "[Script]",
     "[MITM]",
-    "spotify-json",
-    "spotify-proto",
+    "spotify-home",
+    "spotify-lyrics",
     "youtube.response",
     "zhihu-enhance",
     "bilibili.protobuf.request.js",
@@ -429,8 +429,10 @@ def validate_scripts() -> None:
     youtube_text = read_text(ROOT / "Scripts" / "youtube.conf")
     app_text = read_text(ROOT / "Scripts" / "app-clean.conf")
 
-    if "spotify-json" not in spotify_text or "spotify-proto" not in spotify_text:
-        fail("Scripts/spotify.conf must contain the app2smile Spotify JSON/protobuf scripts")
+    if "spotify-home" not in spotify_text or "spotify-lyrics" not in spotify_text:
+        fail("Scripts/spotify.conf must contain the LOWERTOP Spotify home/lyrics scripts")
+    if any(line.strip().startswith("spotify-proto") and "type=" in line for line in spotify_text.splitlines()):
+        fail("Scripts/spotify.conf must not contain spotify-proto (premium unlock entry)")
     if "youtube.response" not in youtube_text:
         fail("Scripts/youtube.conf must contain youtube.response")
     if "zhihu-enhance" not in read_text(ROOT / "Scripts" / "zhihu-enhance.conf"):

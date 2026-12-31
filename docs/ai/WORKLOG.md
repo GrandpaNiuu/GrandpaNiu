@@ -1,5 +1,34 @@
 # AI Maintenance Worklog
 
+## 2027-01-01 Spotify Upstream Switch
+
+### Task summary
+Add LOWERTOP/Shadowrocket-First Spotify module with upstream sync, unmodified except paid-tier entry exclusion.
+
+### Starting branch and status
+main, clean tree at 5f4b8c6.
+
+### Files changed
+Manifest spotify source_url/upstream; Apps/spotify.conf regenerated via converter; Scripts/spotify.conf and Rewrite/Sources/Script.conf script lines; Meta.conf Spotify arguments; converter postprocess_spotify_source; core-token/protected-pattern updates in build/validate/audit/collect/health/refine scripts; regression test; records.
+
+### Reason
+Owner requested module added with upstream pull, no editorial changes. Audit confirmed spotify-proto patches account attributes to premium (unlock), forbidden by repo policy; separable by entry, excluded. Existing app2smile spotify-proto had identical behavior and was removed in the switch.
+
+### Commands and validation
+Fetched upstream module + Spotify.js and audited patch logic/data flows. Builder --profile fusion --release --check passed (2,890,421 bytes, MITM 1193, Script 47/70); 107 unit tests passed; validate_repository passed; generated Fusion contains 6 LOWERTOP script lines and no spotify-proto/spotify-json. Generated outputs reverted.
+
+### Risks
+Lyrics third-party data flow by upstream default; playback-adjacent protobuf scripts not device-tested; upstream script is large merged file, future updates need diff review for proto entry reappearing under new name.
+
+### Self-Review
+- Not good enough: script audit was static; home/search/lyrics runtime behavior unverified.
+- Risk reduced: converter-level exclusion + regression test + validator guard, so sync cannot silently restore the entry.
+- Check first next time: device retest results and first scheduled sync diff for Spotify.
+
+### Next step
+Push, Module Factory rebuild, owner device retest.
+
+
 ## 2026-07-16 03:16 - Conservative Module Complexity Work Record
 
 ### Task

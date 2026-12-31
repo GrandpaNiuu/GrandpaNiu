@@ -33,16 +33,15 @@ USER_AGENT = "GrandpaNiu-DailyAudit/1.0 (+https://github.com/GrandpaNiuu/Grandpa
 TIMEOUT_SECONDS = 25
 REQUIRED_SECTIONS = {"Rule", "Script", "MITM"}
 KNOWN_SECTIONS = {"Rule", "URL Rewrite", "Header Rewrite", "Body Rewrite", "Map Local", "Script", "MITM"}
-CORE_TOKENS = ("spotify-json", "spotify-proto", "youtube.response")
+CORE_TOKENS = ("spotify-home", "spotify-lyrics", "youtube.response")
 
 PROTECTED_PATTERNS = (
-    "spotify-json",
-    "spotify-proto",
+    "spotify-home",
+    "spotify-lyrics",
     "youtube.response",
     "spclient.wg.spotify.com",
-    "raw.githubusercontent.com/app2smile/rules/master/js/spotify-json.js",
-    "raw.githubusercontent.com/app2smile/rules/master/js/spotify-proto.js",
-    "raw.githubusercontent.com/app2smile/rules/master/module/spotify.module",
+    "raw.githubusercontent.com/LOWERTOP/Shadowrocket-First/main/JS/Spotify.js",
+    "raw.githubusercontent.com/LOWERTOP/Shadowrocket-First/main/Spotify.sgmodule",
     "Maasea/sgmodule",
     "blackmatrix7/ios_rule_script",
     "Cats-Team/AdRules",
@@ -387,7 +386,7 @@ def generate_report(
     ok_count = len(results) - len(failed_today)
     two_days = [url for url, record in history.items() if int(record.get("fail_count", 0)) == 2]
     three_days = [url for url, record in history.items() if int(record.get("fail_count", 0)) >= 3]
-    spotify_ok = all(token in "\n".join(lines) for token in ("spotify-json", "spotify-proto"))
+    spotify_ok = all(token in "\n".join(lines) for token in ("spotify-home", "spotify-lyrics"))
     youtube_ok = "youtube.response" in "\n".join(lines)
     update_ok = EXPECTED_UPDATE_URL in "\n".join(lines)
 

@@ -2,6 +2,11 @@
 
 Last updated: 2026-12-31 22:55 +08:00
 
+## 2027-01-01 Spotify LOWERTOP Risk Note
+
+Risk level: medium. Playback-adjacent scripts (connect-state, scrollsita, extended-metadata) and MITM on spclient hosts; lyrics/translation sends song metadata and lyrics text to third-party translation/lyrics APIs by upstream default. Paid-tier account-attribute patching entry excluded in converter postprocess; previous app2smile entry with same behavior removed. QUIC reject for spotify.com kept as upstream. Rollback: revert manifest source_url and Spotify script sources to previous commit.
+
+
 ## 2027-01-01 Meituan Waimai Option B Risk Note
 
 Risk level: low. Ordering/payment-adjacent app, but change is domain-level REJECT of Shark ad/tracking SDK hosts only; no wmapi endpoint, order, coupon, wallet, login, or delivery traffic is rewritten or scripted.

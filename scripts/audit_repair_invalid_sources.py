@@ -46,12 +46,11 @@ GITHUB_RAW_RE = re.compile(r"^https://raw\.githubusercontent\.com/([^/]+)/([^/]+
 GITHUB_BLOB_RE = re.compile(r"^https://github\.com/([^/]+)/([^/]+)/blob/([^/]+)/(.+)$")
 DOMAIN_SET_VALUE_RE = re.compile(r"^(?:\+\.)?(?:\*\.)?\.?[A-Za-z0-9_][A-Za-z0-9_.-]*[A-Za-z0-9_]$|^localhost$", re.I)
 PROTECTED_PATTERNS = (
-    "spotify-json",
-    "spotify-proto",
+    "spotify-home",
+    "spotify-lyrics",
     "youtube.response",
-    "raw.githubusercontent.com/app2smile/rules/master/js/spotify-json.js",
-    "raw.githubusercontent.com/app2smile/rules/master/js/spotify-proto.js",
-    "raw.githubusercontent.com/app2smile/rules/master/module/spotify.module",
+    "raw.githubusercontent.com/LOWERTOP/Shadowrocket-First/main/JS/Spotify.js",
+    "raw.githubusercontent.com/LOWERTOP/Shadowrocket-First/main/Spotify.sgmodule",
     "Maasea/sgmodule",
     "Ronghemokuai.sgmodule",
     EXPECTED_UPDATE_URL,

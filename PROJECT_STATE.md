@@ -2,6 +2,13 @@
 
 Last updated: 2026-12-31 23:20 +08:00
 
+## 2027-01-01 Spotify Upstream Switch (LOWERTOP, Proto Entry Excluded)
+
+- Spotify upstream switched from app2smile/rules to LOWERTOP/Shadowrocket-First `Spotify.sgmodule` (Reukix-based, home/search ad removal + lyrics completion/bilingual translation). Manifest sync enabled; converter postprocess keeps all upstream content, arguments and defaults unmodified except one entry.
+- Excluded: `spotify-proto` script entry and its header-del rewrite. Audit of Spotify.js `modifyAttributes` confirmed paid-tier patching (catalogue/type/player-license=premium, offline/on-demand true, product-expiry +1 year). The shared script dispatcher only runs that patch for bootstrap/customize/nebula/remote-config endpoints, so excluding the entry fully disables it. Previous app2smile spotify-proto did the same patching and is removed with the switch.
+- Lyrics translation sends song title/artist/duration and lyrics text to NetEase, Baidu (opt-in keys), Edge, Tencent TranSmart, Google and MyMemory per upstream defaults (歌词补全/歌词翻译 default true); no account token/cookie data found in script audit. Arguments plumbed into Meta.conf with upstream defaults; Baidu account/key remain placeholders.
+- Validation: Builder fusion --check passed (2,890,421 bytes, 2794 lines, MITM 1193, Script 47/70), 107 unit tests, validate_repository passed. Generated outputs reverted for Module Factory.
+
 ## 2027-01-01 Meituan Waimai Admission Option B (Rules Only)
 
 - Admission audit of xingjiu29/Meituan-Waimai concluded against full admission: 3-day-old repo, no license, minified script rewriting order/coupon/wallet-adjacent wmapi endpoints, QUIC/HTTPDNS blocking, 30 IP-CIDR REJECTs, default hiding 神券/资产/钱包. Owner chose option B: absorb only low-risk domain rules.

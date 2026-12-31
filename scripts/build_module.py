@@ -104,7 +104,7 @@ REWRITE_ACTIONS = (
     " header",
 )
 REQUIRED_SECTIONS = set(SECTION_ORDER)
-CORE_TOKENS = ("spotify-json", "spotify-proto", "youtube.response", "zhihu-enhance")
+CORE_TOKENS = ("spotify-home", "spotify-lyrics", "youtube.response", "zhihu-enhance")
 EXPECTED_UPDATE_URL = "#!update-url=https://grandpaniuu.github.io/GrandpaNiu/Ronghemokuai.sgmodule"
 SECTION_RE = re.compile(r"^\[([^\]]+)\]\s*$")
 SCRIPT_NAME_RE = re.compile(r"^\s*([^#\s][^=]+?)\s*=")
@@ -141,8 +141,15 @@ FUSION_ARGUMENT_NAMES = {
     "字幕翻译语言",
     "歌词翻译语言",
     "启用调试模式",
+    "歌词补全",
+    "歌词翻译",
+    "译文在前",
+    "翻译语言",
+    "百度翻译",
+    "翻译账户",
+    "翻译密钥",
 }
-PRESERVE_APP_SCRIPT_NAMES = {"bilibili", "youtube"}
+PRESERVE_APP_SCRIPT_NAMES = {"bilibili", "youtube", "spotify"}
 MITM_DEEP_FEATURE_SECTIONS = ("URL Rewrite", "Header Rewrite", "Body Rewrite", "Map Local", "Script")
 MITM_FORCE_KEEP_TOKENS = (
     "grpc.biliapi.net",

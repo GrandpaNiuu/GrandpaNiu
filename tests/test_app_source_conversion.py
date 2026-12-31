@@ -287,3 +287,35 @@ class ModuleAuditCleanupTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class SpotifyUpstreamTests(unittest.TestCase):
+    def test_proto_premium_unlock_entry_is_excluded(self) -> None:
+        upstream = "\n".join(
+            [
+                "#!name=Spotify",
+                "#!arguments=歌词补全:true,歌词翻译:true",
+                "[Rule]",
+                "DOMAIN,aet.spotify.com,REJECT",
+                "[Header Rewrite]",
+                r"http-request ^https://spclient\.wg\.spotify\.com/(?:user-customization-service/v1/customize|nebula/v1/configuration/attributes)$ header-del if-none-match",
+                "[Script]",
+                "spotify-lyrics = type=http-response,pattern=^https://spclient\\.wg\\.spotify\\.com/color-lyrics/,script-path=https://raw.githubusercontent.com/LOWERTOP/Shadowrocket-First/main/JS/Spotify.js?v=4,argument=Lyrics={{{歌词补全}}}",
+                "spotify-proto = type=http-response,pattern=^https://spclient\\.wg\\.spotify\\.com/bootstrap/v1/bootstrap,script-path=https://raw.githubusercontent.com/LOWERTOP/Shadowrocket-First/main/JS/Spotify.js?v=4",
+                "[MITM]",
+                "hostname = %APPEND% spclient.wg.spotify.com",
+            ]
+        )
+        record = {
+            "id": "spotify",
+            "name": "Spotify",
+            "source_url": sync.SPOTIFY_STABLE_UPSTREAM_URL,
+            "risk": "high",
+        }
+        converted, _ = sync.converted_source(record, upstream)
+        result = sync.postprocess_converted_source(record, converted)
+        self.assertIn("spotify-lyrics", result)
+        self.assertIn("歌词补全:true", result)
+        self.assertNotIn("spotify-proto =", result)
+        self.assertNotIn("header-del if-none-match", result)
+        self.assertNotIn("[Header Rewrite]", result)

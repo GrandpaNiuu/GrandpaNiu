@@ -92,14 +92,13 @@ RULE_FEATURES = (
 )
 SCRIPT_FEATURES = ("$done", "$request", "$response", "function ", "const ", "let ", "var ", "JSON.parse")
 PROTECTED_PATTERNS = (
-    "spotify-json",
-    "spotify-proto",
+    "spotify-home",
+    "spotify-lyrics",
     "youtube.response",
     "spclient.wg.spotify.com",
     "*.spclient.spotify.com",
-    "raw.githubusercontent.com/app2smile/rules/master/js/spotify-json.js",
-    "raw.githubusercontent.com/app2smile/rules/master/js/spotify-proto.js",
-    "raw.githubusercontent.com/app2smile/rules/master/module/spotify.module",
+    "raw.githubusercontent.com/LOWERTOP/Shadowrocket-First/main/JS/Spotify.js",
+    "raw.githubusercontent.com/LOWERTOP/Shadowrocket-First/main/Spotify.sgmodule",
     "Maasea/sgmodule",
 )
 

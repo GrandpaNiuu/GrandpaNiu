@@ -2,6 +2,11 @@
 
 Last updated: 2026-12-31 23:20 +08:00
 
+## Current Spotify Upstream Switch Task
+
+Status: implemented and locally validated; pending push, Module Factory output and device retest (playback, home ads, bilingual lyrics, login, offline).
+
+
 ## Current Meituan Waimai Option B Task
 
 Status: implemented and locally validated; pending Module Factory output and device spot-check.

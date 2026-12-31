@@ -2,6 +2,12 @@
 
 Last updated: 2026-12-31 23:20 +08:00
 
+## 2027-01-01 Spotify Handoff
+
+- Do not re-add `spotify-proto` (LOWERTOP or app2smile): it patches Spotify account attributes to paid tier. `postprocess_spotify_source` in the sync converter drops it and its header-del rewrite on every sync; regression test locks this.
+- Spotify script lines exist in three places that must stay consistent: `Rewrite/Sources/Apps/spotify.conf` (synced), `Scripts/spotify.conf`, `Rewrite/Sources/Script.conf`. Arguments live in Meta.conf + Apps/spotify.conf with upstream defaults.
+- Device retest pending: playback, home/search ads, bilingual lyrics, login, offline/download behavior for genuine premium accounts.
+
 ## 2027-01-01 Meituan Waimai Option B Handoff
 
 - Do not admit xingjiu29 script, QUIC/HTTPDNS blocking, IP-CIDR REJECTs, or 神券/钱包 hiding without a new owner decision and device test; audit rationale is in PROJECT_STATE 2027-01-01 Option B entry.
