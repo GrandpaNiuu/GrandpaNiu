@@ -1,6 +1,6 @@
 # Automation Gap Report
 
-- Generated at: 2027-01-01 00:51:24 +0800
+- Generated at: 2027-01-01 01:07:32 +0800
 - Blocking gaps: 0
 
 ## Blocking Gaps
@@ -10,7 +10,7 @@
 ## Covered Automation Areas
 
 - Fusion public entries are byte-identical.
-- App source files: 397; Release app modules: 397.
+- App source files: 396; Release app modules: 396.
 - Android branches checked: 4; Windows v2rayN output checked.
 - Scheduled workflows checked: 7; writer workflows checked: 9.
 - Quality-gate workflows provide authenticated Actions status access instead of relying on anonymous API limits.

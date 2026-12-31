@@ -7,35 +7,35 @@
 
 ## Summary
 
-- generated_at: `2027-01-01T00:51:00.044384+08:00`
+- generated_at: `2027-01-01T01:07:13.510405+08:00`
 - mode: `equivalent`
-- baseline hostname tokens: `2055`
-- baseline unique hostname tokens: `1238`
-- normalized hostname tokens: `1193`
+- baseline hostname tokens: `2049`
+- baseline unique hostname tokens: `1233`
+- normalized hostname tokens: `1188`
 - same normalized hostname set: `False`
 - same MITM coverage under matcher contract: `True`
 - matcher contract: `shadowrocket-mitm-suffix-wildcard-v1`
-- non-MITM semantic fingerprint: `9797fa5efb4c75c11fea981b8c06288fffc1345a10e229a366b887ec65db4db0`
-- non-MITM fingerprint lines: `2778`
-- wildcard count before: `34`
-- wildcard count after: `34`
-- strict duplicate tokens removed: `817`
+- non-MITM semantic fingerprint: `52e819351526db26bf41a511a912d63cc9bb1960b95befbbbfd6e5aa467fab5b`
+- non-MITM fingerprint lines: `2767`
+- wildcard count before: `33`
+- wildcard count after: `33`
+- strict duplicate tokens removed: `816`
 - proved wildcard reductions: `0`
 - attempted wildcard reductions: `0`
 - semantically redundant exact tokens removed: `45`
 - attempted semantically redundant removals: `45`
-- opaque retained count: `174`
+- opaque retained count: `165`
 - reductions disabled by missing matcher proof: `0`
-- wildcard range reductions kept disabled: `34`
+- wildcard range reductions kept disabled: `33`
 - fallback: `False`
 - fallback reason: `none`
 
 ## Coverage Validation
 
 - passed: `True`
-- deep features: `1575`
+- deep features: `1566`
 - resolvable features: `1401`
-- opaque features: `174`
+- opaque features: `165`
 - baseline uncovered features: `43`
 - reasons: `none`
 

@@ -1,12 +1,11 @@
 # App 状态矩阵
 
-生成时间：2027-01-01 00:51:03 +0800
+生成时间：2027-01-01 01:07:15 +0800
 
 本矩阵是自动化质量总览。状态只表达仓库源头是否被自动扫描覆盖，以及是否满足可回滚、可审计的发布边界。
 
 | App 名称 | 所属类别 | 覆盖来源 | 所属入口 | 自动状态 | 风险等级 | 证据来源 | 发布策略 | 回滚路径 | 备注 |
 |---|---|---|---|---|---|---|---|---|---|
-| Spotify | 音乐 | MITM, Remote, Rewrite, Rule, Script | fusion | 自动门禁覆盖 | 中 | automated_quality_evidence.md / 静态扫描 | 随 Fusion 自动门禁发布 | 回滚 Rewrite、Rules、Scripts 中对应源头后重建 | 覆盖不等于效果承诺；用户反馈只进入 Issue 或后续修复输入 |
 | YouTube | 视频 | MITM, Remote, Rewrite, Rule, Script | fusion | 自动门禁覆盖 | 中 | automated_quality_evidence.md / 静态扫描 | 随 Fusion 自动门禁发布 | 回滚 Rewrite、Rules、Scripts 中对应源头后重建 | 覆盖不等于效果承诺；用户反馈只进入 Issue 或后续修复输入 |
 | 知乎 | 内容社区 | MITM, Remote, Rewrite, Rule, Script | fusion | 自动门禁覆盖 | 中 | automated_quality_evidence.md / 静态扫描 | 随 Fusion 自动门禁发布 | 回滚 Rewrite、Rules、Scripts 中对应源头后重建 | 覆盖不等于效果承诺；用户反馈只进入 Issue 或后续修复输入 |
 | Bilibili | 视频 | MITM, Remote, Rewrite, Rule, Script | fusion | 自动门禁覆盖 | 中 | automated_quality_evidence.md / 静态扫描 | 随 Fusion 自动门禁发布 | 回滚 Rewrite、Rules、Scripts 中对应源头后重建 | 覆盖不等于效果承诺；用户反馈只进入 Issue 或后续修复输入 |

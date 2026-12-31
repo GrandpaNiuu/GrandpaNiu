@@ -1,14 +1,14 @@
 # MITM / REJECT 风险台账
 
-- 生成时间：2027-01-01 00:51:03 +0800
-- 扫描 MITM hostname：802
-- 标记 MITM 风险项：168
-- 扫描 REJECT / rewrite reject 条目：4235
-- 标记 REJECT 风险项：2826
+- 生成时间：2027-01-01 01:07:15 +0800
+- 扫描 MITM hostname：798
+- 标记 MITM 风险项：164
+- 扫描 REJECT / rewrite reject 条目：4230
+- 标记 REJECT 风险项：2821
 - 高风险项：73
-- 中风险项：2921
-- 已映射到最终 MITM 合同的风险项：168
-- 最终成品中精确存在的 REJECT 风险项：820
+- 中风险项：2912
+- 已映射到最终 MITM 合同的风险项：164
+- 最终成品中精确存在的 REJECT 风险项：818
 
 ## 使用边界
 
@@ -138,15 +138,11 @@
 | MITM | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/netease-music.conf:28` | `final-exact` | `ipv4.music.163.com` | 命中敏感链路关键词 |
 | MITM | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/netease-news.conf:30` | `final-exact` | `interface.music.163.com` | 命中敏感链路关键词 |
 | MITM | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/netease-news.conf:30` | `final-exact` | `interface3?.music.163.com` | 命中敏感链路关键词 |
-| MITM | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/spotify.conf:40` | `final-exact` | `spclient.spotify.com` | 命中敏感链路关键词 |
-| MITM | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/spotify.conf:40` | `final-exact` | `spclient.wg.spotify.com` | 命中敏感链路关键词 |
 | MITM | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/tencent-video.conf:30` | `final-exact` | `vv.video.qq.com` | 命中敏感链路关键词 |
 | MITM | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/youku.conf:40` | `final-exact` | `push.m.youku.com` | 命中敏感链路关键词 |
 | MITM | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/youku.conf:40` | `final-exact` | `un-acs.youku.com` | 命中敏感链路关键词 |
 | MITM | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/youtube.conf:27` | `final-exact` | `youtubei.googleapis.com` | 命中敏感链路关键词 |
 | MITM | medium | 视频 / 音乐播放链路 / 通配 MITM | `Rewrite/Sources/Apps/i-qi-yi-video.conf:47` | `final-exact` | `*.iqiyi.com` | 命中敏感链路关键词；包含通配 MITM 范围 |
-| MITM | medium | 视频 / 音乐播放链路 / 通配 MITM | `Rewrite/Sources/Apps/spotify.conf:40` | `final-exact` | `*-spclient.wg.spotify.com` | 命中敏感链路关键词；包含通配 MITM 范围 |
-| MITM | medium | 视频 / 音乐播放链路 / 通配 MITM | `Rewrite/Sources/Apps/spotify.conf:40` | `final-exact` | `*spclient.spotify.com` | 命中敏感链路关键词；包含通配 MITM 范围 |
 | MITM | medium | 视频 / 音乐播放链路 / 通配 MITM | `Rewrite/Sources/Apps/youtube.conf:27` | `final-exact` | `*.googlevideo.com` | 命中敏感链路关键词；包含通配 MITM 范围 |
 | MITM | medium | 通配 MITM | `Rewrite/Sources/Apps/caixin-media.conf:33` | `final-exact` | `e*.caixin.com` | 包含通配 MITM 范围 |
 | MITM | medium | 通配 MITM | `Rewrite/Sources/Apps/caixin-media.conf:33` | `final-exact` | `g*.caixin.com` | 包含通配 MITM 范围 |
@@ -1730,7 +1726,6 @@
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/soul.conf:20` | `final-exact` | `IP-CIDR,47.243.147.125/32,REJECT` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/soul.conf:21` | `final-exact` | `IP-CIDR,120.27.235.201/32,REJECT` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/soul.conf:22` | `final-exact` | `IP-CIDR,121.196.197.147/32,REJECT` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/spotify.conf:17` | `source-only-or-compiled` | `^https:\/\/.*37i9dQZF1EYkqdzj48dyYq - reject` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/taobao-travel.conf:10` | `source-only-or-compiled` | `^https://acs\.m\.taobao\.com/gw/mtop\.fliggy\.crm\.screen\.predict/ - reject-dict` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/taobao-travel.conf:11` | `source-only-or-compiled` | `^https://acs\.m\.taobao\.com/gw/mtop\.fliggy\.tripzoo\.new\.couponlist/ - reject-dict` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/taobao-travel.conf:12` | `source-only-or-compiled` | `^https://acs\.m\.taobao\.com/gw/mtop\.trip\.my\.recommendcard/ - reject-dict` | 非明确广告关键词，需人工复核 |
@@ -2878,10 +2873,6 @@
 | REJECT | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/reel-short.conf:11` | `source-only-or-compiled` | `^https://(v-api\.crazymaplestudios\.com\|d1k8g7qaebqd28\.cloudfront\.net)/api/video/book/getPayModeV2$ - reject-dict` | 命中敏感链路关键词 |
 | REJECT | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/reel-short.conf:9` | `source-only-or-compiled` | `^https://(v-api\.crazymaplestudios\.com\|d1k8g7qaebqd28\.cloudfront\.net)/api/video/app/getSplashScreenConfig$ - reject-dict` | 命中敏感链路关键词 |
 | REJECT | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/soda-music.conf:18` | `source-only-or-compiled` | `^https://(beta-luna\.douyin\|api5-lq\.qishui)\.com/luna/listen-video/reminder\? - reject-dict` | 命中敏感链路关键词 |
-| REJECT | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/spotify.conf:11` | `final-exact` | `AND,((DOMAIN-SUFFIX,spotify.com),(PROTOCOL,QUIC)),REJECT` | 命中敏感链路关键词 |
-| REJECT | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/spotify.conf:12` | `final-exact` | `DOMAIN,aet.spotify.com,REJECT` | 命中敏感链路关键词 |
-| REJECT | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/spotify.conf:15` | `source-only-or-compiled` | `^https:\/\/(spclient\.wg\|.*-spclient)\.spotify\.com(:443)?\/pendragon - reject` | 命中敏感链路关键词 |
-| REJECT | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/spotify.conf:16` | `source-only-or-compiled` | `^https:\/\/.*-spclient\.spotify\.com(:443)?\/pam-view-service\/ - reject` | 命中敏感链路关键词 |
 | REJECT | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/taobao.conf:10` | `final-exact` | `DOMAIN,ems.youku.com,REJECT,extended-matching,pre-matching` | 命中敏感链路关键词 |
 | REJECT | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/tencent-video.conf:10` | `final-exact` | `DOMAIN,info4.video.qq.com,REJECT` | 命中敏感链路关键词 |
 | REJECT | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/tencent-video.conf:11` | `final-exact` | `DOMAIN,info6.video.qq.com,REJECT` | 命中敏感链路关键词 |

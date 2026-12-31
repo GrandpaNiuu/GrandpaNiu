@@ -1,9 +1,9 @@
 # 上游来源、许可证与可信分层报告
 
-- 生成时间：2027-01-01 00:51:03 +0800
-- App 同步记录：397
-- 远程规则 / 参考模块记录：40
-- 未记录 license 的来源：437
+- 生成时间：2027-01-01 01:07:15 +0800
+- App 同步记录：396
+- 远程规则 / 参考模块记录：39
+- 未记录 license 的来源：435
 
 ## 分层定义
 
@@ -16,8 +16,8 @@
 
 | 范围 | trusted | observe | reference_only | blocked |
 |---|---:|---:|---:|---:|
-| App modules | 0 | 389 | 8 | 0 |
-| Remote sources | 2 | 12 | 26 | 0 |
+| App modules | 0 | 388 | 8 | 0 |
+| Remote sources | 2 | 12 | 25 | 0 |
 
 ## 上游项目分布
 
@@ -30,7 +30,6 @@
 | app2smile/rules | 2 | qqnews, vgtime |
 | NobyDa/Script | 1 | bahamut-anime |
 | kokoryh/Sparkle | 1 | bilibili |
-| LOWERTOP/Shadowrocket-First | 1 | spotify |
 | Maasea/sgmodule | 1 | youtube |
 
 ## App 模块来源台账
@@ -356,7 +355,6 @@
 | sogou-input | 搜狗输入法 | observe | high | True | True | True | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/sogou-input.conf | fmz200/wool_scripts raw |
 | soufun | 房天下 (Soufun) | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/soufun.conf | fmz200/wool_scripts raw |
 | soul | Soul | observe | medium | True | True | False | QingRex/LoonKissSurge | 未记录 | unchanged | Rewrite/Sources/Apps/soul.conf | QingRex/LoonKissSurge raw |
-| spotify | Spotify | observe | high | True | True | True | LOWERTOP/Shadowrocket-First | 未记录 | updated | Rewrite/Sources/Apps/spotify.conf | LOWERTOP/Shadowrocket-First raw |
 | su-zhou-citizen-card | 智慧苏州 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | updated | Rewrite/Sources/Apps/su-zhou-citizen-card.conf | https://kelee.one/Tool/Loon/Lpx/SuZhouCitizenCard_remove_ads.lpx |
 | taobao | Taobao | observe | medium | True | True | False | QingRex/LoonKissSurge | 未记录 | unchanged | Rewrite/Sources/Apps/taobao.conf | QingRex/LoonKissSurge raw |
 | taobao-travel | 飞猪旅行 | observe | high | True | True | True | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/taobao-travel.conf | https://kelee.one/Tool/Loon/Lpx/TaobaoTravel_remove_ads.lpx |
@@ -455,7 +453,6 @@
 | rule_set | zirawell All AdBlock aggressive | reference_only | False | False | RULE-SET | REJECT | zirawell/R-Store | 未记录 | disabled in default remotes; use Rules/aggressive-ad-sources.list through testing profiles only | zirawell/R-Store raw |
 | rule_set | ACL4SSR BanEasyList | observe | True | False | RULE-SET | REJECT | ACL4SSR/ACL4SSR | 未记录 | trusted EasyList advertising supplement enabled for conservative collection | ACL4SSR/ACL4SSR raw |
 | rule_set | ACL4SSR BanEasyPrivacy | observe | True | False | RULE-SET | REJECT | ACL4SSR/ACL4SSR | 未记录 | trusted EasyPrivacy tracker supplement enabled for conservative collection | ACL4SSR/ACL4SSR raw |
-| reference_module | app2smile Spotify module | reference_only | False | True | module | reference | app2smile/rules | 未记录 | reference/source for Spotify app module; synced through Rewrite/Remotes/app-modules.json | app2smile/rules raw |
 | reference_module | app2smile Qidian module | reference_only | False | True | module | reference | app2smile/rules | 未记录 | reference only; extract source-first into Stable Plus after manual review | app2smile/rules raw |
 | reference_module | app2smile Bilibili module | reference_only | False | True | module | reference | app2smile/rules | 未记录 | reference only; extract source-first into Stable Plus after manual review | app2smile/rules raw |
 | reference_module | app2smile Tieba module | reference_only | False | True | module | reference | app2smile/rules | 未记录 | reference only; extract source-first into Stable Plus after manual review | app2smile/rules raw |

@@ -3,31 +3,21 @@
 - Public release strategy: single fusion module only
 - Fusion fallback source: `Release/Ronghemokuai.sgmodule`
 - Output directory: `Release/Modules`
-- Manual modules: 18
+- Manual modules: 17
 - Auto-discovered modules: 379
 - Auto-discovered generated modules: 379
-- Total module specs: 397
-- Generated modules: 397
+- Total module specs: 396
+- Generated modules: 396
 - Skipped empty modules: 0
 - Capability meaning: static section depth only; not a runtime success claim
 
 ## Capability summary
 
-- deep: 171
+- deep: 170
 - rewrite: 154
 - rule: 72
 - mitm-only: 0
 - empty: 0
-
-## GrandpaNiu Spotify
-- Source: `Rewrite/Sources/Apps/spotify.conf`
-- Discovery: manual
-- Capability: deep
-- Rule: 2
-- URL Rewrite: 3
-- Map Local: 2
-- Script: 6
-- MITM: 1
 
 ## GrandpaNiu YouTube
 - Source: `Rewrite/Sources/Apps/youtube.conf`

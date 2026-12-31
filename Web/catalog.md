@@ -27,7 +27,6 @@ Static section depth only; does not certify runtime effectiveness or device comp
 
 | Module | File | Source | Capability | Sections | URL |
 |---|---|---|---|---|---|
-| GrandpaNiu Spotify | `Release/Modules/spotify.sgmodule` | `Rewrite/Sources/Apps/spotify.conf` | deep | Rule:2, URL Rewrite:3, Map Local:2, Script:6, MITM:1 | https://raw.githubusercontent.com/GrandpaNiuu/GrandpaNiu/main/Release/Modules/spotify.sgmodule |
 | GrandpaNiu YouTube | `Release/Modules/youtube.sgmodule` | `Rewrite/Sources/Apps/youtube.conf` | deep | Rule:2, Map Local:1, Script:1, MITM:1 | https://raw.githubusercontent.com/GrandpaNiuu/GrandpaNiu/main/Release/Modules/youtube.sgmodule |
 | GrandpaNiu Zhihu | `Release/Modules/zhihu.sgmodule` | `Rewrite/Sources/Apps/zhihu.conf` | deep | Rule:10, URL Rewrite:3, Body Rewrite:5, Map Local:22, Script:10, MITM:1 | https://raw.githubusercontent.com/GrandpaNiuu/GrandpaNiu/main/Release/Modules/zhihu.sgmodule |
 | GrandpaNiu Bilibili | `Release/Modules/bilibili.sgmodule` | `Rewrite/Sources/Apps/bilibili.conf` | deep | Rule:35, Body Rewrite:21, Map Local:8, Script:8, MITM:1 | https://raw.githubusercontent.com/GrandpaNiuu/GrandpaNiu/main/Release/Modules/bilibili.sgmodule |

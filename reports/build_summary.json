@@ -1,31 +1,32 @@
 {
-  "generated_at": "2026-12-31T16:50:49.692211Z",
+  "generated_at": "2026-12-31T17:07:06.612869Z",
   "module": "Release/Ronghemokuai.sgmodule",
   "module_exists": true,
-  "module_size": 2890421,
+  "module_size": 2886181,
   "section_counts": {
     "Body Rewrite": 1447,
-    "Header Rewrite": 2,
+    "Header Rewrite": 1,
     "MITM": 1,
-    "Map Local": 39,
-    "Rule": 1203,
-    "Script": 47,
+    "Map Local": 37,
+    "Rule": 1201,
+    "Script": 41,
     "URL Rewrite": 40
   },
-  "semantic_sha256": "2c55f51d8dcba58e5e743e6da769f49e7ba33bd3cd43005da61c18686b0f2813",
-  "stable_metadata_sha256": "0a337378af80ee517a6346039a4636b8c0c79a9add46a599e69c8b4dc5e8aa70",
+  "semantic_sha256": "0f3cae855ae89e81812ee7fc6bc22444b603470d5e7edfc301742ac3c7025172",
+  "stable_metadata_sha256": "c3b8403ed22f1c378f3f0d0a10fa449026264553e2339579afa3b952dad5784b",
   "section_sha256": {
-    "Rule": "480d299abc40b629ca76299aa78ab62b24475678e25bce79f06312ac7f954bfa",
-    "URL Rewrite": "49fd55a119362228b32989a695500131c9b6d6639b93c680b8eb74976bd9f297",
-    "Header Rewrite": "86b549348433276677483714dc3f03b71c9eed95690b06f1fb040f25549e7907",
+    "Rule": "44d441d9dfd0e2aaeda48ab077488caed18166656dd9a78810055bc441ff0170",
+    "URL Rewrite": "06936c8941ffdcad90a5797b9e61b83e3dc254e004750aa112fcd1d88cee967e",
+    "Header Rewrite": "c4f348bd0cfd1c99722aa7a6075ea0b125c75ef990d7a1053e6c8422a30689af",
     "Body Rewrite": "e77399ff9bf4988d7d83cf34db4aaa1c5178cd15cbae4a0c4f9e7c3fcedfb722",
-    "Map Local": "c49907461a02293117aa61a9c1a0822cc4c21b947f93d8300654185f85a3d59f",
-    "Script": "f60e8f73f3061fd58730cdc176336d77fad40a80679379774b480ebd013f12a8",
-    "MITM": "dc18d47fb56b9bb78d4810847f477e5d71630806f0b0a82dc41fa20484d48848"
+    "Map Local": "ec3a0afdd9fcd038a626326dc7a743ac1a4346440d3446f8f4866ea075bd5532",
+    "Script": "954945958e3ba6ebbdad38baecd7ebc05371b68c2f45ad2737ea67a53fa13dd9",
+    "MITM": "79e028772f57cc843b44e19681c3e0a7f00413071ee2ecec8a4fbdef93d86f80"
   },
   "change": {
     "classification": "module-semantic-changed",
     "changed_sections": [
+      "Header Rewrite",
       "MITM",
       "Map Local",
       "Rule",
@@ -36,9 +37,9 @@
   },
   "comparison_baseline": {
     "ref": "HEAD",
-    "commit": "2049dc242088e684fb242b4354bb16ac9878f1de",
-    "module_blob": "9e56a540754b1112385b3143d4855c56ffc17743"
+    "commit": "f20eac23cf3281389197eb5b6824f8e79596632e",
+    "module_blob": "3b874f3e0ea5d35a1e969377bdd483125093e592"
   },
-  "release_modules": 397,
-  "checksum_files": 417
+  "release_modules": 396,
+  "checksum_files": 416
 }

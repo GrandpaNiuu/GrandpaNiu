@@ -1,11 +1,11 @@
 # Upstream Risk Gate Report
 
-- Generated at: 2027-01-01 00:50:51 +0800
+- Generated at: 2027-01-01 01:07:07 +0800
 - Status: passed
-- Records: 397
-- Enabled: 389
-- Direct commit: 389
-- High risk enabled: 46
+- Records: 396
+- Enabled: 388
+- Direct commit: 388
+- High risk enabled: 45
 
 ## Errors
 - None
@@ -55,7 +55,6 @@
 - `railway12306` -> `Rewrite/Sources/Apps/railway12306.conf` (QingRex/LoonKissSurge)
 - `shou-yin-tong-merchant` -> `Rewrite/Sources/Apps/shou-yin-tong-merchant.conf` (Kelee PluginHub)
 - `sogou-input` -> `Rewrite/Sources/Apps/sogou-input.conf` (fmz200/wool_scripts)
-- `spotify` -> `Rewrite/Sources/Apps/spotify.conf` (LOWERTOP/Shadowrocket-First)
 - `taobao-travel` -> `Rewrite/Sources/Apps/taobao-travel.conf` (Kelee PluginHub)
 - `taopiaopiao` -> `Rewrite/Sources/Apps/taopiaopiao.conf` (Kelee PluginHub)
 - `tencent-games` -> `Rewrite/Sources/Apps/tencent-games.conf` (fmz200/wool_scripts)

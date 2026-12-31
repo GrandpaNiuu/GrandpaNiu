@@ -47,14 +47,6 @@
   ],
   "modules": [
     {
-      "name": "GrandpaNiu Spotify",
-      "file": "Release/Modules/spotify.sgmodule",
-      "source": "Rewrite/Sources/Apps/spotify.conf",
-      "capability": "deep",
-      "sections": "Rule:2, URL Rewrite:3, Map Local:2, Script:6, MITM:1",
-      "raw_url": "https://raw.githubusercontent.com/GrandpaNiuu/GrandpaNiu/main/Release/Modules/spotify.sgmodule"
-    },
-    {
       "name": "GrandpaNiu YouTube",
       "file": "Release/Modules/youtube.sgmodule",
       "source": "Rewrite/Sources/Apps/youtube.conf",
@@ -3261,8 +3253,8 @@
     "rule_sets": 16,
     "enabled_rule_sets": 14,
     "protected_rule_sets": 2,
-    "reference_modules": 24,
+    "reference_modules": 23,
     "enabled_reference_modules": 0,
-    "protected_reference_modules": 12
+    "protected_reference_modules": 11
   }
 }
