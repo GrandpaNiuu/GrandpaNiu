@@ -2387,3 +2387,14 @@ git diff --check
 - What was not good enough: the first timeout values I considered (20-30 minutes) would have killed maintenance jobs legitimately waiting on the cross-workflow lock, whose wait bound is 60 minutes.
 - What I changed to reduce that risk: read `tools/acquire_automation_lock.sh` before choosing values and set 75 minutes with the rationale recorded in PROJECT_STATE and AI_HANDOFF; also added `!cancelled()` to the sync preserve step so a failed Protect Douyin step cannot skip diagnostics via implicit `success()`.
 - What I would check first next time: hidden wait bounds (locks, retries, sleeps) inside helper scripts before setting any CI timeout.
+
+## 2027-01-01 Module Audit Cleanup
+
+- Task: audit all app modules, remove invalid, sync upstream-backed.
+- Starting branch main, clean tree at 1a9c3591.
+- Files: sync converter (QX response-body, DEAD_SCRIPT_URLS), crunchyroll.conf, netease-music.conf, flightradar24 removal (source/manifest/release), tests, records.
+- Evidence: 390 upstream URLs checked, 73 script URLs checked, wyres.js 404, flightradar24 upstream unlock-only commented, crunchyroll body-replace dropped by converter.
+- Validation: 106 unit tests OK, Builder fusion --check passed (2,886,767 bytes, 2781 lines, MITM 1191, Script 43/70), validate_repository passed. Generated outputs reverted for Module Factory.
+- Risks: Netease script-based cleanup lost until upstream replaces dead script; crunchyroll body replace needs device confirmation.
+- Self-review: removal limited to conclusive no-op; duplicates and unadmitted hub apps watchlisted, not deleted on suspicion.
+- Next: scheduled sync confirms no reintroduction; audit 44 hub apps before admission.

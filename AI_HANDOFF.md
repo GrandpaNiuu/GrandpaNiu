@@ -2,6 +2,12 @@
 
 Last updated: 2026-12-31 23:20 +08:00
 
+## 2027-01-01 Module Audit Handoff
+
+- Do not re-add flightradar24 unless an ad-removal-focused upstream with functional content appears; the fmz200 snippet is unlock-only (commented out).
+- QX response-body replace lines now convert to Body Rewrite; dead script URLs belong in `DEAD_SCRIPT_URLS` with verification date.
+- Watchlist: daily/tui-lan duplicate 推栏 sources with conflicting strength (jq del vs reject-dict), dlabel pair is complementary; 44 hub-discovered apps not yet admitted pending unlock/VIP audit.
+
 ## 2026-12-31 CI Hardening Handoff
 
 - Failure artifacts: sync/watchdog/Module Factory upload `failure-artifacts/` on `failure()` with 30-day retention. In sync, the preserve step must stay before "Roll back failed sync" (rollback restores `reports/` and stubs the sync report) and keep its `!cancelled()` condition so a failed non-continue-on-error step cannot skip it via implicit `success()`.

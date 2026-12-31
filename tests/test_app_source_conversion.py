@@ -258,5 +258,32 @@ class FalsePositiveFixTests(unittest.TestCase):
         jd = (ROOT / "Rewrite/Sources/Apps/jd.conf").read_text(encoding="utf-8")
         self.assertIn("JD_remove_ads.js", jd)
 
+class ModuleAuditCleanupTests(unittest.TestCase):
+    """2026-12-31 module audit: dead scripts and MITM-only fragments."""
+
+    def test_qx_response_body_replace_converts(self) -> None:
+        section, line = sync.convert_rewrite_line(
+            r'^https?:\/\/beta-api\.crunchyroll\.com\/cms url response-body offset_ms":\d+ response-body offset_ms":99999999999999',
+            "crunchyroll", 1)
+        self.assertEqual("Body Rewrite", section)
+        self.assertIn("http-response", line)
+        self.assertIn("offset_ms", line)
+
+    def test_dead_script_url_is_dropped(self) -> None:
+        line = sync.convert_loon_script_line(
+            "x = type=http-response,pattern=^https://api\\.music\\.163\\.com/,requires-body=1,script-path=https://raw.githubusercontent.com/Keywos/rule/main/script/wy/js/wyres.js",
+            "netease-music", 1)
+        self.assertTrue(line.startswith("# unsupported-dead-script:"))
+
+    def test_flightradar24_removed_and_crunchyroll_functional(self) -> None:
+        self.assertFalse((ROOT / "Rewrite/Sources/Apps/flightradar24.conf").exists())
+        manifest = (ROOT / "Rewrite/Remotes/app-modules.json").read_text(encoding="utf-8")
+        self.assertNotIn('"flightradar24"', manifest)
+        crunchy = (ROOT / "Rewrite/Sources/Apps/crunchyroll.conf").read_text(encoding="utf-8")
+        self.assertIn("[Body Rewrite]", crunchy)
+        netease = (ROOT / "Rewrite/Sources/Apps/netease-music.conf").read_text(encoding="utf-8")
+        self.assertNotIn("wyres.js", netease)
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -183,6 +183,11 @@ DOMAIN_VALUE_RE = re.compile(
     r"^(?:[A-Za-z0-9_](?:[A-Za-z0-9_-]{0,61}[A-Za-z0-9_])?\.)+[A-Za-z]{2,63}$"
 )
 EXAMPLE_TOKENS = ("this-is-an-example.com", "example.com")
+# Script URLs verified dead (HTTP 404 on 2026-12-31 audit). Lines referencing
+# them are dropped as unsupported so sync cannot reintroduce broken scripts.
+DEAD_SCRIPT_URLS = {
+    "https://raw.githubusercontent.com/Keywos/rule/main/script/wy/js/wyres.js",
+}
 SUSPICIOUS_PATTERNS = [
     re.compile(pattern, re.IGNORECASE)
     for pattern in (
@@ -1023,6 +1028,14 @@ def convert_loon_rewrite_line(line: str) -> tuple[str, str]:
         if "data-type=json" in body and "header=" not in body:
             header = ' header="content-type: application/json"'
         return "Map Local", f"{pattern} {body} status-code={status}{header}".strip()
+    if simple == "response-body":
+        rest = action[len(simple) :].strip()
+        marker = " response-body "
+        if marker in rest:
+            old, new = rest.split(marker, 1)
+            if old.strip() and new.strip():
+                return "Body Rewrite", f"http-response {pattern} {old.strip()} {new.strip()}"
+        return "URL Rewrite", f"# unsupported-loon-rewrite: {normalize_pattern(stripped)}"
     if simple == "response-body-json-jq":
         jq = action[len("response-body-json-jq") :].strip()
         return "Body Rewrite", f"http-response-jq {pattern} {jq}"
@@ -1155,6 +1168,9 @@ def convert_loon_script_line(line: str, module_id: str, index: int) -> str:
         section, converted = dsl
         return converted if section == "Script" else f"# unsupported-loon-dsl: {normalize_pattern(stripped)}"
     if "type=http-" in stripped and "script-path=" in stripped:
+        dead = SCRIPT_PATH_RE.search(stripped)
+        if dead and dead.group(1) in DEAD_SCRIPT_URLS:
+            return f"# unsupported-dead-script: {dead.group(1)}"
         return stripped
     match = re.match(r"^(http-request|http-response)\s+(\S+)\s+(.+)$", stripped)
     if not match:

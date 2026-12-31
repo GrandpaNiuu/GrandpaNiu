@@ -767,7 +767,7 @@ Traffic boundary:
 Known limitations:
 
 - Static capability tiers do not prove current client runtime behavior.
-- `crunchyroll` and `flightradar24` currently generate MITM-only compatibility fragments.
+- Resolved 2027-01-01: crunchyroll Body Rewrite restored via converter support; flightradar24 removed (unlock-only upstream, no functional content).
 - The available Flightradar upstream behavior is paid-feature/unlock oriented and was intentionally not imported under the repository safety policy.
 - A REJECT entry marked source-only or compiler-filtered is still retained as source evidence; that status is not permission to delete it.
 

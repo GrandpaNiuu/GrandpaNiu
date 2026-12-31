@@ -1519,18 +1519,6 @@
       "last_sync_mode": "unchanged"
     },
     {
-      "id": "flightradar24",
-      "name": "Flightradar24",
-      "source_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/QuantumultX/rewrite/split/partF/Flightradar24.snippet",
-      "target": "Rewrite/Sources/Apps/flightradar24.conf",
-      "enabled": true,
-      "direct_commit": true,
-      "risk": "medium",
-      "backup": true,
-      "upstream_project": "fmz200/wool_scripts",
-      "last_sync_mode": "unchanged"
-    },
-    {
       "id": "flyer-tea",
       "name": "飞客",
       "source_url": "https://kelee.one/Tool/Loon/Lpx/FlyerTea_remove_ads.lpx",

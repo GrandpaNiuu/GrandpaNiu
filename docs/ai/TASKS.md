@@ -112,7 +112,7 @@ Remote confirmation:
 - Deploy GitHub Pages `29442610625`: passed.
 - Workflow failure monitors: passed.
 - Authenticated remote automation status: `ok`, `0` blockers, `0` warnings.
-- Keep `crunchyroll` and `flightradar24` visibly classified as MITM-only compatibility fragments unless a safe, ad-removal-focused source is proven later.
+- crunchyroll restored to functional Body Rewrite 2027-01-01; flightradar24 removed as no-op MITM-only. Watch daily/tui-lan duplicate and 44 unadmitted hub apps.
 - No historical WORKLOG encoding cleanup remains pending; the affected block was restored from clean commit `8f8b3029`.
 
 ## Current Strict Equivalent MITM Compaction Task

@@ -2,6 +2,14 @@
 
 Last updated: 2026-12-31 23:20 +08:00
 
+## 2027-01-01 Module Audit Cleanup
+
+- Count clarified: 399 files in `Rewrite/Sources/Apps` include `_TEMPLATE.conf`; manifest has 397 modules after cleanup (398 before), 390 sync-enabled, 7 local-only/disabled plus YouTube sync-disabled. The earlier 442 figure was local kelee hub discovery, not admitted modules.
+- Removed `flightradar24`: upstream snippet contains only a commented-out unlock script, so the module was a no-op MITM-only fragment adding a hostname for no function.
+- Restored `crunchyroll` function: converter now handles QX `url response-body A response-body B` as Body Rewrite; previously dropped, leaving MITM-only.
+- Removed 7 dead Netease Music script lines (`Keywos/rule` wyres.js, HTTP 404 verified, including the pseudo-VIP line); Rule/Map Local content retained. Converter `DEAD_SCRIPT_URLS` prevents sync reintroducing them.
+- Audit: all 390 enabled upstream URLs reachable via sync path (kelee rejects plain HEAD/GET without sync headers), 73 unique script URLs checked, only wyres.js dead. Tiers: deep 55, rewrite 269, rule-only 72, MITM-only 0 after cleanup.
+
 ## 2026-12-31 CI Hardening: Failure Artifacts, Timeouts, PR CI
 
 - Upstream app module sync, Daily schedule watchdog, and Module Factory Build now preserve failure diagnostics as workflow artifacts (30-day retention, named with run id/attempt): a failure summary plus every report changed during the run and the key sync/automation-status/module-budget reports. Sync preserves reports before its rollback step restores `reports/` and overwrites the sync report with a stub, which previously destroyed the evidence needed to diagnose upstream format changes.
