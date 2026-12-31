@@ -7,9 +7,9 @@ Target: Rewrite remote governance
 - Rule sets: 16
 - Enabled rule sets: 14
 - Protected rule sets: 2
-- Reference modules: 24
+- Reference modules: 23
 - Enabled reference modules: 0
-- Protected reference modules: 12
+- Protected reference modules: 11
 
 ## Active rule sets
 
@@ -34,7 +34,6 @@ Target: Rewrite remote governance
 
 | Name | Enabled | Protected | Purpose | URL |
 |---|---:|---:|---|---|
-| app2smile Spotify module | False | True | reference/source for Spotify app module; synced through Rewrite/Remotes/app-modules.json | https://raw.githubusercontent.com/app2smile/rules/master/module/spotify.module |
 | app2smile Qidian module | False | True | reference only; extract source-first into Stable Plus after manual review | https://raw.githubusercontent.com/app2smile/rules/master/module/qidian.sgmodule |
 | app2smile Bilibili module | False | True | reference only; extract source-first into Stable Plus after manual review | https://raw.githubusercontent.com/app2smile/rules/master/module/bilibili.sgmodule |
 | app2smile Tieba module | False | True | reference only; extract source-first into Stable Plus after manual review | https://raw.githubusercontent.com/app2smile/rules/master/module/tieba.sgmodule |

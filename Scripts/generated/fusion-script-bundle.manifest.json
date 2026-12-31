@@ -3,14 +3,14 @@
     "chunks": 2,
     "path": "Scripts/generated/fusion-script-bundle.js",
     "routes": 52,
-    "sha256": "a8828abb87d54e6acf3b5ed1f4e9b84e6b3003ae07c0d5b86bcac9184e4b5e27",
+    "sha256": "7e1635707c7b4b0438e7e2ff15b2dddc58464bf55f36f26b94c2e4298ab14915",
     "sources": 52,
     "url": "https://raw.githubusercontent.com/GrandpaNiuu/GrandpaNiu/main/Scripts/generated/fusion-script-bundle.js",
     "version": "grandpaniu-fusion-script-bundle-v1"
   },
   "fetch_cached": [],
   "fetch_failed": [],
-  "generated": "2026-12-31T19:09:13Z",
+  "generated": "2026-12-31T22:08:51Z",
   "policy": {
     "allowed_prefixes": [
       "https://kelee.one/Resource/JavaScript/",

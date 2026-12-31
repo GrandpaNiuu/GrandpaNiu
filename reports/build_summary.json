@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T19:09:02.312376Z",
+  "generated_at": "2026-12-31T22:08:43.156679Z",
   "module": "Release/Ronghemokuai.sgmodule",
   "module_exists": true,
   "module_size": 2784508,
@@ -24,17 +24,14 @@
     "MITM": "79e028772f57cc843b44e19681c3e0a7f00413071ee2ecec8a4fbdef93d86f80"
   },
   "change": {
-    "classification": "module-semantic-changed",
-    "changed_sections": [
-      "Body Rewrite",
-      "Script"
-    ],
+    "classification": "unchanged",
+    "changed_sections": [],
     "stable_metadata_changed": false
   },
   "comparison_baseline": {
     "ref": "HEAD",
-    "commit": "41bffefd8a4217712dde1cb95e4744e58df2e4da",
-    "module_blob": "4ab6616b5df099c107301055d21a7da160895e94"
+    "commit": "8ff8d4d3e31cc14b980bdc6bf41f7ac6220746b8",
+    "module_blob": "e5fb6603202dbf33f2b91f7cb7bf196352c94a38"
   },
   "release_modules": 396,
   "checksum_files": 416
