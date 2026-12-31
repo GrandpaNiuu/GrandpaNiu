@@ -25,6 +25,7 @@ concurrency:
 jobs:
   detect-pages-source:
     runs-on: ubuntu-latest
+    timeout-minutes:10
     outputs:
       deploy_enabled: ${{ steps.detect.outputs.deploy_enabled }}
       build_type: ${{ steps.detect.outputs.build_type }}
