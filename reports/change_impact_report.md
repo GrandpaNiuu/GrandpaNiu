@@ -1,11 +1,16 @@
 # 变更影响报告
 
-- 生成时间：2026-12-31 06:26:14 +0800
+- 生成时间：2026-12-31 22:22:28 +0800
 - 变更识别模式：git diff HEAD~1..HEAD (committed-change mode)
 
 ## 本次修改文件
 
-- `reports/automation_status_report.md`
+- `AI_HANDOFF.md`
+- `PROJECT_STATE.md`
+- `docs/ai/TASKS.md`
+- `docs/ai/WORKLOG.md`
+- `scripts/check_automation_status.py`
+- `tests/test_automation_status.py`
 
 ## 新增文件
 
@@ -17,11 +22,18 @@
 
 ## 修改文件
 
-- `reports/automation_status_report.md`
+- `AI_HANDOFF.md`
+- `PROJECT_STATE.md`
+- `docs/ai/TASKS.md`
+- `docs/ai/WORKLOG.md`
+- `scripts/check_automation_status.py`
+- `tests/test_automation_status.py`
 
 ## 影响的模块层
 
+- Other
 - README/docs
+- Scripts/maintenance
 
 ## 可能影响的 App
 
@@ -29,8 +41,8 @@
 
 ## 风险判断
 
-- 是否涉及脚本：否
-- 是否涉及 MITM：否
+- 是否涉及脚本：是
+- 是否涉及 MITM：是
 - 是否涉及 Body Rewrite：否
 - 是否涉及远程规则源：否
 - 是否需要测试 Spotify：按需
