@@ -771,6 +771,219 @@ def split_pattern_action(line: str) -> tuple[str, str]:
     return parts[0], parts[1].strip()
 
 
+
+# --- Kelee PluginHub Loon DSL (2026-10 format) -------------------------------
+# Upstream migrated to lines such as:
+#   response if ${url} ~= /^https:\/\/example\.com\/ad/i then reject_dict(200)
+#   response if ${url} ~= /.../i then script("https://.../x.js") with tag="...", requires_body=true
+# Anything in this shape that we cannot convert must become an explicit
+# unsupported comment (counted in the sync report), never pass through
+# verbatim into a Shadowrocket source fragment.
+DSL_LINE_RE = re.compile(
+    r"^(request|response)\s+if\s+\$\{url\}\s*~=\s*/(?P<pattern>.*)/i\s+"
+    r"(?:as\s+\w+\s+)?then\s+(?P<action>[A-Za-z_][\w.]*)\((?P<args>.*)\)"
+    r"\s*(?:with\s+(?P<options>.*))?$"
+)
+
+
+def split_top_level_args(args: str) -> list[str]:
+    """Split a DSL argument list on commas outside quotes/brackets/regexes."""
+    parts: list[str] = []
+    depth = 0
+    quote = ""
+    escaped = False
+    start = 0
+    for index, char in enumerate(args):
+        if escaped:
+            escaped = False
+            continue
+        if char == "\\":
+            escaped = True
+            continue
+        if quote:
+            if char == quote:
+                quote = ""
+            continue
+        if char in {'"', "'"}:
+            quote = char
+        elif char in "([{":
+            depth += 1
+        elif char in ")]}":
+            depth = max(depth - 1, 0)
+        elif char == "," and depth == 0:
+            parts.append(args[start:index].strip())
+            start = index + 1
+    tail = args[start:].strip()
+    if tail:
+        parts.append(tail)
+    return parts
+
+
+def parse_dsl_value(token: str) -> Any:
+    token = token.strip()
+    if not token:
+        return ""
+    if token.startswith("/") and token.rfind("/") > 0:
+        # Regex literal /pattern/flags -> keep the pattern body.
+        return token[1 : token.rfind("/")]
+    try:
+        return json.loads(token)
+    except json.JSONDecodeError:
+        return token
+
+
+def parse_dsl_options(options: str) -> dict[str, str]:
+    parsed: dict[str, str] = {}
+    for part in split_top_level_args(options or ""):
+        if "=" not in part:
+            continue
+        key, value = part.split("=", 1)
+        parsed[key.strip()] = value.strip().strip('"')
+    return parsed
+
+
+def dsl_jq_path(path: str) -> str:
+    """Convert a dotted DSL JSON path (data.items[0].ad) to a jq path."""
+    path = path.strip()
+    if path.startswith("$."):
+        path = path[2:]
+    elif path == "$":
+        return "."
+    out = ""
+    index = 0
+    while index < len(path):
+        char = path[index]
+        if char == ".":
+            index += 1
+            continue
+        if char == "[":
+            end = path.find("]", index)
+            if end == -1:
+                out += path[index:]
+                break
+            out += path[index : end + 1]
+            index = end + 1
+            continue
+        match = re.match(r"[A-Za-z_$][\w$]*", path[index:])
+        if match:
+            out += "." + match.group(0)
+            index += len(match.group(0))
+            continue
+        # Non-identifier key (e.g. /teenager/api/info): read to next dot/bracket.
+        end = index
+        while end < len(path) and path[end] not in ".[":
+            end += 1
+        key = path[index:end]
+        out += "[" + json.dumps(key, ensure_ascii=False) + "]"
+        index = end
+    return out or "."
+
+
+def dsl_paths(value: Any) -> list[str]:
+    if isinstance(value, list):
+        return [dsl_jq_path(str(item)) for item in value]
+    return [dsl_jq_path(str(value))]
+
+
+def unsupported_dsl(line: str) -> tuple[str, str]:
+    return "URL Rewrite", f"# unsupported-loon-dsl: {normalize_pattern(line.strip())}"
+
+
+def convert_dsl_script(
+    direction: str,
+    pattern: str,
+    args: list[str],
+    options: dict[str, str],
+    module_id: str,
+    index: int,
+) -> str:
+    # Argument-gated scripts (enable=${...} or script(url, {${arg}})) must not
+    # silently become always-on Shadowrocket scripts.
+    if "enable" in options or len(args) != 1:
+        return ""
+    script_path = parse_dsl_value(args[0])
+    if not isinstance(script_path, str) or not script_path.startswith("http"):
+        return ""
+    script_type = "http-request" if direction == "request" else "http-response"
+    suffix = script_type.split("-")[-1]
+    name = safe_script_name(options.get("tag", ""), f"{module_id}.{suffix}.{index}")
+    parts = [f"{name} = type={script_type}", f"pattern={normalize_pattern(pattern)}"]
+    if truthy(options.get("requires_body", "")):
+        parts.append("requires-body=1")
+    if truthy(options.get("binary_body_mode", "")):
+        parts.append("binary-body-mode=1")
+    parts.append(f"script-path={script_path}")
+    timeout = options.get("timeout", "")
+    if timeout:
+        parts.append(f"timeout={timeout}")
+    return ",".join(parts)
+
+
+def convert_dsl_rewrite_line(line: str, module_id: str, index: int) -> tuple[str, str] | None:
+    """Convert one Kelee DSL line; None means the line is not DSL-shaped."""
+    stripped = line.strip()
+    match = DSL_LINE_RE.match(stripped)
+    if not match:
+        if "${url}" in stripped and " then " in stripped:
+            return unsupported_dsl(stripped)
+        return None
+    direction = match.group(1)
+    pattern = normalize_pattern(match.group("pattern"))
+    action = match.group("action")
+    args = split_top_level_args(match.group("args"))
+    options = parse_dsl_options(match.group("options") or "")
+    values = [parse_dsl_value(arg) for arg in args]
+
+    if action == "script":
+        converted = convert_dsl_script(direction, pattern, args, options, module_id, index)
+        return ("Script", converted) if converted else unsupported_dsl(stripped)
+    if action == "reject_dict":
+        return "URL Rewrite", f"{pattern} - reject-dict"
+    if action == "reject_img":
+        return "URL Rewrite", f"{pattern} - reject-img"
+    if action == "reject":
+        status = str(values[0]) if values else ""
+        return "URL Rewrite", f"{pattern} - {'reject-200' if status == '200' else 'reject'}"
+    if action == "redirect" and len(values) == 2:
+        status, target = str(values[0]), str(values[1])
+        target = re.sub(r"\$\{(?:urlMatch|item)\.(\d+)\}", r"$\1", target)
+        if "${" in target or status not in {"302", "307", "308"}:
+            return unsupported_dsl(stripped)
+        return "URL Rewrite", f"{pattern} {target} {status}"
+    if action == "response.json.delete" and values:
+        jq = "del(" + ",".join(dsl_paths(values[0])) + ")"
+        return "Body Rewrite", f"http-response-jq {pattern} '{jq}'"
+    if action == "response.json.replace" and len(values) == 2:
+        rendered = json.dumps(values[1], ensure_ascii=False, separators=(",", ":"))
+        jq = " | ".join(f"{path} = {rendered}" for path in dsl_paths(values[0]))
+        return "Body Rewrite", f"http-response-jq {pattern} '{jq}'"
+    if action == "response.json.jq" and values and isinstance(values[0], str):
+        return "Body Rewrite", f"http-response-jq {pattern} '{values[0]}'"
+    if action == "response.json.jq_file" and values and isinstance(values[0], str):
+        # Inlined by inline_remote_jq_file() during postprocessing, mirroring
+        # how remote Map Local data-path values are embedded.
+        return "Body Rewrite", f"http-response-jq {pattern} '__REMOTE_JQ__:{values[0]}'"
+    if action == "response.body.mock" and len(values) >= 2:
+        kind, body = str(values[0]), str(values[1])
+        status = str(values[2]) if len(values) > 2 else "200"
+        is_base64 = len(values) > 3 and values[3] is True
+        data_type = "base64" if is_base64 else "text"
+        escaped = body.replace("\\", "\\\\").replace('"', '\\"')
+        header = ' header="Content-Type:application/json"' if kind == "json" else ""
+        return "Map Local", f'{pattern} data-type={data_type} data="{escaped}" status-code={status}{header}'
+    if action == "response.body.mock_file" and len(values) >= 2:
+        # Remote data-path is unsupported by the repository syntax contract;
+        # inline_remote_map_local_data() embeds it as base64, as before.
+        status = str(values[2]) if len(values) > 2 else "200"
+        return "Map Local", f'{pattern} data-type=text data-path="{values[1]}" status-code={status}'
+    if action in {"response.body.replace", "request.body.replace"} and len(values) == 2:
+        verb = "http-response" if action.startswith("response") else "http-request"
+        return "Body Rewrite", f"{verb} {pattern} {values[0]} {values[1]}"
+    if action == "request.header.replace" and len(values) == 3:
+        return "Header Rewrite", f"http-request {pattern} header-replace {values[0]} {values[1]} {values[2]}"
+    return unsupported_dsl(stripped)
+
+
 def convert_loon_rewrite_line(line: str) -> tuple[str, str]:
     stripped = line.strip()
     if not stripped or stripped.startswith("#"):
@@ -853,6 +1066,9 @@ def convert_rewrite_line(line: str, module_id: str, index: int) -> tuple[str, st
         return "", ""
     if is_example_line(stripped):
         return "", ""
+    dsl = convert_dsl_rewrite_line(stripped, module_id, index)
+    if dsl is not None:
+        return dsl
     pattern, action = split_pattern_action(stripped)
     if action.startswith("url "):
         action = action[len("url") :].strip()
@@ -934,9 +1150,15 @@ def convert_loon_script_line(line: str, module_id: str, index: int) -> str:
     stripped = line.strip()
     if not stripped or stripped.startswith("#"):
         return stripped
+    dsl = convert_dsl_rewrite_line(stripped, module_id, index)
+    if dsl is not None:
+        section, converted = dsl
+        return converted if section == "Script" else f"# unsupported-loon-dsl: {normalize_pattern(stripped)}"
+    if "type=http-" in stripped and "script-path=" in stripped:
+        return stripped
     match = re.match(r"^(http-request|http-response)\s+(\S+)\s+(.+)$", stripped)
     if not match:
-        return stripped
+        return f"# unsupported-loon-script: {normalize_pattern(stripped)}"
     script_type, pattern, options = match.groups()
     script_path = option_value(options, "script-path")
     if not script_path:
@@ -1094,7 +1316,7 @@ def dedupe_script_names(lines: list[str]) -> list[str]:
     out: list[str] = []
     for raw in lines:
         line = raw.rstrip()
-        match = re.match(r"^\s*([^#\s][^=]+?)\s*=", line)
+        match = re.match(r"^\s*([^#\s][^=]+?)\s*=\s*type=", line)
         if not match:
             out.append(line)
             continue
@@ -1282,7 +1504,32 @@ def postprocess_kfc_source(text: str) -> str:
     return text.replace(r"res\.kfc\.com.\cn", r"res\.kfc\.com\.cn")
 
 
+def inline_remote_jq_file(text: str) -> str:
+    """Replace __REMOTE_JQ__:<url> placeholders with the fetched jq program."""
+    if "__REMOTE_JQ__:" not in text:
+        return text
+    lines: list[str] = []
+    for raw in text.splitlines():
+        match = re.search(r"'__REMOTE_JQ__:(https?://[^']+)'", raw)
+        if not match:
+            lines.append(raw)
+            continue
+        url = match.group(1)
+        try:
+            program = fetch_text(url)
+        except (urllib.error.URLError, TimeoutError, OSError) as exc:
+            raise ValueError(f"remote jq fetch failed: {url}: {exc}") from exc
+        collapsed = " ".join(
+            part.strip()
+            for part in program.splitlines()
+            if part.strip() and not part.strip().startswith("#")
+        )
+        lines.append(raw[: match.start()] + f"'{collapsed}'" + raw[match.end() :])
+    return "\n".join(lines).rstrip() + "\n"
+
+
 def postprocess_converted_source(record: dict[str, Any], text: str) -> str:
+    text = inline_remote_jq_file(text)
     text = inline_remote_map_local_data(text)
     if str(record.get("id")) == "bilibili":
         return postprocess_bilibili_source(text)
@@ -1398,6 +1645,18 @@ def sync_records(records: list[dict[str, Any]], config_only: bool) -> tuple[list
         except ValueError as exc:
             skip_upstream_failure(record, target, skipped, "convert-failed", f"convert failed: {exc}")
             continue
+        unsupported = converted.count("# unsupported-")
+        if unsupported:
+            skipped.append(
+                {
+                    "id": module_id,
+                    "reason": f"{unsupported} unsupported upstream line(s) kept as comments; converter needs updating",
+                }
+            )
+            print(
+                f"WARNING: {module_id}: {unsupported} unsupported upstream line(s) kept as comments",
+                file=sys.stderr,
+            )
         previous = read_text(target)
         if previous == converted:
             record["last_sync_mode"] = "unchanged"

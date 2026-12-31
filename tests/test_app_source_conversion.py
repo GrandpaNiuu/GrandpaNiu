@@ -137,5 +137,102 @@ class AppSourceConversionTests(unittest.TestCase):
         self.assertEqual(r"^https?://res\.kfc\.com\.cn/advertisement/ - reject", converted.strip())
 
 
+    def test_kelee_dsl_reject_and_json_delete(self) -> None:
+        section, line = sync.convert_rewrite_line(
+            r"request if ${url} ~= /^https:\/\/energy\.xiaojukeji\.com\/energy\/hummer\/api\/resource\/display($|\?)/i then reject_dict(200)",
+            "xiaojukeji-charge",
+            1,
+        )
+        self.assertEqual("URL Rewrite", section)
+        self.assertEqual(
+            r"^https://energy\.xiaojukeji\.com/energy/hummer/api/resource/display($|\?) - reject-dict",
+            line,
+        )
+        section, line = sync.convert_rewrite_line(
+            r'response if ${url} ~= /^https:\/\/ad\.12306\.cn\/ad\/ser\/getAdList$/i then response.json.delete(["materialsList", "advertParam"])',
+            "12306",
+            1,
+        )
+        self.assertEqual("Body Rewrite", section)
+        self.assertEqual(
+            r"http-response-jq ^https://ad\.12306\.cn/ad/ser/getAdList$ 'del(.materialsList,.advertParam)'",
+            line,
+        )
+
+    def test_kelee_dsl_jq_replace_and_mock_file(self) -> None:
+        section, line = sync.convert_rewrite_line(
+            r'response if ${url} ~= /^https:\/\/36kr\.com\/global\/sensors\/config\/iOS\.conf\?/i then response.json.replace("configs.disableSDK", true)',
+            "36kr",
+            1,
+        )
+        self.assertEqual("Body Rewrite", section)
+        self.assertIn("'.configs.disableSDK = true'", line)
+        section, line = sync.convert_rewrite_line(
+            r'response if ${url} ~= /^https:\/\/am\.didistatic\.com\/static\/am\/cf-terminal\/epower\/epower-thanos-app\/\d+\.\d+\.\d+\/pages\/people\/index\.js$/i then response.body.mock_file("text", "https://kelee.one/Resource/JavaScript/XiaojukejiCharge/XiaojukejiCharge_remove_ads.js", 200)',
+            "xiaojukeji-charge",
+            5,
+        )
+        self.assertEqual("Map Local", section)
+        self.assertIn(
+            'data-path="https://kelee.one/Resource/JavaScript/XiaojukejiCharge/XiaojukejiCharge_remove_ads.js"',
+            line,
+        )
+        self.assertIn("status-code=200", line)
+
+    def test_kelee_dsl_script_conversion(self) -> None:
+        line = sync.convert_loon_script_line(
+            r'response if ${url} ~= /^https:\/\/news\.app\.autohome\.com\.cn\/news_v\d+(?:\.\d+){2}\/news\/homenavigation/i then script("https://hub.kelee.one/js/AutoHome/AutoHome_remove_ads.js") with tag="精简我的页面", requires_body=true',
+            "auto-home",
+            1,
+        )
+        self.assertEqual(
+            r"auto-home.response.1 = type=http-response,pattern=^https://news\.app\.autohome\.com\.cn/news_v\d+(?:\.\d+){2}/news/homenavigation,requires-body=1,script-path=https://hub.kelee.one/js/AutoHome/AutoHome_remove_ads.js",
+            line,
+        )
+        line = sync.convert_loon_script_line(
+            r'request if ${url} ~= /^https:\/\/mobile\.12306\.cn\/otsmobile\/app\/mgs\/mgw\.htm$/i then script("https://kelee.one/Resource/JavaScript/12306/12306_remove_ads.js") with tag="移除12306应用内广告"',
+            "12306",
+            1,
+        )
+        self.assertTrue(line.startswith("12306 = type=http-request,pattern="))
+        self.assertNotIn("requires-body", line)
+
+    def test_unknown_dsl_never_passes_through_verbatim(self) -> None:
+        section, line = sync.convert_rewrite_line(
+            r"request if ${url} ~= /^https:\/\/foo\.test\/ad/i then frobnicate(1)",
+            "foo",
+            1,
+        )
+        self.assertTrue(line.startswith("# unsupported-loon-dsl:"))
+        # Argument-gated scripts must not become always-on scripts.
+        line = sync.convert_loon_script_line(
+            r'request if ${url} ~= /^https:\/\/moapi\.wps\.cn\/app\/ios\/v1\/app$/i then script("https://hub.kelee.one/js/WPS/WPS_checkin.js") with enable=${CaptureCookie}, tag="捕获Cookie", requires_body=true',
+            "wps",
+            1,
+        )
+        self.assertTrue(line.startswith("# unsupported-"))
+        # Cron DSL lines are not Shadowrocket script lines.
+        line = sync.convert_loon_script_line(
+            r'cron ${TaskCron} then script("https://hub.kelee.one/js/TestFlight/AutoJoinTF.js") with tag="自动加入TF", timeout=600',
+            "testflight",
+            1,
+        )
+        self.assertTrue(line.startswith("# unsupported-"))
+
+    def test_dedupe_script_names_ignores_dsl_lines(self) -> None:
+        dsl = r'response if ${url} ~= /^https:\/\/foo\.test\/ad/i then script("https://hub.kelee.one/js/Foo/Foo.js") with tag="x", requires_body=true'
+        self.assertEqual([dsl, dsl], sync.dedupe_script_names([dsl, dsl]))
+
+    def test_remote_jq_file_is_inlined(self) -> None:
+        source = (
+            "[Body Rewrite]\n"
+            "http-response-jq ^https://gql\\.reddit\\.com '__REMOTE_JQ__:https://hub.kelee.one/jq/Reddit/Reddit_remove_ads.jq'\n"
+        )
+        with patch.object(sync, "fetch_text", return_value="# comment\ndel(.data.ads)\n"):
+            converted = sync.inline_remote_jq_file(source)
+        self.assertIn("'del(.data.ads)'", converted)
+        self.assertNotIn("__REMOTE_JQ__", converted)
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -1,6 +1,26 @@
 # AI Maintenance Risk Log
 
-Last updated: 2026-07-16 03:16 +08:00
+Last updated: 2026-12-31 22:45 +08:00
+
+## 2026-12-31 Kelee Hub DSL Conversion Risk Note
+
+Risk level: medium converter risk, low traffic-policy risk.
+
+Observed signals:
+
+- Upstream kelee changed format on 2026-10-02; the old converter dropped DSL rewrite rules and passed DSL script lines through verbatim, breaking module-budget validation and losing Body Rewrite coverage.
+- A full local sync with the new converter produced 0 unsupported lines, Body Rewrite 1499 (baseline 1444), Script 47/70, and a passing Builder check.
+
+Authorized changes:
+
+- Add DSL conversion for the observed action set, hub script aggregation, and hub risk-gate trust.
+- Keep argument-gated scripts inactive and unknown DSL as counted comments.
+
+Remaining risks:
+
+- Converted reject/jq/mock semantics follow existing repository forms, but individual upstream rules are not device-tested; a bad upstream rule can still affect its app.
+- The embedded Xiaojukeji payload keeps the module near 2.9MB until a proven remote-resource form exists.
+- Future upstream DSL actions will appear as unsupported comments and reduced coverage until the converter is extended; the sync report counts them.
 
 ## 2026-07-16 Conservative Module Complexity Budget Risk Note
 

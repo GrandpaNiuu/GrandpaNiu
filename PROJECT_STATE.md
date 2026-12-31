@@ -1,6 +1,15 @@
 # GrandpaNiu Project State
 
-Last updated: 2026-12-31 22:20 +08:00
+Last updated: 2026-12-31 22:45 +08:00
+
+## 2026-12-31 Kelee Hub DSL Sync Fix
+
+- Upstream kelee migrated on 2026-10-02 to a Loon DSL format (`request/response if ${url} ~= /.../i then <action>(...)`) served from hub.kelee.one. `scripts/sync_upstream_app_modules.py` now converts that DSL: reject_dict/reject/reject_img/redirect, response.json.delete/replace/jq/jq_file, response.body.mock/mock_file, body replace, header replace, and script lines with tag/requires_body/binary_body_mode/timeout options.
+- Unrecognized DSL, argument-gated scripts (`enable=${...}`, script arguments), and cron lines become explicit `# unsupported-...` comments and are counted in the sync report; they never pass through verbatim. Script-name dedupe only touches real `name = type=...` lines, so `~=` can no longer be corrupted into `~-2=`.
+- `https://hub.kelee.one/js/` is now an allowed script-aggregator prefix, and `hub.kelee.one` is a trusted host in the upstream risk gate.
+- Local full sync + Builder validation passed: 442 modules, 221 updated, 0 blocked, 0 errors, 0 unsupported lines; module budget passed (2,912,697 bytes, 2855 lines, Script 47/70, Body Rewrite 1499 vs 1444 baseline, MITM 1269 tokens).
+- The Xiaojukeji large-line budget exception is intentionally retained: upstream `response.body.mock_file` references the same ~1.7MB JS bundle, remote `data-path` is unsupported by the repository syntax contract, and the existing inlining mechanism embeds it as base64 exactly as before. Removing the exception would break the current tree and is not justified without proven Shadowrocket remote-resource semantics.
+- This commit contains only converter/config/test/record files. Synced app sources and generated outputs are left for the next scheduled sync workflow to commit itself.
 
 ## 2026-12-31 Watchdog Self-Check Deadlock Fix
 

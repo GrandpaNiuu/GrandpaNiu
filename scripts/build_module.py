@@ -209,6 +209,7 @@ SCRIPT_AGGREGATOR_MAX_PATTERN_LEN = 5600
 SCRIPT_AGGREGATOR_FETCH_TIMEOUT = 20
 SCRIPT_AGGREGATOR_ALLOWED_PREFIXES = (
     "https://kelee.one/Resource/JavaScript/",
+    "https://hub.kelee.one/js/",
     "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/",
     "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/",
     "https://raw.githubusercontent.com/app2smile/rules/master/js/qq-news.js",

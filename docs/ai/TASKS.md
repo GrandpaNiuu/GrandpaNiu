@@ -1,6 +1,20 @@
 # AI Maintenance Tasks
 
-Last updated: 2026-12-31 22:20 +08:00
+Last updated: 2026-12-31 22:45 +08:00
+
+## Current Kelee Hub DSL Sync Task
+
+Status: implemented and locally validated with a full sync + Builder run; pending scheduled sync/watchdog confirmation.
+
+Scope:
+
+- Convert kelee hub Loon DSL rewrite/script lines in `scripts/sync_upstream_app_modules.py`.
+- Guard unknown DSL so it is counted and commented, never passed through verbatim.
+- Allow hub.kelee.one script aggregation and risk-gate trust.
+- Keep the Xiaojukeji large-line budget exception (remote data-path remains unsupported).
+- Add DSL conversion regression tests with real upstream samples.
+
+Next task: confirm the next scheduled sync and watchdog runs are green, then close issues #260 and #261.
 
 ## Current Watchdog Self-Check Task
 

@@ -15,7 +15,7 @@ CONFIG = ROOT / "Rewrite" / "Remotes" / "app-modules.json"
 APPS_DIR = ROOT / "Rewrite" / "Sources" / "Apps"
 REPORT = ROOT / "reports" / "upstream_risk_gate_report.md"
 
-TRUSTED_HOSTS = {"raw.githubusercontent.com", "github.com", "kelee.one"}
+TRUSTED_HOSTS = {"raw.githubusercontent.com", "github.com", "kelee.one", "hub.kelee.one"}
 CORE_BACKUP_IDS = {"spotify", "youtube", "zhihu", "wechat", "weibo", "bilibili"}
 SENSITIVE_ID_TOKENS = (
     "bank",

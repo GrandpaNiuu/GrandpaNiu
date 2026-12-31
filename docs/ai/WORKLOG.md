@@ -2329,3 +2329,23 @@ git diff --check
 - What was not good enough: the original checker design let a workflow block on its own history, which is unrecoverable by construction.
 - What I changed to reduce that risk: self-check findings are structurally non-blocking and covered by a regression test.
 - What I would check first next time: whether any health checker includes itself in its own blocking set, and whether its history window can age out the last success.
+
+## 2026-12-31 Kelee Hub DSL Sync Fix
+
+- Task summary: fix Upstream app module sync after upstream kelee migrated to a Loon DSL format on hub.kelee.one.
+- Starting branch and git status: `main`, clean tree at `9b2c862` (fresh clone for this task).
+- Files changed: `scripts/sync_upstream_app_modules.py`, `scripts/build_module.py`, `tools/validate_upstream_risk_gate.py`, `tests/test_app_source_conversion.py`, `PROJECT_STATE.md`, `AI_HANDOFF.md`, `docs/ai/TASKS.md`, `docs/ai/DECISIONS.md`, `docs/ai/RISK_LOG.md`, `docs/ai/WORKLOG.md`.
+- Reason: DSL rewrite lines were dropped and DSL script lines passed through verbatim (including `~=` dedupe corruption), so synced builds failed module-budget validation since 2026-10-02.
+- Change: full DSL conversion for reject/redirect/json delete/replace/jq/jq_file/mock/mock_file/body replace/header replace/script; unknown or argument-gated DSL becomes counted unsupported comments; hub script aggregation and risk-gate trust added; dedupe hardened to real script lines only.
+- Budget decision: Xiaojukeji large-line exception retained. The mock_file target is the same ~1.7MB bundle, remote data-path is unsupported by the repository contract, and existing inlining embeds it as before. Script budget unchanged at 70.
+- Commands run: `git status`, `git branch --show-current`, `python3 -m unittest tests.test_app_source_conversion -v`, `python3 scripts/sync_upstream_app_modules.py`, `python3 scripts/protect_douyin_connectivity_sources.py`, `python3 Rewrite/Generator/Builder.py --profile fusion --release --check`, `python3 -m unittest discover -s tests -p "test_*.py"`, `python3 scripts/quality_gate.py`.
+- Validation result: sync 442 modules, 221 updated, 0 blocked, 0 errors, 0 unsupported lines; Builder check passed including module budget (2,912,697 bytes, 2855 lines, Script 47/70, Body Rewrite 1499 vs 1444 baseline, MITM 1269); 101 unit tests passed. Quality gate result recorded in the final task report.
+- Scope guard: synced sources and generated outputs from local validation were reverted; this commit contains only converter/config/test/record files for the scheduled sync to build on.
+- Risks: converter semantics follow existing repository forms but upstream rules are not device-tested; future DSL actions will surface as unsupported comments until converted.
+- Next step: confirm next scheduled sync and watchdog runs are green, then close issues #260 and #261.
+
+### Self-Review
+
+- What was not good enough: the old converter silently dropped unknown rewrite lines and passed unknown script lines through verbatim, so an upstream format change corrupted sources instead of failing loudly.
+- What I changed to reduce that risk: DSL-shaped lines either convert through tested mappings or become counted unsupported comments in the sync report; dedupe can no longer rewrite `~=`.
+- What I would check first next time: whether upstream source URLs, hosts, and line formats still match every allowlist and converter assumption before trusting a green sync.

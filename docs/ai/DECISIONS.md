@@ -1,6 +1,14 @@
 # AI Maintenance Decisions
 
-Last updated: 2026-07-16 03:42 +08:00
+Last updated: 2026-12-31 22:45 +08:00
+
+### 2026-12-31 - Kelee DSL Is Converted, Unknown Shapes Fail Loudly, Xiaojukeji Payload Stays Embedded
+
+The upstream sync converter translates the kelee hub Loon DSL into existing Shadowrocket source forms. Any DSL-shaped line it cannot convert, including argument-gated scripts, is kept only as a counted unsupported comment so future upstream format changes are visible in the sync report instead of silently corrupting sources or dropping rules.
+
+The Xiaojukeji Charge mock_file reference points at the same large JavaScript bundle that was previously embedded. Because remote Map Local `data-path` is unsupported by the repository syntax contract and no Shadowrocket-equivalent remote resource form is proven, the payload continues to be embedded as base64 and the module-budget large-line exception remains in force. The Script section budget is unchanged; correctly converted and aggregated scripts measure 47/70.
+
+Reason: restoring sync must preserve upstream rule semantics and the existing quality gates, not trade them away for a smaller module or a green check.
 
 ### 2026-07-16 - Module Complexity Is Budgeted Without Automatic Feature Reduction
 

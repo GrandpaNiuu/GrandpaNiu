@@ -1,6 +1,13 @@
 # GrandpaNiu AI Handoff
 
-Last updated: 2026-12-31 22:20 +08:00
+Last updated: 2026-12-31 22:45 +08:00
+
+## 2026-12-31 Kelee Hub DSL Handoff
+
+- The sync converter understands the kelee hub DSL; do not reintroduce verbatim passthrough for unknown upstream line shapes. New DSL actions should be added to `convert_dsl_rewrite_line` with fixtures, or they will surface as counted `# unsupported-loon-dsl:` comments in the sync report.
+- Argument-gated upstream scripts (`enable=${...}`) are intentionally not converted into always-on Shadowrocket scripts.
+- The Xiaojukeji Map Local payload remains embedded base64 via the existing data-path inlining; the module-budget large-line exception stays until a Shadowrocket-equivalent remote form is proven.
+- Next confirmation is operational: the next scheduled Upstream app module sync should succeed and commit synced sources, after which the watchdog strict check can go green and issues #260/#261 can be closed.
 
 ## 2026-12-31 Watchdog Self-Check Handoff
 
