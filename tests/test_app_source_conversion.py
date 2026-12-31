@@ -234,5 +234,29 @@ class AppSourceConversionTests(unittest.TestCase):
         self.assertNotIn("__REMOTE_JQ__", converted)
 
 
+
+class FalsePositiveFixTests(unittest.TestCase):
+    """Regression guards for issues #255 (JD) and #256 (Bilibili)."""
+
+    def test_bilibili_comment_preload_defaults_off(self) -> None:
+        # The comment-preload script rewrites the gRPC View request and
+        # breaks vertical video playback (#256); it must default to #.
+        for relative in ("Rewrite/Sources/Meta.conf", "Rewrite/Sources/Apps/bilibili.conf"):
+            text = (ROOT / relative).read_text(encoding="utf-8")
+            self.assertIn("优化评论区加载:#", text, relative)
+            self.assertNotIn("优化评论区加载:bilibili.request", text, relative)
+        # Sync must not restore the upstream default on the next run.
+        self.assertIn("优化评论区加载:#", sync.BILIBILI_ARGUMENT_LINES[0])
+
+    def test_jd_main_api_not_in_generic_cleaner(self) -> None:
+        # Generic key deletion on every JD main-API response caused
+        # slowness/white screens (#255); JD keeps its dedicated scripts.
+        cleaner = (ROOT / "Scripts/app-cleaner.js").read_text(encoding="utf-8")
+        active = (ROOT / "Scripts/app-cleaner-active.conf").read_text(encoding="utf-8")
+        self.assertNotIn('"api.m.jd.com"', cleaner)
+        self.assertNotIn(r"api\.m\.jd\.com", active)
+        jd = (ROOT / "Rewrite/Sources/Apps/jd.conf").read_text(encoding="utf-8")
+        self.assertIn("JD_remove_ads.js", jd)
+
 if __name__ == "__main__":
     unittest.main()

@@ -1,6 +1,18 @@
 # AI Maintenance Tasks
 
-Last updated: 2026-12-31 22:45 +08:00
+Last updated: 2026-12-31 22:55 +08:00
+
+## Current False-Positive Fix Task (#255, #256)
+
+Status: implemented and locally validated; pending Module Factory output and reporter retest.
+
+Scope:
+
+- Default Bilibili comment-preload argument to `#` everywhere sync/build read it.
+- Remove JD main API from generic app-cleaner coverage; keep JD dedicated scripts.
+- Add regression tests for both defaults; update records and risk log.
+
+Next task: ask reporter to retest latest Fusion; if JD still slow, investigate basicConfig httpdns rewrite with logs.
 
 ## Current Kelee Hub DSL Sync Task
 

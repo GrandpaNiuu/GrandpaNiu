@@ -1,6 +1,12 @@
 # GrandpaNiu AI Handoff
 
-Last updated: 2026-12-31 22:45 +08:00
+Last updated: 2026-12-31 22:55 +08:00
+
+## 2026-12-31 False-Positive Fix Handoff (#255, #256)
+
+- Do not restore the Bilibili comment-preload default to `bilibili.request`: it rewrites the gRPC View request and breaks vertical playback. The default lives in Meta.conf, bilibili.conf, and `BILIBILI_ARGUMENT_LINES`; keep all three at `#`.
+- Do not re-add `api.m.jd.com` to the generic app-cleaner. If JD slowness persists after reporter retest, the next suspect is the basicConfig httpdns rewrite in jd.conf/Body-Rewrite.conf; evaluate that separately with logs.
+- Next step: reporter retest on latest Fusion (vertical playback, comment loading; JD cold start/cart/product page), then close #255/#256 if confirmed.
 
 ## 2026-12-31 Kelee Hub DSL Handoff
 

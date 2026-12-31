@@ -1,6 +1,26 @@
 # AI Maintenance Risk Log
 
-Last updated: 2026-12-31 22:45 +08:00
+Last updated: 2026-12-31 22:55 +08:00
+
+## 2026-12-31 Bilibili/JD False-Positive Risk Note (#255, #256)
+
+Risk level: low change risk, protected-traffic relevance (media playback, JD core API).
+
+Observed signals:
+
+- #256: reporter confirmed vertical Bilibili playback recovers when 「优化评论区加载」 is set to `#`; the script rewrites the gRPC View/View request shared by vertical video.
+- #255: JD slowness/white screens with module on, normal with it off; generic app-cleaner processed every `api.m.jd.com` JSON response. No logs, so this is the prime suspect, not proven.
+
+Authorized changes:
+
+- Default comment-preload off (opt-in preserved); remove JD main API from generic cleaner only.
+- No JD rule, httpdns, MITM, or dedicated-script changes in this pass.
+
+Remaining risks:
+
+- Comment-area preload optimization is off by default; comment loading may be slower for users who relied on it.
+- JD ad fields previously removed by the generic cleaner may reappear where dedicated scripts do not cover them.
+- Device retest by the reporter is still required; static validation cannot prove playback or JD page behavior.
 
 ## 2026-12-31 Kelee Hub DSL Conversion Risk Note
 

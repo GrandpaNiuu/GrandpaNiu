@@ -225,8 +225,8 @@ PROTECTED_REJECT_TOKENS = (
 PROTECTED_MITM_HOST_TOKENS = ("httpdns", "hdns.ksyun.com", "ossgw.alicdn.com")
 BILIBILI_SPARKLE_SOURCE_URL = "https://raw.githubusercontent.com/kokoryh/Sparkle/master/release/surge/module/bilibili.sgmodule"
 BILIBILI_ARGUMENT_LINES = [
-    "#!arguments=动态最常访问:auto,创作中心:0,过滤置顶评论广告:1,优化评论区加载:bilibili.request,空降助手:bilibili.airborne,空降助手策略:DIRECT,日志等级:4",
-    "#!arguments-desc=动态最常访问\\n- auto: 仅当列表中存在直播状态时显示\\n- show: 始终显示\\n- hide: 始终隐藏\\n\\n创作中心\\n- 0: 隐藏\\n- 1: 显示\\n\\n过滤置顶评论广告\\n- 0: 关闭\\n- 1: 开启\\n\\n优化评论区加载: 默认开启，配置为 # 时关闭\\n\\n空降助手: 默认开启，配置为 # 时关闭\\n\\n空降助手策略: 默认直连，可改为你的代理策略\\n\\n日志等级\\n- 1: DEBUG\\n- 2: INFO\\n- 3: WARN\\n- 4: ERROR\\n- 5: OFF",
+    "#!arguments=动态最常访问:auto,创作中心:0,过滤置顶评论广告:1,优化评论区加载:#,空降助手:bilibili.airborne,空降助手策略:DIRECT,日志等级:4",
+    "#!arguments-desc=动态最常访问\\n- auto: 仅当列表中存在直播状态时显示\\n- show: 始终显示\\n- hide: 始终隐藏\\n\\n创作中心\\n- 0: 隐藏\\n- 1: 显示\\n\\n过滤置顶评论广告\\n- 0: 关闭\\n- 1: 开启\\n\\n优化评论区加载: 默认关闭（#，避免竖屏视频无法播放），配置为 bilibili.request 时开启\\n\\n空降助手: 默认开启，配置为 # 时关闭\\n\\n空降助手策略: 默认直连，可改为你的代理策略\\n\\n日志等级\\n- 1: DEBUG\\n- 2: INFO\\n- 3: WARN\\n- 4: ERROR\\n- 5: OFF",
 ]
 BILIBILI_UNSAFE_RULE_PREFIXES = (
     "DOMAIN,api.biliapi.com,REJECT",

@@ -1,6 +1,12 @@
 # GrandpaNiu Project State
 
-Last updated: 2026-12-31 22:45 +08:00
+Last updated: 2026-12-31 22:55 +08:00
+
+## 2026-12-31 Bilibili/JD False-Positive Fixes (#255, #256)
+
+- Bilibili 「优化评论区加载」 now defaults to `#` (disabled) in `Rewrite/Sources/Meta.conf`, `Rewrite/Sources/Apps/bilibili.conf`, and `BILIBILI_ARGUMENT_LINES` in the sync converter, so upstream sync cannot restore the default that broke vertical video playback (#256, reporter-confirmed by toggling the argument). Users can still opt in with `bilibili.request`.
+- `api.m.jd.com` is removed from the generic app-cleaner (`Scripts/app-cleaner.js` host tokens and `Scripts/app-cleaner-active.conf` pattern) so JD main-API responses no longer undergo generic ad-key deletion, the prime suspect for JD slowness/white screens (#255). JD dedicated scripts and the basicConfig httpdns rewrite are unchanged pending reporter retest.
+- Regression tests lock both defaults. Generated outputs are left for the Module Factory workflow after push.
 
 ## 2026-12-31 Kelee Hub DSL Sync Fix
 

@@ -2349,3 +2349,22 @@ git diff --check
 - What was not good enough: the old converter silently dropped unknown rewrite lines and passed unknown script lines through verbatim, so an upstream format change corrupted sources instead of failing loudly.
 - What I changed to reduce that risk: DSL-shaped lines either convert through tested mappings or become counted unsupported comments in the sync report; dedupe can no longer rewrite `~=`.
 - What I would check first next time: whether upstream source URLs, hosts, and line formats still match every allowlist and converter assumption before trusting a green sync.
+
+## 2026-12-31 Bilibili/JD False-Positive Fixes (#255, #256)
+
+- Task summary: fix Bilibili vertical video playback (#256) and JD slowness/white screen (#255) with two narrow source-first changes.
+- Starting branch and git status: `main`, clean tree at `95305ef` (= origin/main, includes DSL fix fc30106 and Module Factory outputs).
+- Files changed: `Rewrite/Sources/Meta.conf`, `Rewrite/Sources/Apps/bilibili.conf`, `scripts/sync_upstream_app_modules.py` (BILIBILI_ARGUMENT_LINES), `Scripts/app-cleaner.js`, `Scripts/app-cleaner-active.conf`, `tests/test_app_source_conversion.py`, `PROJECT_STATE.md`, `AI_HANDOFF.md`, `docs/ai/TASKS.md`, `docs/ai/RISK_LOG.md`, `docs/ai/WORKLOG.md`.
+- Reason: comment-preload script rewrites the gRPC View request and breaks vertical playback (reporter toggle-confirmed); generic app-cleaner key deletion on every JD main-API response is the prime suspect for JD slowness/white screens.
+- Change: 「优化评论区加载」 defaults to `#` in all three places sync/build read it (opt-in preserved); `api.m.jd.com` removed from generic cleaner host tokens and active pattern. JD dedicated scripts and basicConfig httpdns rewrite untouched.
+- Commands run: `git status`, `git branch --show-current`, `python3 -m unittest tests.test_app_source_conversion -v`, Builder `--profile fusion --release --check`, `scripts/validate_repository.py`, quality gate, `git diff --stat`, `git diff --check`.
+- Validation result: recorded in final task report; generated Fusion must show argument default `#` and no app-cleaner routing for api.m.jd.com.
+- Scope guard: generated outputs from local validation reverted; Module Factory workflow regenerates them after push, matching recent source-fix commits.
+- Risks: comment preload off by default; some JD ad fields may return where dedicated scripts do not cover; device retest still required.
+- Next step: reporter retest on latest Fusion, then close #255/#256 if confirmed; if JD still slow, evaluate basicConfig httpdns rewrite with logs.
+
+### Self-Review
+
+- What was not good enough: both issues sat unanswered since July, and the JD generic-cleaner overlap was invisible from jd.conf alone.
+- What I changed to reduce that risk: regression tests lock both defaults, and the sync-side argument lines were changed together with the sources so the fix survives upstream sync.
+- What I would check first next time: every layer intercepting a protected core API (dedicated scripts, generic cleaners, body rewrites) before judging an app source file in isolation.

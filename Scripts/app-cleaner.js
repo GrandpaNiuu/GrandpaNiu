@@ -12,11 +12,13 @@
 (function () {
   const VERSION = "2026-05-31-dispatcher-v3-safe-generic";
 
+  // api.m.jd.com is intentionally excluded: generic key deletion on the JD
+  // main API caused slowness/white screens (#255); JD has dedicated scripts.
   const GENERIC_HOST_TOKENS = [
     "api.coolapk.com", "ddplus.meituan.net", "m.amap.com", "go.babytree.com", "mapi.mafengwo.cn",
     "www.gaoding.com", "api.pinduoduo.com", "qidian.com", "kuaishou.com", "shyhhema.com",
     "xunlei.com", "cainiao.com", "zhuanzhuan.com", "map.baidu.com", "haier.net",
-    "xiaoyuzhoufm.com", "peiyinxiu.com", "api.m.jd.com", "p.meituan.net", "reddit.com",
+    "xiaoyuzhoufm.com", "peiyinxiu.com", "p.meituan.net", "reddit.com",
     "boohee.com", "jia.360.cn", "acs.m.taobao.com", "1314zhilv.com",
     "pipix.com", "8quan.com", "open.taou.com", "folidaymall.com", "tuhu.cn",
     "youdao.com", "ys7.com", "flyert", "guiderank-app.com", "mi.com",
