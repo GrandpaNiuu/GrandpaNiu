@@ -1,16 +1,20 @@
 # 变更影响报告
 
-- 生成时间：2026-12-31 22:22:28 +0800
+- 生成时间：2026-12-31 22:47:58 +0800
 - 变更识别模式：git diff HEAD~1..HEAD (committed-change mode)
 
 ## 本次修改文件
 
 - `AI_HANDOFF.md`
 - `PROJECT_STATE.md`
+- `docs/ai/DECISIONS.md`
+- `docs/ai/RISK_LOG.md`
 - `docs/ai/TASKS.md`
 - `docs/ai/WORKLOG.md`
-- `scripts/check_automation_status.py`
-- `tests/test_automation_status.py`
+- `scripts/build_module.py`
+- `scripts/sync_upstream_app_modules.py`
+- `tests/test_app_source_conversion.py`
+- `tools/validate_upstream_risk_gate.py`
 
 ## 新增文件
 
@@ -24,10 +28,14 @@
 
 - `AI_HANDOFF.md`
 - `PROJECT_STATE.md`
+- `docs/ai/DECISIONS.md`
+- `docs/ai/RISK_LOG.md`
 - `docs/ai/TASKS.md`
 - `docs/ai/WORKLOG.md`
-- `scripts/check_automation_status.py`
-- `tests/test_automation_status.py`
+- `scripts/build_module.py`
+- `scripts/sync_upstream_app_modules.py`
+- `tests/test_app_source_conversion.py`
+- `tools/validate_upstream_risk_gate.py`
 
 ## 影响的模块层
 
@@ -37,17 +45,24 @@
 
 ## 可能影响的 App
 
-- 待人工确认
+- Spotify
+- YouTube
+- 知乎
+- Bilibili
+- 微博
+- 滴滴
+- 12306
+- Reddit
 
 ## 风险判断
 
 - 是否涉及脚本：是
 - 是否涉及 MITM：是
-- 是否涉及 Body Rewrite：否
+- 是否涉及 Body Rewrite：是
 - 是否涉及远程规则源：否
-- 是否需要测试 Spotify：按需
-- 是否需要测试 YouTube：按需
-- 是否需要测试知乎：按需
+- 是否需要测试 Spotify：是
+- 是否需要测试 YouTube：是
+- 是否需要测试知乎：是
 - 是否需要测试登录/支付/验证码：按需
 
 ## 回滚建议
