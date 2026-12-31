@@ -77,7 +77,6 @@ class ModuleBuild:
 
 
 FALLBACK_SPECS = [
-    ModuleSpec("spotify", "GrandpaNiu Spotify", ("spotify", "spclient", "scdn.co", "pscdn.co")),
     ModuleSpec("youtube", "GrandpaNiu YouTube", ("youtube", "youtu.be", "googlevideo", "ytimg", "maasea")),
     ModuleSpec("zhihu", "GrandpaNiu Zhihu", ("zhihu", "zhihu-enhance")),
 ]

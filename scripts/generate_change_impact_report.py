@@ -15,7 +15,6 @@ ROOT = Path(__file__).resolve().parents[1]
 REPORT = ROOT / "reports" / "change_impact_report.md"
 
 APP_KEYWORDS = {
-    "Spotify": ["spotify", "spclient"],
     "YouTube": ["youtube", "googlevideo", "youtubei"],
     "知乎": ["zhihu", "zhihu-enhance"],
     "Bilibili": ["bilibili", "biliapi"],
@@ -168,7 +167,6 @@ def main() -> None:
         f"- 是否涉及 MITM：{'是' if 'MITM' in layers or 'mitm' in rel_text else '否'}",
         f"- 是否涉及 Body Rewrite：{'是' if 'body-rewrite' in rel_text or 'body rewrite' in rel_text else '否'}",
         f"- 是否涉及远程规则源：{'是' if 'Remotes' in layers or 'sources.json' in rel_text or 'candidates.json' in rel_text else '否'}",
-        f"- 是否需要测试 Spotify：{'是' if 'Spotify' in apps or 'Scripts' in layers or 'MITM' in layers else '按需'}",
         f"- 是否需要测试 YouTube：{'是' if 'YouTube' in apps or 'Scripts' in layers or 'MITM' in layers else '按需'}",
         f"- 是否需要测试知乎：{'是' if '知乎' in apps or 'Scripts' in layers or 'zhihu' in rel_text else '按需'}",
         f"- 是否需要测试登录/支付/验证码：{'是' if any(layer in layers for layer in ['Scripts', 'MITM', 'Rewrite/Sources']) else '按需'}",

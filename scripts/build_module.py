@@ -104,7 +104,7 @@ REWRITE_ACTIONS = (
     " header",
 )
 REQUIRED_SECTIONS = set(SECTION_ORDER)
-CORE_TOKENS = ("spotify-home", "spotify-lyrics", "youtube.response", "zhihu-enhance")
+CORE_TOKENS = ("youtube.response", "zhihu-enhance")
 EXPECTED_UPDATE_URL = "#!update-url=https://grandpaniuu.github.io/GrandpaNiu/Ronghemokuai.sgmodule"
 SECTION_RE = re.compile(r"^\[([^\]]+)\]\s*$")
 SCRIPT_NAME_RE = re.compile(r"^\s*([^#\s][^=]+?)\s*=")
@@ -141,22 +141,13 @@ FUSION_ARGUMENT_NAMES = {
     "字幕翻译语言",
     "歌词翻译语言",
     "启用调试模式",
-    "歌词补全",
-    "歌词翻译",
-    "译文在前",
-    "翻译语言",
-    "百度翻译",
-    "翻译账户",
-    "翻译密钥",
 }
-PRESERVE_APP_SCRIPT_NAMES = {"bilibili", "youtube", "spotify"}
+PRESERVE_APP_SCRIPT_NAMES = {"bilibili", "youtube"}
 MITM_DEEP_FEATURE_SECTIONS = ("URL Rewrite", "Header Rewrite", "Body Rewrite", "Map Local", "Script")
 MITM_FORCE_KEEP_TOKENS = (
     "grpc.biliapi.net",
     "api.bilibili.com",
     "app.bilibili.com",
-    "spclient.wg.spotify.com",
-    "*.spclient.spotify.com",
     "youtubei.googleapis.com",
 )
 PROTECTED_REJECT_TOKENS = (
@@ -223,7 +214,6 @@ SCRIPT_AGGREGATOR_ALLOWED_PREFIXES = (
     "https://raw.githubusercontent.com/app2smile/rules/master/js/tieba-json.js",
 )
 SCRIPT_AGGREGATOR_PRESERVE_TOKENS = (
-    "spotify",
     "youtube",
     "bilibili",
     "biliapi",
@@ -2335,8 +2325,8 @@ def make_report(release_text: str, extracted: bool, profile: str) -> str:
         "## 构建输入",
         f"- Rewrite/Profiles/{profile}.conf",
         "- Rewrite/Remotes/sources.json",
-        "- Rules/: DIRECT、Spotify、YouTube、本地 App、网页、Reject、legacy、Stable Plus 与 Full 规则片段",
-        "- Scripts/: Spotify、YouTube、知乎、App-clean、legacy reviewed、QingRex 与 Stable Plus 脚本片段",
+        "- Rules/: DIRECT、YouTube、本地 App、网页、Reject、legacy、Stable Plus 与 Full 规则片段",
+        "- Scripts/: YouTube、知乎、App-clean、legacy reviewed、QingRex 与 Stable Plus 脚本片段",
         "- Rewrite/Sources/: Meta、Rewrite、Body Rewrite、Map Local、MITM、legacy reviewed、stable-plus、extended 和兼容片段",
         "- [mitm] fusion profile 同时读取 core / app-clean / legacy-reviewed / qingrex / stable-plus / extended 层。",
         "",

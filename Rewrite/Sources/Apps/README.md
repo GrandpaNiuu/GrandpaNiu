@@ -345,7 +345,6 @@ This directory stores app-scoped source fragments used by the module factory. Cu
 | sogou-input | 搜狗输入法 | auto: fmz200/wool_scripts | auto-discovered |
 | soufun | 房天下 (Soufun) | auto: fmz200/wool_scripts | auto-discovered |
 | soul | Soul | auto: QingRex/LoonKissSurge | auto-discovered |
-| spotify | Spotify | auto: app2smile/rules | manual |
 | su-zhou-citizen-card | 智慧苏州 | auto: Kelee PluginHub | auto-discovered |
 | taobao | Taobao | auto: QingRex/LoonKissSurge | manual |
 | taobao-travel | 飞猪旅行 | auto: Kelee PluginHub | auto-discovered |

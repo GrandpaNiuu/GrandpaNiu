@@ -36,7 +36,6 @@ REQUIRED_FILES = [
     "Scripts/app-cleaner.js",
     "Scripts/app-cleaner-active.conf",
     "Scripts/generated/fusion-script-bundle.cache.json",
-    "Scripts/spotify.conf",
     "Scripts/youtube.conf",
     "Scripts/zhihu-enhance.conf",
     "Scripts/zhihu-enhance.js",
@@ -107,9 +106,7 @@ REQUIRED_MARKERS = [
     "[Map Local]",
     "[Script]",
     "[MITM]",
-    "spotify-home",
-    "spotify-lyrics",
-    "youtube.response",
+            "youtube.response",
     "zhihu-enhance",
     EXPECTED_UPDATE_URL,
 ]

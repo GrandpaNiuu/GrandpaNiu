@@ -35,7 +35,7 @@ Only one version should be enabled at a time.
 - Unknown scripts are pending by default.
 - Obfuscated scripts are blocked.
 - Scripts that read or modify Cookie, Token, BoxJS, login state, payment state, member status, account entitlement, encrypted body, protobuf, or binary body require explicit review and manual testing.
-- Do not place ordinary App cleanup scripts in Spotify, YouTube, or Zhihu-specific files.
+- Do not place ordinary App cleanup scripts in YouTube or Zhihu-specific files.
 
 ## Required Checks
 

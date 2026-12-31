@@ -168,7 +168,7 @@ https://grandpaniuu.github.io/GrandpaNiu/Windows/v2rayN/GrandpaNiu-v2rayN-custom
 * App 开屏广告净化
 * 弹窗、横幅、活动卡片清理
 * 部分 App 脚本增强
-* YouTube、Spotify、知乎、Bilibili、微博、淘宝、京东、拼多多等常见规则维护
+* YouTube、知乎、Bilibili、微博、淘宝、京东、拼多多等常见规则维护
 * 单一公开入口，避免用户选择多个版本
 
 ### 🤖 Android 规则

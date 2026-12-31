@@ -19,9 +19,7 @@ REQUIRED_SECTIONS = [
 
 ESSENTIAL_SCRIPT_PREFIXES = (
     "youtube.response",
-    "spotify-home",
-    "spotify-lyrics",
-)
+        )
 
 SAFE_MERGE_MAX_PATTERN_LEN = 1800
 SAFE_MERGE_MAX_ITEMS = 6
@@ -228,7 +226,7 @@ def write_report(
     today = datetime.now(timezone(timedelta(hours=8))).strftime("%Y-%m-%d %H:%M:%S %z")
 
     required_status = []
-    for marker in ["[Rule]", "[Script]", "[MITM]", "spotify-home", "spotify-lyrics", "youtube.response"]:
+    for marker in ["[Rule]", "[Script]", "[MITM]", "youtube.response"]:
         required_status.append(f"- {marker}: {'存在' if marker in after_text else '缺失'}")
 
     content = [
@@ -239,7 +237,7 @@ def write_report(
         "## 本次原则",
         "",
         "- 不删除现有有效规则。",
-        "- 不改写 Spotify、YouTube 核心脚本。",
+        "- 不改写 YouTube 核心脚本。",
         "- 不自动删除 script-path、RULE-SET、DOMAIN-SET。",
         "- 只融合同一 script-path 且执行参数一致的脚本条目。",
         "- 过长 pattern 或复杂 argument 脚本不融合。",
@@ -268,7 +266,7 @@ def write_report(
         "",
         "1. Shadowrocket 更新模块。",
         "2. 更新脚本。",
-        "3. 测试 Spotify 播放、专辑页、歌手页。",
+        "3. 测试 YouTube 播放与字幕。",
         "4. 测试 YouTube 首页、搜索、播放、Shorts。",
         "5. 测试淘宝、京东、微信、支付宝、银行类 App 登录和支付页。",
         "",
@@ -287,7 +285,7 @@ def main() -> None:
 
     after, logs, old_script_lines, new_script_lines = refine_script_section(before)
 
-    for marker in ["spotify-home", "spotify-lyrics", "youtube.response", "[Rule]", "[Script]", "[MITM]"]:
+    for marker in ["youtube.response", "[Rule]", "[Script]", "[MITM]"]:
         if marker not in after:
             raise RuntimeError(f"safety check failed, missing: {marker}")
 

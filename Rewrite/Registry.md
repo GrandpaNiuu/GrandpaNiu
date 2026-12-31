@@ -51,7 +51,6 @@ Current active app source files: **398**. The latest foreign expansion added AOL
 | app.quark | `Rewrite/Sources/Apps/quark.conf` | `Release/Modules/quark.sgmodule` | auto | medium | Disable or narrow source file |
 | app.rednote | `Rewrite/Sources/Apps/rednote.conf` | `Release/Modules/rednote.sgmodule` | manual | high | Remove app source and fallback to fusion extraction |
 | app.soul | `Rewrite/Sources/Apps/soul.conf` | `Release/Modules/soul.sgmodule` | auto | medium | Disable or narrow source file |
-| app.spotify | `Rewrite/Sources/Apps/spotify.conf` | `Release/Modules/spotify.sgmodule` | manual | high | Remove app source and fallback to fusion extraction |
 | app.taobao | `Rewrite/Sources/Apps/taobao.conf` | `Release/Modules/taobao.sgmodule` | manual | medium | Remove app source and fallback to fusion extraction |
 | app.umetrip | `Rewrite/Sources/Apps/umetrip.conf` | `Release/Modules/umetrip.sgmodule` | manual | medium | Remove app source and fallback to fusion extraction |
 | app.wechat | `Rewrite/Sources/Apps/wechat.conf` | `Release/Modules/wechat.sgmodule` | manual | high | Remove app source and fallback to fusion extraction |

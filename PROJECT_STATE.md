@@ -2,6 +2,11 @@
 
 Last updated: 2026-12-31 23:20 +08:00
 
+## 2027-01-01 Spotify Module Removed (Owner Decision)
+
+- Owner decided against keeping any Spotify module after the LOWERTOP switch excluded the premium-unlock proto entry: neither LOWERTOP nor the previous app2smile module is retained. Removed manifest/sync entries, Apps/Scripts sources, Script.conf entries, Meta.conf lyrics arguments, Spotify MITM hostnames, header rewrite, core-token checks, release-module spec, and converter Spotify postprocessing/upstream allowlist. Kelee `Spotify_remove_ads.lpx` is in `KELEE_EXCLUDED_BASES` so discovery cannot re-add it.
+- Validation: Builder fusion --check passed, generated Fusion contains zero spotify/spclient references (2,886,181 bytes, 2783 lines, MITM 1188, Script 41/70); 107 unit tests and validate_repository passed. Generated outputs reverted for Module Factory; residual deleted files require browser deletion (connector cannot delete).
+
 ## 2027-01-01 Spotify Upstream Switch (LOWERTOP, Proto Entry Excluded)
 
 - Spotify upstream switched from app2smile/rules to LOWERTOP/Shadowrocket-First `Spotify.sgmodule` (Reukix-based, home/search ad removal + lyrics completion/bilingual translation). Manifest sync enabled; converter postprocess keeps all upstream content, arguments and defaults unmodified except one entry.

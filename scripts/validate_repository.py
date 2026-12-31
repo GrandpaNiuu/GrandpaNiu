@@ -28,9 +28,7 @@ REQUIRED_MARKERS = (
     "[Map Local]",
     "[Script]",
     "[MITM]",
-    "spotify-home",
-    "spotify-lyrics",
-    "youtube.response",
+            "youtube.response",
     "zhihu-enhance",
     "bilibili.protobuf.request.js",
     "bilibili.protobuf.response.js",
@@ -59,7 +57,6 @@ REQUIRED_FILES = (
     "Scripts/app-cleaner.js",
     "Scripts/app-cleaner-active.conf",
     "Scripts/generated/fusion-script-bundle.cache.json",
-    "Scripts/spotify.conf",
     "Scripts/youtube.conf",
     "Scripts/zhihu-enhance.conf",
     "Scripts/zhihu-enhance.js",
@@ -425,14 +422,9 @@ def validate_remote_schema() -> None:
 
 
 def validate_scripts() -> None:
-    spotify_text = read_text(ROOT / "Scripts" / "spotify.conf")
     youtube_text = read_text(ROOT / "Scripts" / "youtube.conf")
     app_text = read_text(ROOT / "Scripts" / "app-clean.conf")
 
-    if "spotify-home" not in spotify_text or "spotify-lyrics" not in spotify_text:
-        fail("Scripts/spotify.conf must contain the LOWERTOP Spotify home/lyrics scripts")
-    if any(line.strip().startswith("spotify-proto") and "type=" in line for line in spotify_text.splitlines()):
-        fail("Scripts/spotify.conf must not contain spotify-proto (premium unlock entry)")
     if "youtube.response" not in youtube_text:
         fail("Scripts/youtube.conf must contain youtube.response")
     if "zhihu-enhance" not in read_text(ROOT / "Scripts" / "zhihu-enhance.conf"):
@@ -460,9 +452,6 @@ def validate_mitm() -> None:
     hosts = parse_hosts(text[mitm_start:])
     if not hosts:
         fail("MITM hostname list is empty")
-    for host in ("spclient.wg.spotify.com", "*.spclient.spotify.com"):
-        if host not in hosts:
-            fail(f"root module missing Spotify MITM hostname: {host}")
     if "-grpc.biliapi.net" in hosts or "-grpc.biliapi.net" in text:
         fail("root module must not exclude grpc.biliapi.net; Bilibili protobuf cleanup requires MITM")
     if "grpc.biliapi.net" not in hosts:

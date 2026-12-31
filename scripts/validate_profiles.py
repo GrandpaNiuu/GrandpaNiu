@@ -25,9 +25,7 @@ REQUIRED_MARKERS = (
     "[Map Local]",
     "[Script]",
     "[MITM]",
-    "spotify-home",
-    "spotify-lyrics",
-    "youtube.response",
+            "youtube.response",
     "zhihu-enhance",
     "#!update-url=https://grandpaniuu.github.io/GrandpaNiu/Ronghemokuai.sgmodule",
 )

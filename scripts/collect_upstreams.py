@@ -36,14 +36,12 @@ ALLOWED_KINDS = {"remote_rule", "local_rule", "script", "reference_module"}
 ALLOWED_REMOTE_TYPES = {"RULE-SET", "DOMAIN-SET"}
 ALLOWED_LOCAL_TARGETS = {
     "Rules/direct.list",
-    "Rules/spotify-direct.list",
     "Rules/youtube-direct.list",
     "Rules/reject.list",
     "Rules/app-clean.list",
     "Rules/web-ads.list",
 }
 ALLOWED_SCRIPT_TARGETS = {
-    "Scripts/spotify.conf",
     "Scripts/youtube.conf",
     "Scripts/app-clean.conf",
 }
@@ -92,13 +90,7 @@ RULE_FEATURES = (
 )
 SCRIPT_FEATURES = ("$done", "$request", "$response", "function ", "const ", "let ", "var ", "JSON.parse")
 PROTECTED_PATTERNS = (
-    "spotify-home",
-    "spotify-lyrics",
-    "youtube.response",
-    "spclient.wg.spotify.com",
-    "*.spclient.spotify.com",
-    "raw.githubusercontent.com/LOWERTOP/Shadowrocket-First/main/JS/Spotify.js",
-    "raw.githubusercontent.com/LOWERTOP/Shadowrocket-First/main/Spotify.sgmodule",
+            "youtube.response",
     "Maasea/sgmodule",
 )
 
@@ -468,7 +460,7 @@ def make_report(results: list[CandidateResult], before_equal: bool, after_equal:
         f"- 收集前 Root/Release 是否一致：{'是' if before_equal else '否'}",
         f"- 收集后 Root/Release 是否一致：{'是' if after_equal else '否'}",
         "",
-        "本收集器保持保守：不搜索全网，只读取 `Rewrite/Remotes/candidates.json`，拒绝风险词和不可信仓库，pending 脚本不会进入模块，也不会自动替换 Spotify / YouTube / 知乎核心项。",
+        "本收集器保持保守：不搜索全网，只读取 `Rewrite/Remotes/candidates.json`，拒绝风险词和不可信仓库，pending 脚本不会进入模块，也不会自动替换 YouTube / 知乎核心项。",
         "",
         "## 新增远程规则源",
     ]
@@ -499,7 +491,7 @@ def make_report(results: list[CandidateResult], before_equal: bool, after_equal:
     lines.append("")
     lines.append("## 是否需要自动化验证")
     if added:
-        lines.append("- 是。请更新模块并测试受影响 App，同时检查 Spotify、YouTube 和知乎核心流程。")
+        lines.append("- 是。请更新模块并测试受影响 App，同时检查 YouTube 和知乎核心流程。")
     else:
         lines.append("- 本次没有新增源，自动化验证可按需执行。")
     lines.append("")

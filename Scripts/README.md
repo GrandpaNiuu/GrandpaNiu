@@ -35,7 +35,7 @@ Ronghemokuai.sgmodule           # 公开主入口
 
 - 不保存未知来源、无法审计的混淆脚本。
 - 不加入破解、解锁、支付绕过、登录绕过脚本。
-- Spotify、YouTube、知乎等核心脚本必须保留来源说明和回滚路径。
+- YouTube、知乎等核心脚本必须保留来源说明和回滚路径。
 - 新脚本先进入候选或说明文件，确认稳定后再接入正式模块。
 - 远程脚本失效时先进入报告，再人工确认替换，不自动替换成未知源。
 - 修改脚本引用后，需要重新生成 Release 输出并检查 MITM hostname 是否同步。
@@ -56,7 +56,7 @@ Scripts/Docs/     # 来源说明与风险记录
 
 `Scripts/generated/fusion-script-bundle.js` 由 `scripts/build_module.py` 自动生成，不要手工修改。
 
-聚合器只打包低风险的 `http-response` 清理脚本：必须依赖响应 body，且不能带 `binary-body-mode` 或自定义 `argument`。Spotify、YouTube、Bilibili protobuf、知乎、登录、支付、银行、钱包、航旅和账号相关脚本会继续保持独立入口。
+聚合器只打包低风险的 `http-response` 清理脚本：必须依赖响应 body，且不能带 `binary-body-mode` 或自定义 `argument`。YouTube、Bilibili protobuf、知乎、登录、支付、银行、钱包、航旅和账号相关脚本会继续保持独立入口。
 
 聚合器同时生成 `Scripts/generated/fusion-script-bundle.manifest.json`，记录每个被聚合脚本的名称、上游 URL、来源哈希、所在 bundle chunk 和保护策略。`tools/validate_script_aggregation.py` 会校验 manifest、bundle、Release 脚本入口是否一致，`tools/test_script_bundle_sandbox.py` 会用 Shadowrocket 风格的 `$request` / `$response` / `$done` 沙箱逐路由验证 bundle。若上游脚本命中后没有调用 `$done`，bundle 会自动 pass-through，避免客户端等待。验证报告位于 `reports/script_aggregation_validation_report.md` 和 `reports/script_bundle_sandbox_report.md`，聚合摘要位于 `reports/script_aggregation_report.md`。
 

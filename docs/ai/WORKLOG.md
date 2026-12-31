@@ -2472,3 +2472,20 @@ User asked whether the 7 local-source modules plus YouTube have updates; apply s
 - What was not good enough: initial candidate list included the mads log rewrite, which existing suffix REJECT already covers.
 - What I changed to reduce that risk: deduped every candidate against generated Fusion and sources before editing; absorbed only the five uncovered Shark domains with provenance comment.
 - What I would check first next time: whether a local source actually reaches Fusion before placing rules in it (verified here via existing dpmtpush/dynamicf rules in generated output).
+
+## 2027-01-01 Spotify Module Removal
+
+- Task summary: owner said remove LOWERTOP addition and previous Spotify module too; explicit approval to process/run local clone code for removal.
+- Starting branch and git status: `main`, clean at 2049dc2, fast-forwarded to origin/main 30bb35d1 (Module Factory outputs).
+- Files changed: manifest/sync JSONs, Meta/Script/Header-Rewrite/MITM sources, profile/generate/manifest configs, registry/docs, core-token checks in build/validate/audit/collect scripts, sync converter Spotify plumbing, release-module spec, tests, records; deleted Apps/spotify.conf, Scripts/spotify.conf, Release/Modules/spotify.sgmodule locally (browser deletion required remotely).
+- Reason: owner decision, no Spotify module retained; kelee Spotify base excluded from discovery to prevent re-adding.
+- Commands run: git status/branch, grep spotify/spclient classification, `python3 -m unittest discover -s tests`, `python3 Rewrite/Generator/Builder.py --profile fusion --release --check`, `python3 scripts/validate_repository.py`, git diff checks.
+- Validation result: 107 tests OK; Builder check passed; generated Fusion zero spotify/spclient references, 2,886,181 bytes, 2783 lines, MITM 1188, Script 41/70; validate_repository passed. Generated outputs reverted for Module Factory.
+- Risks: residual deleted files and upstream-collect workflow staging lines need browser cleanup; until then directory scan could re-include source if a build runs first.
+- Next step: push, browser-delete residuals + workflow staging lines, confirm Module Factory green.
+
+### Self-Review
+
+- What was not good enough: first converter regex removal deleted unrelated functions; caught by unit tests.
+- What I changed to reduce that risk: restored converter from HEAD and redid removal line-based; full test suite re-run.
+- What I would check first next time: diff stat magnitude immediately after any regex-based deletion.

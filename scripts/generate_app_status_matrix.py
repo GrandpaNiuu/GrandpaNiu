@@ -10,7 +10,6 @@ ROOT = Path(__file__).resolve().parents[1]
 REPORT = ROOT / "reports" / "app_status_matrix.md"
 
 APPS = [
-    ("Spotify", "音乐", ["spotify", "spclient"], "中"),
     ("YouTube", "视频", ["youtube", "youtubei", "googlevideo"], "中"),
     ("知乎", "内容社区", ["zhihu", "zhihu-enhance"], "中"),
     ("Bilibili", "视频", ["bilibili", "biliapi", "hdslb"], "中"),

@@ -2,6 +2,11 @@
 
 Last updated: 2026-12-31 23:20 +08:00
 
+## 2027-01-01 Spotify Removal Handoff
+
+- No Spotify module by owner decision: do not re-add LOWERTOP, app2smile, or kelee Spotify sources, arguments, MITM hosts, or core-token checks without a new owner decision. `Spotify_remove_ads.lpx` stays in converter `KELEE_EXCLUDED_BASES`.
+- Residual files pending browser deletion after push: `Rewrite/Sources/Apps/spotify.conf`, `Scripts/spotify.conf`, `Release/Modules/spotify.sgmodule`; also remove their staging lines from `.github/workflows/upstream-collect.yml` (connector cannot write workflows or delete files).
+
 ## 2027-01-01 Spotify Handoff
 
 - Do not re-add `spotify-proto` (LOWERTOP or app2smile): it patches Spotify account attributes to paid tier. `postprocess_spotify_source` in the sync converter drops it and its header-del rewrite on every sync; regression test locks this.

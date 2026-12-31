@@ -2,6 +2,14 @@
 
 Last updated: 2026-12-31 23:20 +08:00
 
+## Current Spotify Removal Task
+
+Status: implemented and locally validated; pending push, browser deletion of residual files, and Module Factory output.
+
+Scope: remove Spotify module entirely (LOWERTOP and previous app2smile), including sync entries, sources, arguments, MITM, core checks, and converter plumbing; kelee Spotify discovery excluded.
+
+Next task: browser-delete residual spotify files and upstream-collect staging lines; confirm Module Factory green.
+
 ## Current Spotify Upstream Switch Task
 
 Status: implemented and locally validated; pending push, Module Factory output and device retest (playback, home ads, bilingual lyrics, login, offline).

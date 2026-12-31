@@ -5,7 +5,7 @@ Source repairs are delegated to ``audit_repair_invalid_sources.py`` before the
 Builder runs. This final-output audit is intentionally report-only:
 - it reports all detected external links;
 - it never deletes rules automatically;
-- protected Spotify, YouTube, and core upstream sources are report-only.
+- protected YouTube and core upstream sources are report-only.
 """
 
 from __future__ import annotations
@@ -33,15 +33,10 @@ USER_AGENT = "GrandpaNiu-DailyAudit/1.0 (+https://github.com/GrandpaNiuu/Grandpa
 TIMEOUT_SECONDS = 25
 REQUIRED_SECTIONS = {"Rule", "Script", "MITM"}
 KNOWN_SECTIONS = {"Rule", "URL Rewrite", "Header Rewrite", "Body Rewrite", "Map Local", "Script", "MITM"}
-CORE_TOKENS = ("spotify-home", "spotify-lyrics", "youtube.response")
+CORE_TOKENS = ("youtube.response")
 
 PROTECTED_PATTERNS = (
-    "spotify-home",
-    "spotify-lyrics",
-    "youtube.response",
-    "spclient.wg.spotify.com",
-    "raw.githubusercontent.com/LOWERTOP/Shadowrocket-First/main/JS/Spotify.js",
-    "raw.githubusercontent.com/LOWERTOP/Shadowrocket-First/main/Spotify.sgmodule",
+            "youtube.response",
     "Maasea/sgmodule",
     "blackmatrix7/ios_rule_script",
     "Cats-Team/AdRules",
@@ -386,7 +381,6 @@ def generate_report(
     ok_count = len(results) - len(failed_today)
     two_days = [url for url, record in history.items() if int(record.get("fail_count", 0)) == 2]
     three_days = [url for url, record in history.items() if int(record.get("fail_count", 0)) >= 3]
-    spotify_ok = all(token in "\n".join(lines) for token in ("spotify-home", "spotify-lyrics"))
     youtube_ok = "youtube.response" in "\n".join(lines)
     update_ok = EXPECTED_UPDATE_URL in "\n".join(lines)
 
@@ -406,7 +400,6 @@ def generate_report(
             f"- [Script] 存在：{'yes' if 'Script' in sections else 'no'}",
             f"- [MITM] 存在：{'yes' if 'MITM' in sections else 'no'}",
             f"- update-url 是否正确：{'yes' if update_ok else 'no'}",
-            f"- Spotify 核心检查结果：{'pass' if spotify_ok else 'fail'}",
             f"- YouTube 核心检查结果：{'pass' if youtube_ok else 'fail'}",
             "",
             "本阶段只审计生成产物，不直接修改模块；源文件修复由 audit_repair_invalid_sources.py 在构建前完成。",
@@ -436,7 +429,7 @@ def generate_report(
             "- 最终模块是生成产物，本脚本不会直接注释、替换或删除其中的行。",
             "- 自动修复必须先修改 Rules、Rewrite、Scripts 或远程源登记，再由 Builder 重新生成产物。",
             "- 自动删除被禁用；低风险、确认无替代且连续多日失效的内容也需要人工确认后再处理。",
-            "- Spotify、YouTube、核心远程规则源和主模块地址即使失败也只报告，不自动注释或删除。",
+            "- YouTube、核心远程规则源和主模块地址即使失败也只报告，不自动注释或删除。",
             "",
         ]
     )

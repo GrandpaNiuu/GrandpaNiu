@@ -203,12 +203,10 @@ class AutomatedQualityGateTests(unittest.TestCase):
         self.assertIn("if: steps.collect.outputs.source_changed == 'true'", candidate_collect)
         for target in (
             "Rules/direct.list",
-            "Rules/spotify-direct.list",
             "Rules/youtube-direct.list",
             "Rules/reject.list",
             "Rules/app-clean.list",
             "Rules/web-ads.list",
-            "Scripts/spotify.conf",
             "Scripts/youtube.conf",
             "Scripts/app-clean.conf",
         ):

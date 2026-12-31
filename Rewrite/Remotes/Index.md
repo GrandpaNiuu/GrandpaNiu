@@ -19,7 +19,7 @@ Current principles:
 - Use public and trusted upstream repositories.
 - Keep each entry schema-complete: `name`, `type`, `url`, `policy`, `enabled`, `protected`, and `purpose`.
 - Do not register short links, proxy URLs, mirror hosts, unknown sources, unlock sources, or payment/login bypass sources.
-- Keep Spotify, YouTube, install, import, and module update references protected.
+- Keep YouTube, install, import, and module update references protected.
 
 ## Reference Modules
 
@@ -34,7 +34,6 @@ Candidate rules:
 - Default state is disabled or pending.
 - Scripts are not auto-added unless explicitly approved and trusted.
 - Candidates must pass reachability, format, risk-keyword, trusted-repository, and duplicate checks.
-- Spotify and YouTube core references are report-only and are not auto-replaced.
 
 Generated catalogs:
 

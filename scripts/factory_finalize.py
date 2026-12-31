@@ -15,7 +15,7 @@ REPORT = ROOT / "reports" / "factory_finalize_report.md"
 FACTORY_REPORT = ROOT / "reports" / "module_factory_report.md"
 DIFF_REPORT = ROOT / "reports" / "module_factory_diff_report.md"
 EXPECTED_UPDATE_URL = "#!update-url=https://grandpaniuu.github.io/GrandpaNiu/Ronghemokuai.sgmodule"
-CORE_TOKENS = ("spotify-home", "spotify-lyrics", "youtube.response", "zhihu-enhance")
+CORE_TOKENS = ("youtube.response", "zhihu-enhance")
 
 
 def read(path: Path) -> str:
@@ -35,7 +35,6 @@ def active(line: str) -> bool:
 def split_rules() -> dict[str, int]:
     buckets = {
         "Rules/direct.list": ["# Direct rules"],
-        "Rules/spotify-direct.list": ["# Spotify rules"],
         "Rules/youtube-direct.list": ["# YouTube rules"],
         "Rules/reject.list": ["# Reject rules"],
         "Rules/app-clean.list": ["# App rules"],
@@ -48,9 +47,7 @@ def split_rules() -> dict[str, int]:
         low = line.lower()
         if low.startswith(("rule-set,http", "domain-set,http")):
             continue
-        if "spotify" in low or "scdn.co" in low or "pscdn.co" in low:
-            buckets["Rules/spotify-direct.list"].append(line)
-        elif "youtube" in low or "googlevideo" in low or "ytimg" in low:
+        if "youtube" in low or "googlevideo" in low or "ytimg" in low:
             buckets["Rules/youtube-direct.list"].append(line)
         elif ",direct" in low:
             buckets["Rules/direct.list"].append(line)
@@ -80,10 +77,6 @@ def script_name(line: str) -> str:
     return line.split("=", 1)[0].strip().lower()
 
 
-def is_spotify_script(line: str) -> bool:
-    name = script_name(line)
-    low = line.lower()
-    return name.startswith("spotify-") or "spclient" in low and "spotify" in low
 
 
 def is_youtube_script(line: str) -> bool:
@@ -94,7 +87,6 @@ def is_youtube_script(line: str) -> bool:
 
 def split_scripts() -> dict[str, int]:
     buckets = {
-        "Scripts/spotify.conf": ["# Spotify scripts"],
         "Scripts/youtube.conf": ["# YouTube scripts"],
         "Scripts/app-clean.conf": ["# App scripts"],
     }
@@ -102,9 +94,7 @@ def split_scripts() -> dict[str, int]:
         line = raw.rstrip()
         if not active(line):
             continue
-        if is_spotify_script(line):
-            buckets["Scripts/spotify.conf"].append(line)
-        elif is_youtube_script(line):
+        if is_youtube_script(line):
             buckets["Scripts/youtube.conf"].append(line)
         else:
             buckets["Scripts/app-clean.conf"].append(line)
@@ -171,7 +161,6 @@ def patch_factory_report(stats: dict[str, int | bool]) -> None:
         "## Finalize 后状态",
         f"- Release 已同步回根目录主模块：{'yes' if stats['same'] else 'no'}",
         f"- 同步后 diff lines：{stats['diff_lines']}",
-        "- Scripts/spotify.conf 仅保留 Spotify 核心脚本。",
         "- 其他 app 脚本归入 Scripts/app-clean.conf。",
         "",
     ])
