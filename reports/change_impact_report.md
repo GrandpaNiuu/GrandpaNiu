@@ -1,14 +1,11 @@
 # 变更影响报告
 
-- 生成时间：2026-12-31 23:56:52 +0800
+- 生成时间：2027-01-01 00:18:34 +0800
 - 变更识别模式：git diff HEAD~1..HEAD (committed-change mode)
 
 ## 本次修改文件
 
-- `AI_HANDOFF.md`
-- `PROJECT_STATE.md`
-- `docs/ai/TASKS.md`
-- `docs/ai/WORKLOG.md`
+- `Release/Modules/flightradar24.sgmodule`
 
 ## 新增文件
 
@@ -16,30 +13,25 @@
 
 ## 删除文件
 
-- 无
+- `Release/Modules/flightradar24.sgmodule`
 
 ## 修改文件
 
-- `AI_HANDOFF.md`
-- `PROJECT_STATE.md`
-- `docs/ai/TASKS.md`
-- `docs/ai/WORKLOG.md`
+- 无
 
 ## 影响的模块层
 
 - Other
-- README/docs
 
 ## 可能影响的 App
 
-- Bilibili
-- 京东
+- 待人工确认
 
 ## 风险判断
 
 - 是否涉及脚本：否
 - 是否涉及 MITM：是
-- 是否涉及 Body Rewrite：是
+- 是否涉及 Body Rewrite：否
 - 是否涉及远程规则源：否
 - 是否需要测试 Spotify：按需
 - 是否需要测试 YouTube：按需

@@ -139,7 +139,7 @@
       "file": "Release/Modules/netease-music.sgmodule",
       "source": "Rewrite/Sources/Apps/netease-music.conf",
       "capability": "deep",
-      "sections": "Rule:3, Map Local:6, Script:7, MITM:1",
+      "sections": "Rule:3, Map Local:6, MITM:1",
       "raw_url": "https://raw.githubusercontent.com/GrandpaNiuu/GrandpaNiu/main/Release/Modules/netease-music.sgmodule"
     },
     {
@@ -850,8 +850,8 @@
       "name": "GrandpaNiu crunchyroll Source",
       "file": "Release/Modules/crunchyroll.sgmodule",
       "source": "Rewrite/Sources/Apps/crunchyroll.conf",
-      "capability": "mitm-only",
-      "sections": "MITM:1",
+      "capability": "deep",
+      "sections": "Body Rewrite:1, MITM:1",
       "raw_url": "https://raw.githubusercontent.com/GrandpaNiuu/GrandpaNiu/main/Release/Modules/crunchyroll.sgmodule"
     },
     {
@@ -1189,14 +1189,6 @@
       "capability": "deep",
       "sections": "URL Rewrite:7, Body Rewrite:17, MITM:1",
       "raw_url": "https://raw.githubusercontent.com/GrandpaNiuu/GrandpaNiu/main/Release/Modules/flea-market.sgmodule"
-    },
-    {
-      "name": "GrandpaNiu Flightradar24 Source",
-      "file": "Release/Modules/flightradar24.sgmodule",
-      "source": "Rewrite/Sources/Apps/flightradar24.conf",
-      "capability": "mitm-only",
-      "sections": "MITM:1",
-      "raw_url": "https://raw.githubusercontent.com/GrandpaNiuu/GrandpaNiu/main/Release/Modules/flightradar24.sgmodule"
     },
     {
       "name": "GrandpaNiu 飞客 Source",

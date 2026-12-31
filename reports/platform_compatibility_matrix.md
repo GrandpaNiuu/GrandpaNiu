@@ -1,6 +1,6 @@
 # 平台兼容矩阵
 
-- 生成时间：2026-12-31 23:56:48 +0800
+- 生成时间：2027-01-01 00:18:31 +0800
 
 ## 核心结论
 
@@ -17,7 +17,7 @@
 | Android AdGuard / DNS | `Android/adguard/GrandpaNiu-DNS.txt` | DNS / 域名过滤层 | 不能处理路径级、body 级、脚本级净化；可能弱于 iOS 模块 | 存在 |
 | Android v2rayNG / V2Ray / Xray | `Android/v2rayng/GrandpaNiu-v2rayng-routing.json` | routing.rules 层拦截和直连 / 代理尾部规则 | 不能执行 iOS Rewrite / Script；不是完整 App 净化模块 | 存在 |
 | Windows v2rayN | `Windows/v2rayN/GrandpaNiu-v2rayN-custom-routing.json` | v2rayN 自定义路由 JSON 数组 | 仅路由层；导入到 v2rayN 自定义规则，不是 iOS 模块 | 存在 |
-| Release App Modules | `Release/Modules/*.sgmodule` | 按 App 拆分的独立模块，共 398 个 | 用于单 App 调试和引用；公开主入口仍是 Fusion 单模块 | 存在 |
+| Release App Modules | `Release/Modules/*.sgmodule` | 按 App 拆分的独立模块，共 397 个 | 用于单 App 调试和引用；公开主入口仍是 Fusion 单模块 | 存在 |
 
 ## Android 分支
 

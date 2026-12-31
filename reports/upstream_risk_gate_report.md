@@ -1,10 +1,10 @@
 # Upstream Risk Gate Report
 
-- Generated at: 2026-12-31 23:56:39 +0800
+- Generated at: 2027-01-01 00:18:23 +0800
 - Status: passed
-- Records: 398
-- Enabled: 390
-- Direct commit: 390
+- Records: 397
+- Enabled: 389
+- Direct commit: 389
 - High risk enabled: 46
 
 ## Errors

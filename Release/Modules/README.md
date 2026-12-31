@@ -16,7 +16,7 @@ Capability is derived from static sections and does not certify runtime effectiv
 | GrandpaNiu Pinduoduo | `pinduoduo.sgmodule` | `Rewrite/Sources/Apps/pinduoduo.conf` | deep | Rule:17, Body Rewrite:16, Map Local:19, MITM:1 |
 | GrandpaNiu JD | `jd.sgmodule` | `Rewrite/Sources/Apps/jd.conf` | deep | Rule:1, Body Rewrite:3, Map Local:1, Script:1, MITM:1 |
 | GrandpaNiu Taobao | `taobao.sgmodule` | `Rewrite/Sources/Apps/taobao.conf` | deep | Rule:5, Map Local:11, Script:2, MITM:1 |
-| GrandpaNiu Netease Music | `netease-music.sgmodule` | `Rewrite/Sources/Apps/netease-music.conf` | deep | Rule:3, Map Local:6, Script:7, MITM:1 |
+| GrandpaNiu Netease Music | `netease-music.sgmodule` | `Rewrite/Sources/Apps/netease-music.conf` | deep | Rule:3, Map Local:6, MITM:1 |
 | GrandpaNiu MGTV | `mgtv.sgmodule` | `Rewrite/Sources/Apps/mgtv.conf` | deep | Rule:13, Body Rewrite:23, Map Local:7, MITM:1 |
 | GrandpaNiu Huya | `huya.sgmodule` | `Rewrite/Sources/Apps/huya.conf` | rule | Rule:6, MITM:1 |
 | GrandpaNiu Yiche | `yiche.sgmodule` | `Rewrite/Sources/Apps/yiche.conf` | rule | Rule:3, MITM:1 |
@@ -105,7 +105,7 @@ Capability is derived from static sections and does not certify runtime effectiv
 | GrandpaNiu CNN Source | `cnn.sgmodule` | `Rewrite/Sources/Apps/cnn.conf` | rule | Rule:5 |
 | GrandpaNiu 酷安 Source | `cool-apk.sgmodule` | `Rewrite/Sources/Apps/cool-apk.conf` | deep | URL Rewrite:1, Body Rewrite:6, MITM:1 |
 | GrandpaNiu 酷安 Source | `coolapk.sgmodule` | `Rewrite/Sources/Apps/coolapk.conf` | deep | Script:3, MITM:1 |
-| GrandpaNiu crunchyroll Source | `crunchyroll.sgmodule` | `Rewrite/Sources/Apps/crunchyroll.conf` | mitm-only | MITM:1 |
+| GrandpaNiu crunchyroll Source | `crunchyroll.sgmodule` | `Rewrite/Sources/Apps/crunchyroll.conf` | deep | Body Rewrite:1, MITM:1 |
 | GrandpaNiu CSDN Source | `csdn.sgmodule` | `Rewrite/Sources/Apps/csdn.conf` | rewrite | Rule:5, URL Rewrite:3, MITM:1 |
 | GrandpaNiu 南网在线 Source | `csg.sgmodule` | `Rewrite/Sources/Apps/csg.conf` | deep | URL Rewrite:2, Body Rewrite:1, MITM:1 |
 | GrandpaNiu 大师兄 Source | `da-shi-xiong.sgmodule` | `Rewrite/Sources/Apps/da-shi-xiong.conf` | rewrite | URL Rewrite:4, MITM:1 |
@@ -148,7 +148,6 @@ Capability is derived from static sections and does not certify runtime effectiv
 | GrandpaNiu 摩天轮 Source | `ferris-wheel.sgmodule` | `Rewrite/Sources/Apps/ferris-wheel.conf` | rewrite | URL Rewrite:5, MITM:1 |
 | GrandpaNiu 华尔街见闻 Source | `finance-news.sgmodule` | `Rewrite/Sources/Apps/finance-news.conf` | deep | URL Rewrite:8, Body Rewrite:3, MITM:1 |
 | GrandpaNiu 闲鱼 Source | `flea-market.sgmodule` | `Rewrite/Sources/Apps/flea-market.conf` | deep | URL Rewrite:7, Body Rewrite:17, MITM:1 |
-| GrandpaNiu Flightradar24 Source | `flightradar24.sgmodule` | `Rewrite/Sources/Apps/flightradar24.conf` | mitm-only | MITM:1 |
 | GrandpaNiu 飞客 Source | `flyer-tea.sgmodule` | `Rewrite/Sources/Apps/flyer-tea.conf` | deep | URL Rewrite:4, Script:2, MITM:1 |
 | GrandpaNiu Foodie Source | `foodie.sgmodule` | `Rewrite/Sources/Apps/foodie.conf` | rule | Rule:3 |
 | GrandpaNiu 风行网 Source | `funshion.sgmodule` | `Rewrite/Sources/Apps/funshion.conf` | rule | Rule:11 |

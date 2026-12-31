@@ -2,11 +2,11 @@
   "status": "passed",
   "errors": [],
   "module": {
-    "bytes": 2887366,
+    "bytes": 2886767,
     "max_bytes": 3500000,
-    "lines": 2782,
+    "lines": 2781,
     "max_lines": 3300,
-    "active_lines": 2774,
+    "active_lines": 2773,
     "max_default_line_chars": 50000
   },
   "section_counts": {
@@ -16,7 +16,7 @@
     "Map Local": 37,
     "Meta": 7,
     "Rule": 1196,
-    "Script": 44,
+    "Script": 43,
     "URL Rewrite": 40
   },
   "section_budgets": {
@@ -43,7 +43,7 @@
     }
   },
   "mitm": {
-    "tokens": 1192,
+    "tokens": 1191,
     "max_tokens": 1500,
     "wildcards": 34,
     "max_wildcards": 60
@@ -66,10 +66,10 @@
       "exception_id": null
     },
     {
-      "line": 2782,
+      "line": 2781,
       "section": "MITM",
-      "chars": 22504,
-      "sha256": "0fcd7bc5ee77983f9104004166c820a2e0f41c8f45796ec0d9ad9a72713427c5",
+      "chars": 22479,
+      "sha256": "cb2a484b368b78c0581dae64b31d9af3ae5a768bfbcb39a072c5282a03606cab",
       "prefix": "hostname = %APPEND% spclient.wg.spotify.com,*.spclient.spotify.com,youtubei.googleapis.com,acs.m.goofish.com,acs.m.taoba",
       "exception_id": null
     },
@@ -143,7 +143,7 @@
       "reason": "Existing auto-synced Xiaojukeji Charge JavaScript payload; preserve until an equivalent Shadowrocket resource form is proven."
     }
   ],
-  "generated_at": "2026-12-31T15:56:48.055037Z",
+  "generated_at": "2026-12-31T16:18:31.103943Z",
   "module_path": "Release/Ronghemokuai.sgmodule",
   "config_path": "Rewrite/Generator/module-budgets.json"
 }

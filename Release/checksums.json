@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-31T15:56:38.044060Z",
+  "generated_at": "2026-12-31T16:18:21.943083Z",
   "algorithm": "sha256",
-  "count": 418,
+  "count": 417,
   "files": [
     {
       "path": "Release/Beta/README.md",
@@ -15,8 +15,8 @@
     },
     {
       "path": "Release/Module.sgmodule",
-      "size": 2887366,
-      "sha256": "96a84b85bb215af74b7592ebb7f09ea595c265f4e634f9b424f8bfca62b71237"
+      "size": 2886767,
+      "sha256": "97c7c1c8be19af947cb777cf00488e2296804eb0a3d562644aca090e8829f82d"
     },
     {
       "path": "Release/Modules/123-net-work-disk.sgmodule",
@@ -435,8 +435,8 @@
     },
     {
       "path": "Release/Modules/crunchyroll.sgmodule",
-      "size": 257,
-      "sha256": "96de5bcaa95c36e29b0549519265a42a8860368ed16b8a9f564cad777ca506b9"
+      "size": 372,
+      "sha256": "c199ccad12d91bff8156b669a9efe607b02b603f5986b60bee131b0d655f5d96"
     },
     {
       "path": "Release/Modules/csdn.sgmodule",
@@ -647,11 +647,6 @@
       "path": "Release/Modules/flea-market.sgmodule",
       "size": 5098,
       "sha256": "59e05489807fa805fa90623eae1579a6955c5f731dad74014082742d7288512d"
-    },
-    {
-      "path": "Release/Modules/flightradar24.sgmodule",
-      "size": 261,
-      "sha256": "592b085a170b94e2c21837cec0cda93a22e76f085fc6fd14a5f4c8e85a81f3b4"
     },
     {
       "path": "Release/Modules/flyer-tea.sgmodule",
@@ -1270,8 +1265,8 @@
     },
     {
       "path": "Release/Modules/netease-music.sgmodule",
-      "size": 4366,
-      "sha256": "e202ce37fe6b52a836d4c78382df0e50d8f62ab0fe72ead14826f0d61d38696a"
+      "size": 1933,
+      "sha256": "ebb3d6c385ce2f6716572de3fb6ffca8c905402d096d20302cbf815629a69dde"
     },
     {
       "path": "Release/Modules/netease-news.sgmodule",
@@ -2010,8 +2005,8 @@
     },
     {
       "path": "Release/Ronghemokuai.sgmodule",
-      "size": 2887366,
-      "sha256": "96a84b85bb215af74b7592ebb7f09ea595c265f4e634f9b424f8bfca62b71237"
+      "size": 2886767,
+      "sha256": "97c7c1c8be19af947cb777cf00488e2296804eb0a3d562644aca090e8829f82d"
     },
     {
       "path": "Release/Rules.conf",
@@ -2025,8 +2020,8 @@
     },
     {
       "path": "Release/Stable/Module.sgmodule",
-      "size": 2887366,
-      "sha256": "96a84b85bb215af74b7592ebb7f09ea595c265f4e634f9b424f8bfca62b71237"
+      "size": 2886767,
+      "sha256": "97c7c1c8be19af947cb777cf00488e2296804eb0a3d562644aca090e8829f82d"
     },
     {
       "path": "Release/Stable/README.md",
@@ -2035,8 +2030,8 @@
     },
     {
       "path": "Release/Stable/Ronghemokuai.sgmodule",
-      "size": 2887366,
-      "sha256": "96a84b85bb215af74b7592ebb7f09ea595c265f4e634f9b424f8bfca62b71237"
+      "size": 2886767,
+      "sha256": "97c7c1c8be19af947cb777cf00488e2296804eb0a3d562644aca090e8829f82d"
     },
     {
       "path": "Release/Stable/Rules.conf",
@@ -2055,8 +2050,8 @@
     },
     {
       "path": "Web/catalog.md",
-      "size": 102968,
-      "sha256": "3e3604ce0bc42673f37c24527614b07d9278dcfcaac50d4031a5a94a1c7a9252"
+      "size": 102722,
+      "sha256": "8502da1dcae7a587faa953c7d434ed4b38672494d4de327582e09c42e9b0207f"
     },
     {
       "path": "Web/index.html",
@@ -2065,8 +2060,8 @@
     },
     {
       "path": "Web/modules.html",
-      "size": 401457,
-      "sha256": "3dba3c31bf774d3e3e70b88aebbda977ec9465a959add7c3d498ae9d1cf36524"
+      "size": 400461,
+      "sha256": "211246c11288f1b637b6c2ef6060b54bb7185d9e084a5914003cc4a973a0defa"
     },
     {
       "path": "Web/registry.md",
@@ -2075,8 +2070,8 @@
     },
     {
       "path": "Web/release-links.json",
-      "size": 147237,
-      "sha256": "4efc0f57450a4fb8e4f2c2451cacd9ee724b4505345666fe88a8d814f0045ff5"
+      "size": 146880,
+      "sha256": "1b3564d9b45fb75abb3bcd6f49af04e6b5d480e93bbf4bcd2f264093f8413ed9"
     },
     {
       "path": "Web/remotes.md",

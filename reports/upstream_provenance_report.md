@@ -1,9 +1,9 @@
 # 上游来源、许可证与可信分层报告
 
-- 生成时间：2026-12-31 23:56:48 +0800
-- App 同步记录：398
+- 生成时间：2027-01-01 00:18:31 +0800
+- App 同步记录：397
 - 远程规则 / 参考模块记录：40
-- 未记录 license 的来源：438
+- 未记录 license 的来源：437
 
 ## 分层定义
 
@@ -16,14 +16,14 @@
 
 | 范围 | trusted | observe | reference_only | blocked |
 |---|---:|---:|---:|---:|
-| App modules | 0 | 390 | 8 | 0 |
+| App modules | 0 | 389 | 8 | 0 |
 | Remote sources | 2 | 12 | 26 | 0 |
 
 ## 上游项目分布
 
 | upstream_project | module_count | sample |
 | --- | --- | --- |
-| fmz200/wool_scripts | 176 | 17173-game, 178-game, 18183-game, 1905-movie-network, 21-economic-net, 2345-weather-king, 2345-web-navigation, 360-child-guard, 365-calendar, 39-health, 51-cto, 58-auto, 58-tong-ch |
+| fmz200/wool_scripts | 175 | 17173-game, 178-game, 18183-game, 1905-movie-network, 21-economic-net, 2345-weather-king, 2345-web-navigation, 360-child-guard, 365-calendar, 39-health, 51-cto, 58-auto, 58-tong-ch |
 | Kelee PluginHub | 174 | 123-net-work-disk, 12306, 2bulu, 36-kr, 360-smart-camera, 51-job, 555-dy, 91160, aiinquiry, ali-yun-drive, auto-home, baby-tree, baidu-input-method, baidu-map, baidu-net-disk, baid |
 | QingRex/LoonKissSurge | 36 | 123pan, amap, baidu, baidu-wenku, baidupan, cainiao, caiyun-weather, china-unicom, didi, goofish, ithome, jd, keep, mgtv, moji-weather, netease-mail, netease-music, pinduoduo, qqmu |
 | unknown | 6 | huya, meituan, pcauto, xiaopeng, yiche, zuoyebang |
@@ -162,7 +162,6 @@
 | ferris-wheel | 摩天轮 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/ferris-wheel.conf | https://kelee.one/Tool/Loon/Lpx/FerrisWheel_remove_ads.lpx |
 | finance-news | 华尔街见闻 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/finance-news.conf | https://kelee.one/Tool/Loon/Lpx/FinanceNews_remove_ads.lpx |
 | flea-market | 闲鱼 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/flea-market.conf | https://kelee.one/Tool/Loon/Lpx/FleaMarket_remove_ads.lpx |
-| flightradar24 | Flightradar24 | observe | medium | True | True | True | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/flightradar24.conf | fmz200/wool_scripts raw |
 | flyer-tea | 飞客 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | updated | Rewrite/Sources/Apps/flyer-tea.conf | https://kelee.one/Tool/Loon/Lpx/FlyerTea_remove_ads.lpx |
 | foodie | Foodie | observe | medium | True | True | False | Kelee PluginHub | 未记录 | updated | Rewrite/Sources/Apps/foodie.conf | https://kelee.one/Tool/Loon/Lpx/Foodie_remove_ads.lpx |
 | funshion | 风行网 | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/funshion.conf | fmz200/wool_scripts raw |

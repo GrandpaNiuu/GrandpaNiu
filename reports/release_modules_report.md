@@ -4,19 +4,19 @@
 - Fusion fallback source: `Release/Ronghemokuai.sgmodule`
 - Output directory: `Release/Modules`
 - Manual modules: 18
-- Auto-discovered modules: 380
-- Auto-discovered generated modules: 380
-- Total module specs: 398
-- Generated modules: 398
+- Auto-discovered modules: 379
+- Auto-discovered generated modules: 379
+- Total module specs: 397
+- Generated modules: 397
 - Skipped empty modules: 0
 - Capability meaning: static section depth only; not a runtime success claim
 
 ## Capability summary
 
-- deep: 170
+- deep: 171
 - rewrite: 154
 - rule: 72
-- mitm-only: 2
+- mitm-only: 0
 - empty: 0
 
 ## GrandpaNiu Spotify
@@ -127,7 +127,6 @@
 - Capability: deep
 - Rule: 3
 - Map Local: 6
-- Script: 7
 - MITM: 1
 
 ## GrandpaNiu MGTV
@@ -773,7 +772,8 @@
 ## GrandpaNiu crunchyroll Source
 - Source: `Rewrite/Sources/Apps/crunchyroll.conf`
 - Discovery: auto
-- Capability: mitm-only
+- Capability: deep
+- Body Rewrite: 1
 - MITM: 1
 
 ## GrandpaNiu CSDN Source
@@ -1092,12 +1092,6 @@
 - Capability: deep
 - URL Rewrite: 7
 - Body Rewrite: 17
-- MITM: 1
-
-## GrandpaNiu Flightradar24 Source
-- Source: `Rewrite/Sources/Apps/flightradar24.conf`
-- Discovery: auto
-- Capability: mitm-only
 - MITM: 1
 
 ## GrandpaNiu 飞客 Source
