@@ -16,6 +16,7 @@ concurrency:
 jobs:
   invalid-source-repair:
     runs-on: ubuntu-latest
+    timeout-minutes: 75
     steps:
       - name: Checkout repository
         uses: actions/checkout@v5
