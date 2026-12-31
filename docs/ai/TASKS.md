@@ -2,6 +2,14 @@
 
 Last updated: 2026-12-31 23:20 +08:00
 
+## Current Meituan Waimai Option B Task
+
+Status: implemented and locally validated; pending Module Factory output and device spot-check.
+
+Scope: absorb five Shark ad-domain REJECT rules into local meituan.conf only; no script/protocol/IP/manifest changes.
+
+Next task: device spot-check Meituan/Waimai cold start, home feed, order list/detail; revisit full admission only on owner decision.
+
 ## Current CI Hardening Task
 
 Status: landed and verified. The connector GitHub App lacked Workflows write permission, so the 12 workflow files were committed via the github.com web editor in multiple commits ending at `509cd16`, followed by Module Factory output `f721d4a`; remote workflow content was verified identical to the intended local versions, and a manual PR CI dispatch run succeeded. These record files were pushed separately via the connector.

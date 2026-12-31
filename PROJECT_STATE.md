@@ -2,6 +2,13 @@
 
 Last updated: 2026-12-31 23:20 +08:00
 
+## 2027-01-01 Meituan Waimai Admission Option B (Rules Only)
+
+- Admission audit of xingjiu29/Meituan-Waimai concluded against full admission: 3-day-old repo, no license, minified script rewriting order/coupon/wallet-adjacent wmapi endpoints, QUIC/HTTPDNS blocking, 30 IP-CIDR REJECTs, default hiding 神券/资产/钱包. Owner chose option B: absorb only low-risk domain rules.
+- Absorbed into local `Rewrite/Sources/Apps/meituan.conf` (manifest `enabled:false` only disables sync; content does reach Fusion, verified in generated module): five Shark ad/tracking SDK DOMAIN REJECT rules (shark.dianping.com, shark-default/shark-mt/shark-wm.meituan.com, shark-wm.sankuai.com), with provenance comment. Factual domain rules only; no script, no protocol blocking, no IP rules, no manifest/sync change.
+- Skipped as duplicate: mads.meituan.com DOMAIN rule and mtwmadlog reject-200 rewrite (existing DOMAIN-SUFFIX,mads.meituan.com REJECT already covers both).
+- Validation: Builder fusion --check passed and generated Fusion contains all five rules; 106 unit tests passed; validate_repository passed. Generated outputs reverted for Module Factory.
+
 ## 2027-01-01 Local-Source + YouTube Update Check
 
 - Checked the 7 local-only modules (huya, meituan, pcauto, qqnews, xiaopeng, yiche, zuoyebang; all last touched 2026-06-12/13, manifest `missing-upstream-source`) plus YouTube (sync-disabled, remote-script-level).

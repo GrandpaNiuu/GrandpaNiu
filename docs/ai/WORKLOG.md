@@ -2426,3 +2426,20 @@ User asked whether the 7 local-source modules plus YouTube have updates; apply s
 
 - Pattern widening lets the existing remote response script also process log_event/config responses, matching upstream intent; playback endpoints unchanged. No device test; static validation only.
 - Next step: owner decision on Maasea request script and meituan upstream admission; reporter retest for #255/#256 still pending.
+
+## 2027-01-01 Meituan Waimai Admission Option B
+
+- Task summary: owner chose option B after admission audit of xingjiu29/Meituan-Waimai; absorb only low-risk domain rules into existing local meituan source.
+- Starting branch and git status: `main`, clean tree at 35706e3 (fresh clone).
+- Files changed: `Rewrite/Sources/Apps/meituan.conf`, `PROJECT_STATE.md`, `AI_HANDOFF.md`, `docs/ai/TASKS.md`, `docs/ai/RISK_LOG.md`, `docs/ai/WORKLOG.md`.
+- Reason: five Shark ad/tracking SDK domains were not covered by existing meituan.conf or Fusion generic rules; mads.meituan.com and its mtwmadlog rewrite were already covered by existing DOMAIN-SUFFIX REJECT and skipped as duplicates. Script, QUIC/HTTPDNS blocking, IP-CIDR REJECTs, and 神券/钱包 hiding explicitly not admitted per audit; no manifest or sync change (enabled:false only disables sync, local content verified reaching Fusion).
+- Commands run: `git status`, `git branch --show-current`, upstream module fetch and candidate-by-candidate dedupe grep against Fusion/sources, `python3 Rewrite/Generator/Builder.py --profile fusion --release --check`, `python3 -m unittest discover -s tests`, `python3 scripts/validate_repository.py`, `git diff --stat`, `git diff --check`.
+- Validation result: Builder check passed, generated Fusion contains all five Shark rules; 106 unit tests passed; repository validation passed. Generated outputs reverted for Module Factory.
+- Risks: low; domain-level ad SDK rejection only, no order/payment/coupon/login endpoint touched. Device spot-check still needed.
+- Next step: Module Factory rebuild after push; device spot-check Waimai cold start/home/order pages.
+
+### Self-Review
+
+- What was not good enough: initial candidate list included the mads log rewrite, which existing suffix REJECT already covers.
+- What I changed to reduce that risk: deduped every candidate against generated Fusion and sources before editing; absorbed only the five uncovered Shark domains with provenance comment.
+- What I would check first next time: whether a local source actually reaches Fusion before placing rules in it (verified here via existing dpmtpush/dynamicf rules in generated output).

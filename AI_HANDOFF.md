@@ -2,6 +2,11 @@
 
 Last updated: 2026-12-31 23:20 +08:00
 
+## 2027-01-01 Meituan Waimai Option B Handoff
+
+- Do not admit xingjiu29 script, QUIC/HTTPDNS blocking, IP-CIDR REJECTs, or 神券/钱包 hiding without a new owner decision and device test; audit rationale is in PROJECT_STATE 2027-01-01 Option B entry.
+- Only the five Shark domain REJECT rules were absorbed into local meituan.conf; there is no upstream sync for them, maintain manually.
+
 ## 2027-01-01 Local-Source + YouTube Handoff
 
 - `youtube.response` script line exists identically in `Rewrite/Sources/Apps/youtube.conf` and `Scripts/youtube.conf`; update both or validation fails with duplicate script names.

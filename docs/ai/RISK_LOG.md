@@ -2,6 +2,12 @@
 
 Last updated: 2026-12-31 22:55 +08:00
 
+## 2027-01-01 Meituan Waimai Option B Risk Note
+
+Risk level: low. Ordering/payment-adjacent app, but change is domain-level REJECT of Shark ad/tracking SDK hosts only; no wmapi endpoint, order, coupon, wallet, login, or delivery traffic is rewritten or scripted.
+
+Remaining risks: if a Shark host is reused for non-ad content, related banners/tracking-dependent UI may degrade; device spot-check of Waimai home/order pages still required. Static validation cannot prove app behavior.
+
 ## 2026-12-31 Bilibili/JD False-Positive Risk Note (#255, #256)
 
 Risk level: low change risk, protected-traffic relevance (media playback, JD core API).
