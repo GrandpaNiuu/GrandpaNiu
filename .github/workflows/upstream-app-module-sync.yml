@@ -25,6 +25,7 @@ concurrency:
 jobs:
   sync:
     runs-on: ubuntu-latest
+    timeout-minutes: 75
     steps:
       - name: Checkout repository
         uses: actions/checkout@v5
@@ -60,6 +61,41 @@ jobs:
           set -euo pipefail
           python3 Rewrite/Generator/Builder.py --profile fusion --release --check
 
+      # Preserve diagnostics before rollback restores reports/ and overwrites
+      # the sync report with a stub; the upload step below runs on failure().
+      - name: Preserve failure reports
+        # !cancelled() keeps this running even if an earlier non-continue-on-error
+        # step (e.g. Protect Douyin) failed, which would otherwise skip it via
+        # the implicit success() in step conditions.
+        if: ${{ !cancelled() && (steps.upstream-sync.outcome != 'success' || steps.factory-build.outcome != 'success') }}
+        run: |
+          set -euo pipefail
+          mkdir -p failure-artifacts/reports
+          {
+            echo "workflow: Upstream app module sync"
+            echo "run_id: ${{ github.run_id }}"
+            echo "run_attempt: ${{ github.run_attempt }}"
+            echo "head_sha: ${{ github.sha }}"
+            echo "sync_outcome: ${{ steps.upstream-sync.outcome }}"
+            echo "build_outcome: ${{ steps.factory-build.outcome }}"
+            echo
+            echo "Changed report files before rollback (git status --porcelain -- reports):"
+            git status --porcelain -- reports || true
+          } > failure-artifacts/failure-summary.txt
+          git status --porcelain -- reports | cut -c4- | while IFS= read -r path; do
+            [ -f "$path" ] || continue
+            mkdir -p "failure-artifacts/$(dirname "$path")"
+            cp "$path" "failure-artifacts/$path"
+          done
+          for path in \
+            reports/upstream_app_module_sync_report.md \
+            reports/module_budget_report.md \
+            reports/module_budget_report.json; do
+            if [ -f "$path" ]; then
+              cp "$path" "failure-artifacts/$path"
+            fi
+          done
+
       - name: Roll back failed sync
         if: steps.upstream-sync.outcome != 'success' || steps.factory-build.outcome != 'success'
         run: |
@@ -77,6 +113,15 @@ jobs:
             echo "The upstream app sync was rolled back because sync or build validation failed."
           } > reports/upstream_app_module_sync_report.md
           exit 1
+
+      - name: Upload failure reports
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: upstream-sync-failure-${{ github.run_id }}-${{ github.run_attempt }}
+          path: failure-artifacts/
+          if-no-files-found: ignore
+          retention-days: 30
 
       - name: Commit synced app module updates
         if: steps.upstream-sync.outcome == 'success' && steps.factory-build.outcome == 'success'
