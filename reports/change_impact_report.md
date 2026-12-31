@@ -1,11 +1,11 @@
 # 变更影响报告
 
-- 生成时间：2026-12-31 23:26:23 +0800
+- 生成时间：2026-12-31 23:29:02 +0800
 - 变更识别模式：git diff HEAD~1..HEAD (committed-change mode)
 
 ## 本次修改文件
 
-- `.github/workflows/daily-audit-and-repair.yml`
+- `.github/workflows/daily-invalid-source-repair.yml`
 
 ## 新增文件
 
@@ -17,7 +17,7 @@
 
 ## 修改文件
 
-- `.github/workflows/daily-audit-and-repair.yml`
+- `.github/workflows/daily-invalid-source-repair.yml`
 
 ## 影响的模块层
 
