@@ -40,6 +40,7 @@ jobs:
     # - cancelled: ignored because cancellation is not a repository correctness failure
     if: ${{ contains(fromJSON('["failure","timed_out","action_required"]'), github.event.workflow_run.conclusion) }}
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - name: Ensure label exists
         env:
@@ -124,6 +125,7 @@ jobs:
     # Close stale automation-failure issues after a newer run for the same workflow succeeds.
     if: ${{ github.event.workflow_run.conclusion == 'success' }}
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - name: Close resolved automation failure issues
         env:
