@@ -27,6 +27,7 @@ concurrency:
 jobs:
   watchdog:
     runs-on: ubuntu-latest
+    timeout-minutes: 75
     steps:
       - name: Checkout repository
         uses: actions/checkout@v5
@@ -90,6 +91,43 @@ jobs:
 
       - name: Validate unattended automation status
         run: python3 scripts/check_automation_status.py --strict --no-write
+
+      - name: Preserve failure reports
+        if: failure()
+        run: |
+          set -euo pipefail
+          mkdir -p failure-artifacts/reports
+          {
+            echo "workflow: Daily schedule watchdog"
+            echo "run_id: ${{ github.run_id }}"
+            echo "run_attempt: ${{ github.run_attempt }}"
+            echo "head_sha: ${{ github.sha }}"
+            echo
+            echo "Changed report files (git status --porcelain -- reports):"
+            git status --porcelain -- reports || true
+          } > failure-artifacts/failure-summary.txt
+          git status --porcelain -- reports | cut -c4- | while IFS= read -r path; do
+            [ -f "$path" ] || continue
+            mkdir -p "failure-artifacts/$(dirname "$path")"
+            cp "$path" "failure-artifacts/$path"
+          done
+          for path in \
+            reports/automation_status_report.md \
+            reports/module_budget_report.md \
+            reports/module_budget_report.json; do
+            if [ -f "$path" ]; then
+              cp "$path" "failure-artifacts/$path"
+            fi
+          done
+
+      - name: Upload failure reports
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: watchdog-failure-${{ github.run_id }}-${{ github.run_attempt }}
+          path: failure-artifacts/
+          if-no-files-found: ignore
+          retention-days: 30
 
       - name: Release cross-workflow maintenance lock
         if: always()
