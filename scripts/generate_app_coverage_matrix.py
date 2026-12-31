@@ -79,6 +79,7 @@ def source_hits(keywords: list[str]) -> tuple[set[str], set[str]]:
 
 
 def strength(app: str, methods: set[str]) -> str:
+    if app in {"YouTube", "知乎"} and ("Script" in methods or "MITM" in methods):
         return "重点覆盖"
     if "Script" in methods or "Body Rewrite" in methods or "Map Local" in methods:
         return "明确覆盖"
@@ -90,6 +91,7 @@ def strength(app: str, methods: set[str]) -> str:
 
 
 def risk(app: str, methods: set[str]) -> str:
+    if app in {"YouTube", "知乎"}:
         return "高"
     if "MITM" in methods or "Body Rewrite" in methods:
         return "高"

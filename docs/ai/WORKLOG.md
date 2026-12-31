@@ -2489,3 +2489,10 @@ User asked whether the 7 local-source modules plus YouTube have updates; apply s
 - What was not good enough: first converter regex removal deleted unrelated functions; caught by unit tests.
 - What I changed to reduce that risk: restored converter from HEAD and redid removal line-based; full test suite re-run.
 - What I would check first next time: diff stat magnitude immediately after any regex-based deletion.
+
+## 2027-01-01 Coverage Matrix Indentation Fix
+
+- Task summary: Module Factory run 53004021859 failed quality gate py_compile IndentationError in scripts/generate_app_coverage_matrix.py line 83, introduced by Spotify removal d3c2dd09 deleting the `if app in {...}` lines in strength()/risk() but leaving indented returns.
+- Fix: restored condition lines without Spotify (`{"YouTube", "知乎"}`), preserving removal intent.
+- Validation: py_compile file + compileall scripts/tools/Generator/tests OK; scripts/quality_gate.py passed; Builder fusion --check ran; 107 unit tests OK; validate_repository passed (inside quality gate). Generated outputs reverted.
+- Self-review: removal edits must py_compile every touched script before push; compileall now verified across repo.
