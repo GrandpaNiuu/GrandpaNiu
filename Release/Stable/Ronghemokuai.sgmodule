@@ -1262,11 +1262,13 @@ http-response (?:^https?:\/\/capi\.lkcoffee\.com\/resource\/m\/sys\/app\/adposNe
 http-response (?:^https?:\/\/api-wanda\.liepin\.com\/api\/com\.liepin\.cbp\.baizhong\.op\.v\d-show-4pc) adList random_body
 http-response (?:^https?:\/\/nam\.veta\.naver\.com\/gfp\/v\d\?) ads ads0
 http-response (?:^https?:\/\/www\.flyert(rip)?\.com(\.cn)?\/.*\.php\?.*module=basicdata&type=forumlist) adv adv0
+http-response (?:^https?://47\.100\.65\.202/api/mobile/index\.php\?version=\d&mobile=yes&module=basicdata&type=forumlist) adv fmz200
 http-response (?:^https?:\/\/api\.swiftgram\.app\/v0\/settings) announcements_data random_body
 http-response (?:^https?:\/\/api\.boohee\.com\/meta-interface\/v\d\/index\/record_index) articles random_body
+http-response (?:^https?://adservice\.sigmob\.cn/extconfig) false true
 http-response (?:^https?:\/\/www\.tailgdd\.com\/v\d\/smart\/app\/config\/get$) footResource footResource0
 http-response (?:^https?:\/\/api\.m\.jd\.com\/client\.action\?functionId=lite_advertising) jdLiteAdvertisingVO SUCCEED
-http-response (?:^https?:\/\/beta-api\.crunchyroll\.com\/cms) offset_ms":\d+ offset_ms":99999999999999
+http-response (?:^https?:\/\/beta-api\.crunchyroll\.com\/cms)|(?:^https?://beta-api\.crunchyroll\.com/cms) offset_ms":\d+ offset_ms":99999999999999
 http-response (?:^https?:\/\/alsc-buy2\.ele\.me\/h5\/mtop\.alsc\.eleme\.order\.detail\.miniapp\.build) orderDetailCdpTriggerInfo random_body
 http-response (?:^https?:\/\/api\.m\.jd\.com\/client\.action\?functionId=lite_SmartPush) pushData SUCCEED
 http-response (?:^https?:\/\/www\.flyert(rip)?\.com(\.cn)?\/.*\.php\?.*module=threadpost) relatedrecommend relatedrecommend0

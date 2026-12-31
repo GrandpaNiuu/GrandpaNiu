@@ -1,6 +1,6 @@
 # 上游来源、许可证与可信分层报告
 
-- 生成时间：2027-01-01 06:08:54 +0800
+- 生成时间：2027-01-01 06:43:33 +0800
 - App 同步记录：396
 - 远程规则 / 参考模块记录：39
 - 未记录 license 的来源：435
@@ -37,7 +37,7 @@
 | id | name | tier | risk | enabled | direct_commit | backup | upstream_project | license | last_sync_mode | target | source_url |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 123-net-work-disk | 123云盘 | observe | high | True | True | True | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/123-net-work-disk.conf | https://kelee.one/Tool/Loon/Lpx/123NetWorkDisk_remove_ads.lpx |
-| 12306 | 12306 | observe | high | True | True | True | Kelee PluginHub | 未记录 | updated | Rewrite/Sources/Apps/12306.conf | https://kelee.one/Tool/Loon/Lpx/12306_remove_ads.lpx |
+| 12306 | 12306 | observe | high | True | True | True | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/12306.conf | https://kelee.one/Tool/Loon/Lpx/12306_remove_ads.lpx |
 | 123pan | 123Pan | observe | medium | True | True | False | QingRex/LoonKissSurge | 未记录 | unchanged | Rewrite/Sources/Apps/123pan.conf | QingRex/LoonKissSurge raw |
 | 17173-game | 17173（网络游戏门户网站） | observe | medium | True | True | True | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/17173-game.conf | fmz200/wool_scripts raw |
 | 178-game | 178游戏网 | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/178-game.conf | fmz200/wool_scripts raw |
@@ -47,7 +47,7 @@
 | 2345-weather-king | 2345天气王 | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/2345-weather-king.conf | fmz200/wool_scripts raw |
 | 2345-web-navigation | 2345网址导航 | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/2345-web-navigation.conf | fmz200/wool_scripts raw |
 | 2bulu | 两步路户外助手 | observe | medium | True | True | True | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/2bulu.conf | https://kelee.one/Tool/Loon/Lpx/2bulu_remove_ads.lpx |
-| 36-kr | 36氪 | observe | medium | True | True | True | Kelee PluginHub | 未记录 | updated | Rewrite/Sources/Apps/36-kr.conf | https://kelee.one/Tool/Loon/Lpx/36Kr_remove_ads.lpx |
+| 36-kr | 36氪 | observe | medium | True | True | True | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/36-kr.conf | https://kelee.one/Tool/Loon/Lpx/36Kr_remove_ads.lpx |
 | 360-child-guard | 360儿童卫士 | observe | high | True | True | True | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/360-child-guard.conf | fmz200/wool_scripts raw |
 | 360-smart-camera | 360摄像机 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/360-smart-camera.conf | https://kelee.one/Tool/Loon/Lpx/360SmartCamera_remove_ads.lpx |
 | 365-calendar | 365日历 | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/365-calendar.conf | fmz200/wool_scripts raw |
@@ -70,14 +70,14 @@
 | amap | Amap | observe | medium | True | True | False | QingRex/LoonKissSurge | 未记录 | unchanged | Rewrite/Sources/Apps/amap.conf | QingRex/LoonKissSurge raw |
 | aol | AOL | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/aol.conf | fmz200/wool_scripts raw |
 | appso | AppSo | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/appso.conf | fmz200/wool_scripts raw |
-| auto-home | 汽车之家 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | updated | Rewrite/Sources/Apps/auto-home.conf | https://kelee.one/Tool/Loon/Lpx/AutoHome_remove_ads.lpx |
-| baby-tree | 宝宝树孕育 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | updated | Rewrite/Sources/Apps/baby-tree.conf | https://kelee.one/Tool/Loon/Lpx/BabyTree_remove_ads.lpx |
+| auto-home | 汽车之家 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/auto-home.conf | https://kelee.one/Tool/Loon/Lpx/AutoHome_remove_ads.lpx |
+| baby-tree | 宝宝树孕育 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/baby-tree.conf | https://kelee.one/Tool/Loon/Lpx/BabyTree_remove_ads.lpx |
 | baby-tree-parenting | 宝宝树孕育 | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/baby-tree-parenting.conf | fmz200/wool_scripts raw |
 | bahamut-anime | Bahamut Anime | observe | medium | True | True | False | NobyDa/Script | 未记录 | unchanged | Rewrite/Sources/Apps/bahamut-anime.conf | NobyDa/Script raw |
 | baicizhan | 百词斩 | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/baicizhan.conf | fmz200/wool_scripts raw |
 | baidu | Baidu | observe | medium | True | True | True | QingRex/LoonKissSurge | 未记录 | unchanged | Rewrite/Sources/Apps/baidu.conf | QingRex/LoonKissSurge raw |
 | baidu-input-method | 百度输入法 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/baidu-input-method.conf | https://kelee.one/Tool/Loon/Lpx/Baidu_input_method_remove_ads.lpx |
-| baidu-map | 百度地图 | observe | high | True | True | True | Kelee PluginHub | 未记录 | updated | Rewrite/Sources/Apps/baidu-map.conf | https://kelee.one/Tool/Loon/Lpx/BaiduMap_remove_ads.lpx |
+| baidu-map | 百度地图 | observe | high | True | True | True | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/baidu-map.conf | https://kelee.one/Tool/Loon/Lpx/BaiduMap_remove_ads.lpx |
 | baidu-net-disk | 百度网盘 | observe | high | True | True | True | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/baidu-net-disk.conf | https://kelee.one/Tool/Loon/Lpx/BaiduNetDisk_remove_ads.lpx |
 | baidu-photo | 一刻相册 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/baidu-photo.conf | https://kelee.one/Tool/Loon/Lpx/BaiduPhoto_remove_ads.lpx |
 | baidu-translation | 百度翻译 | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/baidu-translation.conf | fmz200/wool_scripts raw |
@@ -90,51 +90,51 @@
 | bbc | BBC | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/bbc.conf | fmz200/wool_scripts raw |
 | beike | 贝壳找房 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/beike.conf | https://kelee.one/Tool/Loon/Lpx/Beike_remove_ads.lpx |
 | betty-kitchen | 贝太厨房 | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/betty-kitchen.conf | fmz200/wool_scripts raw |
-| bilibili | Bilibili Strong | observe | high | True | True | True | kokoryh/Sparkle | 未记录 | updated | Rewrite/Sources/Apps/bilibili.conf | kokoryh/Sparkle raw |
-| bilibili-comic | 哔哩哔哩漫画 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | updated | Rewrite/Sources/Apps/bilibili-comic.conf | https://kelee.one/Tool/Loon/Lpx/BiliComic_remove_ads.lpx |
+| bilibili | Bilibili Strong | observe | high | True | True | True | kokoryh/Sparkle | 未记录 | unchanged | Rewrite/Sources/Apps/bilibili.conf | kokoryh/Sparkle raw |
+| bilibili-comic | 哔哩哔哩漫画 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/bilibili-comic.conf | https://kelee.one/Tool/Loon/Lpx/BiliComic_remove_ads.lpx |
 | bing | Bing | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/bing.conf | fmz200/wool_scripts raw |
 | biquge | 笔趣阁 | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/biquge.conf | fmz200/wool_scripts raw |
 | bitqiu-pan | 比特球云盘 | observe | high | True | True | True | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/bitqiu-pan.conf | https://kelee.one/Tool/Loon/Lpx/BitqiuPan_remove_ads.lpx |
 | blued | Blued | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/blued.conf | fmz200/wool_scripts raw |
 | bo-luo-bao-light-novel | 菠萝包轻小说 | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/bo-luo-bao-light-novel.conf | fmz200/wool_scripts raw |
-| bodian-music | 波点音乐 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | updated | Rewrite/Sources/Apps/bodian-music.conf | https://kelee.one/Tool/Loon/Lpx/BodianMusic_remove_ads.lpx |
-| boo-hee | 薄荷健康 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | updated | Rewrite/Sources/Apps/boo-hee.conf | https://kelee.one/Tool/Loon/Lpx/BooHee_remove_ads.lpx |
+| bodian-music | 波点音乐 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/bodian-music.conf | https://kelee.one/Tool/Loon/Lpx/BodianMusic_remove_ads.lpx |
+| boo-hee | 薄荷健康 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/boo-hee.conf | https://kelee.one/Tool/Loon/Lpx/BooHee_remove_ads.lpx |
 | cai-jing-za-zhi | 财经杂志 | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/cai-jing-za-zhi.conf | fmz200/wool_scripts raw |
 | cai-lian-she | 财联社 | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/cai-lian-she.conf | fmz200/wool_scripts raw |
 | cainiao | Cainiao | observe | medium | True | True | False | QingRex/LoonKissSurge | 未记录 | unchanged | Rewrite/Sources/Apps/cainiao.conf | QingRex/LoonKissSurge raw |
-| caixin-media | 财新 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | updated | Rewrite/Sources/Apps/caixin-media.conf | https://kelee.one/Tool/Loon/Lpx/CaixinMedia_remove_ads.lpx |
+| caixin-media | 财新 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/caixin-media.conf | https://kelee.one/Tool/Loon/Lpx/CaixinMedia_remove_ads.lpx |
 | caiyun-weather | Caiyun Weather | observe | medium | True | True | False | QingRex/LoonKissSurge | 未记录 | unchanged | Rewrite/Sources/Apps/caiyun-weather.conf | QingRex/LoonKissSurge raw |
 | camera360 | Camera360 | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/camera360.conf | fmz200/wool_scripts raw |
-| cat-ear-fm | 猫耳FM | observe | medium | True | True | False | Kelee PluginHub | 未记录 | updated | Rewrite/Sources/Apps/cat-ear-fm.conf | https://kelee.one/Tool/Loon/Lpx/CatEarFM_remove_ads.lpx |
+| cat-ear-fm | 猫耳FM | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/cat-ear-fm.conf | https://kelee.one/Tool/Loon/Lpx/CatEarFM_remove_ads.lpx |
 | cclive | CC直播 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/cclive.conf | https://kelee.one/Tool/Loon/Lpx/CCLive_remove_ads.lpx |
-| cece | 测测 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | updated | Rewrite/Sources/Apps/cece.conf | https://kelee.one/Tool/Loon/Lpx/Cece_remove_ads.lpx |
+| cece | 测测 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/cece.conf | https://kelee.one/Tool/Loon/Lpx/Cece_remove_ads.lpx |
 | chao-ji-ke-cheng-biao | 超级课程表 | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/chao-ji-ke-cheng-biao.conf | fmz200/wool_scripts raw |
 | chao-xing-xue-xi-tong | 超星学习通 | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/chao-xing-xue-xi-tong.conf | fmz200/wool_scripts raw |
 | che-lai-le | 车来了 | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/che-lai-le.conf | fmz200/wool_scripts raw |
 | cheng-fen-miao | 成分喵 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/cheng-fen-miao.conf | https://kelee.one/Tool/Loon/Lpx/ChengFenMiao_remove_ads.lpx |
 | china-unicom | China Unicom | observe | high | True | True | True | QingRex/LoonKissSurge | 未记录 | unchanged | Rewrite/Sources/Apps/china-unicom.conf | QingRex/LoonKissSurge raw |
-| chuzhan | 触站 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | updated | Rewrite/Sources/Apps/chuzhan.conf | https://kelee.one/Tool/Loon/Lpx/Chuzhan_remove_ads.lpx |
+| chuzhan | 触站 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/chuzhan.conf | https://kelee.one/Tool/Loon/Lpx/Chuzhan_remove_ads.lpx |
 | ci-wei-mao-yue-du | 刺猬猫阅读 | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/ci-wei-mao-yue-du.conf | fmz200/wool_scripts raw |
 | clicli | clicli | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/clicli.conf | fmz200/wool_scripts raw |
 | cnn | CNN | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/cnn.conf | fmz200/wool_scripts raw |
 | cool-apk | 酷安 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/cool-apk.conf | https://kelee.one/Tool/Loon/Lpx/CoolApk_remove_ads.lpx |
 | coolapk | 酷安 | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/coolapk.conf | fmz200/wool_scripts raw |
-| crunchyroll | crunchyroll | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/crunchyroll.conf | fmz200/wool_scripts raw |
+| crunchyroll | crunchyroll | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | updated | Rewrite/Sources/Apps/crunchyroll.conf | fmz200/wool_scripts raw |
 | csdn | CSDN | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/csdn.conf | fmz200/wool_scripts raw |
 | csg | 南网在线 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/csg.conf | https://kelee.one/Tool/Loon/Lpx/CSG_remove_ads.lpx |
-| da-shi-xiong | 大师兄 | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/da-shi-xiong.conf | fmz200/wool_scripts raw |
+| da-shi-xiong | 大师兄 | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | updated | Rewrite/Sources/Apps/da-shi-xiong.conf | fmz200/wool_scripts raw |
 | daily | 推栏 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/daily.conf | https://kelee.one/Tool/Loon/Lpx/Daily_remove_ads.lpx |
 | damai | 大麦 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/damai.conf | https://kelee.one/Tool/Loon/Lpx/Damai_remove_ads.lpx |
 | dang-dang | 当当网 | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/dang-dang.conf | fmz200/wool_scripts raw |
 | dang-dang-reading | 当当阅读 | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/dang-dang-reading.conf | fmz200/wool_scripts raw |
 | dao-meng-kong-jian | 到梦空间 | observe | high | True | True | True | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/dao-meng-kong-jian.conf | fmz200/wool_scripts raw |
 | dewu | 得物 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/dewu.conf | https://kelee.one/Tool/Loon/Lpx/Dewu_remove_ads.lpx |
-| di-di | 滴滴出行 | observe | high | True | True | True | Kelee PluginHub | 未记录 | updated | Rewrite/Sources/Apps/di-di.conf | https://kelee.one/Tool/Loon/Lpx/DiDi_remove_ads.lpx |
+| di-di | 滴滴出行 | observe | high | True | True | True | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/di-di.conf | https://kelee.one/Tool/Loon/Lpx/DiDi_remove_ads.lpx |
 | di-duan-ying-shi | 低端影视 | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/di-duan-ying-shi.conf | fmz200/wool_scripts raw |
 | dian-shi-jia | 电视家 | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/dian-shi-jia.conf | fmz200/wool_scripts raw |
 | dida-pinche-taxi | 滴答出行 | observe | high | True | True | True | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/dida-pinche-taxi.conf | https://kelee.one/Tool/Loon/Lpx/DidaPincheTaxi_remove_ads.lpx |
 | didi | Didi | observe | high | True | True | True | QingRex/LoonKissSurge | 未记录 | unchanged | Rewrite/Sources/Apps/didi.conf | QingRex/LoonKissSurge raw |
-| digital-heartbeat | 数字心动 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | updated | Rewrite/Sources/Apps/digital-heartbeat.conf | https://kelee.one/Tool/Loon/Lpx/DigitalHeartbeat_remove_ads.lpx |
+| digital-heartbeat | 数字心动 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/digital-heartbeat.conf | https://kelee.one/Tool/Loon/Lpx/DigitalHeartbeat_remove_ads.lpx |
 | ding-xiang-doctor | 丁香医生 | observe | high | True | True | True | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/ding-xiang-doctor.conf | fmz200/wool_scripts raw |
 | ding-xiang-yuan | 丁香园 | observe | high | True | True | True | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/ding-xiang-yuan.conf | fmz200/wool_scripts raw |
 | dingdong-maicai | 叮咚买菜 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/dingdong-maicai.conf | https://kelee.one/Tool/Loon/Lpx/DingdongMaicai_remove_ads.lpx |
@@ -144,10 +144,10 @@
 | dou-ban | 豆瓣 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/dou-ban.conf | https://kelee.one/Tool/Loon/Lpx/DouBan_remove_ads.lpx |
 | douban-read | 豆瓣阅读 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/douban-read.conf | https://kelee.one/Tool/Loon/Lpx/DoubanRead_remove_ads.lpx |
 | douyin | 抖音 | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | updated | Rewrite/Sources/Apps/douyin.conf | fmz200/wool_scripts raw |
-| douyu | 斗鱼 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | updated | Rewrite/Sources/Apps/douyu.conf | https://kelee.one/Tool/Loon/Lpx/Douyu_remove_ads.lpx |
+| douyu | 斗鱼 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/douyu.conf | https://kelee.one/Tool/Loon/Lpx/Douyu_remove_ads.lpx |
 | dragon-read | 番茄小说 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | updated | Rewrite/Sources/Apps/dragon-read.conf | https://kelee.one/Tool/Loon/Lpx/DragonRead_remove_ads.lpx |
-| dreame | DREAME | observe | medium | True | True | False | Kelee PluginHub | 未记录 | updated | Rewrite/Sources/Apps/dreame.conf | https://kelee.one/Tool/Loon/Lpx/DREAME_remove_ads.lpx |
-| dubbing-show | 配音秀 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | updated | Rewrite/Sources/Apps/dubbing-show.conf | https://kelee.one/Tool/Loon/Lpx/DubbingShow_remove_ads.lpx |
+| dreame | DREAME | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/dreame.conf | https://kelee.one/Tool/Loon/Lpx/DREAME_remove_ads.lpx |
+| dubbing-show | 配音秀 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/dubbing-show.conf | https://kelee.one/Tool/Loon/Lpx/DubbingShow_remove_ads.lpx |
 | dui-tang | 堆糖 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/dui-tang.conf | https://kelee.one/Tool/Loon/Lpx/DuiTang_remove_ads.lpx |
 | eastday | 东方网 | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/eastday.conf | fmz200/wool_scripts raw |
 | ecovacs-home | ECOVACS HOME | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/ecovacs-home.conf | https://kelee.one/Tool/Loon/Lpx/EcovacsHome_remove_ads.lpx |
@@ -156,14 +156,14 @@
 | fan-deng-reading | 樊登读书 | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/fan-deng-reading.conf | fmz200/wool_scripts raw |
 | fan-qie-novel | 番茄小说 | observe | high | True | True | True | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/fan-qie-novel.conf | fmz200/wool_scripts raw |
 | fc-box | 丰巢 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/fc-box.conf | https://kelee.one/Tool/Loon/Lpx/FC_Box_remove_ads.lpx |
-| fei-ke-cha-guan | 飞客茶馆 | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/fei-ke-cha-guan.conf | fmz200/wool_scripts raw |
-| fen-bi | 粉笔 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | updated | Rewrite/Sources/Apps/fen-bi.conf | https://kelee.one/Tool/Loon/Lpx/FenBi_remove_ads.lpx |
+| fei-ke-cha-guan | 飞客茶馆 | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | updated | Rewrite/Sources/Apps/fei-ke-cha-guan.conf | fmz200/wool_scripts raw |
+| fen-bi | 粉笔 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/fen-bi.conf | https://kelee.one/Tool/Loon/Lpx/FenBi_remove_ads.lpx |
 | feng-huang-xiu | 凤凰秀 | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/feng-huang-xiu.conf | fmz200/wool_scripts raw |
 | ferris-wheel | 摩天轮 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/ferris-wheel.conf | https://kelee.one/Tool/Loon/Lpx/FerrisWheel_remove_ads.lpx |
 | finance-news | 华尔街见闻 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/finance-news.conf | https://kelee.one/Tool/Loon/Lpx/FinanceNews_remove_ads.lpx |
 | flea-market | 闲鱼 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/flea-market.conf | https://kelee.one/Tool/Loon/Lpx/FleaMarket_remove_ads.lpx |
-| flyer-tea | 飞客 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | updated | Rewrite/Sources/Apps/flyer-tea.conf | https://kelee.one/Tool/Loon/Lpx/FlyerTea_remove_ads.lpx |
-| foodie | Foodie | observe | medium | True | True | False | Kelee PluginHub | 未记录 | updated | Rewrite/Sources/Apps/foodie.conf | https://kelee.one/Tool/Loon/Lpx/Foodie_remove_ads.lpx |
+| flyer-tea | 飞客 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/flyer-tea.conf | https://kelee.one/Tool/Loon/Lpx/FlyerTea_remove_ads.lpx |
+| foodie | Foodie | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/foodie.conf | https://kelee.one/Tool/Loon/Lpx/Foodie_remove_ads.lpx |
 | funshion | 风行网 | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/funshion.conf | fmz200/wool_scripts raw |
 | ganji | 赶集网 | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/ganji.conf | fmz200/wool_scripts raw |
 | gao-ding | 稿定设计 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/gao-ding.conf | https://kelee.one/Tool/Loon/Lpx/GaoDing_remove_ads.lpx |
@@ -188,10 +188,10 @@
 | hupu | 虎扑 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/hupu.conf | https://kelee.one/Tool/Loon/Lpx/HUPU_remove_ads.lpx |
 | huxiu | 虎嗅 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/huxiu.conf | https://kelee.one/Tool/Loon/Lpx/Huxiu_remove_ads.lpx |
 | huya | Huya | reference_only | medium | False | False | False | unknown | 未记录 | missing-upstream-source | Rewrite/Sources/Apps/huya.conf |  |
-| i-mai-cai | 小象超市 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | updated | Rewrite/Sources/Apps/i-mai-cai.conf | https://kelee.one/Tool/Loon/Lpx/iMaiCai_remove_ads.lpx |
-| i-qi-yi-video | 爱奇艺 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | updated | Rewrite/Sources/Apps/i-qi-yi-video.conf | https://kelee.one/Tool/Loon/Lpx/iQiYi_Video_remove_ads.lpx |
-| i-reader | 掌阅 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | updated | Rewrite/Sources/Apps/i-reader.conf | https://kelee.one/Tool/Loon/Lpx/iReader_remove_ads.lpx |
-| i-reader-dejian | 得间小说 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | updated | Rewrite/Sources/Apps/i-reader-dejian.conf | https://kelee.one/Tool/Loon/Lpx/iReaderDejian_remove_ads.lpx |
+| i-mai-cai | 小象超市 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/i-mai-cai.conf | https://kelee.one/Tool/Loon/Lpx/iMaiCai_remove_ads.lpx |
+| i-qi-yi-video | 爱奇艺 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/i-qi-yi-video.conf | https://kelee.one/Tool/Loon/Lpx/iQiYi_Video_remove_ads.lpx |
+| i-reader | 掌阅 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/i-reader.conf | https://kelee.one/Tool/Loon/Lpx/iReader_remove_ads.lpx |
+| i-reader-dejian | 得间小说 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/i-reader-dejian.conf | https://kelee.one/Tool/Loon/Lpx/iReaderDejian_remove_ads.lpx |
 | ithome | IT Home | observe | medium | True | True | False | QingRex/LoonKissSurge | 未记录 | unchanged | Rewrite/Sources/Apps/ithome.conf | QingRex/LoonKissSurge raw |
 | jd | JD | observe | medium | True | True | False | QingRex/LoonKissSurge | 未记录 | unchanged | Rewrite/Sources/Apps/jd.conf | QingRex/LoonKissSurge raw |
 | jdreading | 京东读书 | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/jdreading.conf | fmz200/wool_scripts raw |
@@ -203,7 +203,7 @@
 | jian-xun | 简讯 | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/jian-xun.conf | fmz200/wool_scripts raw |
 | jie-mian-news | 界面新闻 | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/jie-mian-news.conf | fmz200/wool_scripts raw |
 | jin-ri-shui-yin-camera | 今日水印相机 | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/jin-ri-shui-yin-camera.conf | fmz200/wool_scripts raw |
-| jump | Jump | observe | medium | True | True | False | Kelee PluginHub | 未记录 | updated | Rewrite/Sources/Apps/jump.conf | https://kelee.one/Tool/Loon/Lpx/Jump_remove_ads.lpx |
+| jump | Jump | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/jump.conf | https://kelee.one/Tool/Loon/Lpx/Jump_remove_ads.lpx |
 | kan-dong-fang | 看东方（百视TV） | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/kan-dong-fang.conf | fmz200/wool_scripts raw |
 | kan-li-xiang | 看理想 | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/kan-li-xiang.conf | fmz200/wool_scripts raw |
 | kan-tian-xia | 看天下 | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/kan-tian-xia.conf | fmz200/wool_scripts raw |
@@ -222,14 +222,14 @@
 | kua-ya-zip | 快压zip | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/kua-ya-zip.conf | fmz200/wool_scripts raw |
 | kuai-di100 | 快递100 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/kuai-di100.conf | https://kelee.one/Tool/Loon/Lpx/KuaiDi100_remove_ads.lpx |
 | kuai-dong-baike | 快懂百科 | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/kuai-dong-baike.conf | fmz200/wool_scripts raw |
-| kuai-dui-zuo-ye | 快对 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | updated | Rewrite/Sources/Apps/kuai-dui-zuo-ye.conf | https://kelee.one/Tool/Loon/Lpx/KuaiDuiZuoYe_remove_ads.lpx |
+| kuai-dui-zuo-ye | 快对 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/kuai-dui-zuo-ye.conf | https://kelee.one/Tool/Loon/Lpx/KuaiDuiZuoYe_remove_ads.lpx |
 | kuai-kan | 快看 | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/kuai-kan.conf | fmz200/wool_scripts raw |
-| kuai-kan-comic | 快看漫画 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | updated | Rewrite/Sources/Apps/kuai-kan-comic.conf | https://kelee.one/Tool/Loon/Lpx/KuaiKanComic_remove_ads.lpx |
+| kuai-kan-comic | 快看漫画 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/kuai-kan-comic.conf | https://kelee.one/Tool/Loon/Lpx/KuaiKanComic_remove_ads.lpx |
 | kuai-le-guang-bo | 快乐广播 | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/kuai-le-guang-bo.conf | fmz200/wool_scripts raw |
 | kuai-shou | 快手 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/kuai-shou.conf | https://kelee.one/Tool/Loon/Lpx/KuaiShou_remove_ads.lpx |
 | kuaishou | 快手 | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/kuaishou.conf | fmz200/wool_scripts raw |
 | kuro-bbs | 库街区 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/kuro-bbs.conf | https://kelee.one/Tool/Loon/Lpx/KuroBBS_remove_ads.lpx |
-| kuwo | 酷我音乐 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | updated | Rewrite/Sources/Apps/kuwo.conf | https://kelee.one/Tool/Loon/Lpx/Kuwo_remove_ads.lpx |
+| kuwo | 酷我音乐 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/kuwo.conf | https://kelee.one/Tool/Loon/Lpx/Kuwo_remove_ads.lpx |
 | kwai-videoeditor | 快影 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/kwai-videoeditor.conf | https://kelee.one/Tool/Loon/Lpx/KwaiVideoeditor_remove_ads.lpx |
 | lai-dian | 来电 | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/lai-dian.conf | fmz200/wool_scripts raw |
 | lai-feng | 来疯 | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/lai-feng.conf | fmz200/wool_scripts raw |
@@ -241,7 +241,7 @@
 | leju | 乐居 | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/leju.conf | fmz200/wool_scripts raw |
 | lenovo-print | 联想至像打印 | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/lenovo-print.conf | fmz200/wool_scripts raw |
 | lie-pin | 猎聘 | observe | high | True | True | True | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/lie-pin.conf | fmz200/wool_scripts raw |
-| line | Line | observe | medium | True | True | False | Kelee PluginHub | 未记录 | updated | Rewrite/Sources/Apps/line.conf | https://kelee.one/Tool/Loon/Lpx/Line_remove_ads.lpx |
+| line | Line | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/line.conf | https://kelee.one/Tool/Loon/Lpx/Line_remove_ads.lpx |
 | linkedin | LinkedIn | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/linkedin.conf | fmz200/wool_scripts raw |
 | live-lab | 纷玩岛 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/live-lab.conf | https://kelee.one/Tool/Loon/Lpx/LiveLab_remove_ads.lpx |
 | lofter | lofter | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/lofter.conf | fmz200/wool_scripts raw |
@@ -251,30 +251,30 @@
 | lv-fa-shi-ying-di | 旅法师营地 | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/lv-fa-shi-ying-di.conf | fmz200/wool_scripts raw |
 | lv-tu-sui-shen-ting | 旅途随身听 | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/lv-tu-sui-shen-ting.conf | fmz200/wool_scripts raw |
 | lycos | Lycos | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/lycos.conf | fmz200/wool_scripts raw |
-| ma-feng-wo | 马蜂窝 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | updated | Rewrite/Sources/Apps/ma-feng-wo.conf | https://kelee.one/Tool/Loon/Lpx/MaFengWo_remove_ads.lpx |
+| ma-feng-wo | 马蜂窝 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/ma-feng-wo.conf | https://kelee.one/Tool/Loon/Lpx/MaFengWo_remove_ads.lpx |
 | ma-ka-long-wan-tu | 马卡龙玩图 | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/ma-ka-long-wan-tu.conf | fmz200/wool_scripts raw |
 | ma-ma-wang-yun-yu | 妈妈网孕育 | observe | high | True | True | True | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/ma-ma-wang-yun-yu.conf | fmz200/wool_scripts raw |
 | mac-keeper | MacKeeper | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/mac-keeper.conf | fmz200/wool_scripts raw |
 | mai-dui-dui | 埋堆堆 | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/mai-dui-dui.conf | fmz200/wool_scripts raw |
-| mai-mai | 脉脉 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | updated | Rewrite/Sources/Apps/mai-mai.conf | https://kelee.one/Tool/Loon/Lpx/MaiMai_remove_ads.lpx |
+| mai-mai | 脉脉 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/mai-mai.conf | https://kelee.one/Tool/Loon/Lpx/MaiMai_remove_ads.lpx |
 | mail-master | 网易邮箱大师 | observe | high | True | True | True | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/mail-master.conf | https://kelee.one/Tool/Loon/Lpx/MailMaster_remove_ads.lpx |
 | mama | 妈妈网 | observe | high | True | True | True | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/mama.conf | fmz200/wool_scripts raw |
 | man-hua-ren | 漫画人 | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/man-hua-ren.conf | fmz200/wool_scripts raw |
-| meet-you | 美柚 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | updated | Rewrite/Sources/Apps/meet-you.conf | https://kelee.one/Tool/Loon/Lpx/MeetYou_remove_ads.lpx |
+| meet-you | 美柚 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/meet-you.conf | https://kelee.one/Tool/Loon/Lpx/MeetYou_remove_ads.lpx |
 | mei-ri-jing-xuan | 每日精选 | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/mei-ri-jing-xuan.conf | fmz200/wool_scripts raw |
 | mei-shi-jie | 美食杰 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/mei-shi-jie.conf | https://kelee.one/Tool/Loon/Lpx/MeiShiJie_remove_ads.lpx |
 | mei-tu | 美图秀秀 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/mei-tu.conf | https://kelee.one/Tool/Loon/Lpx/MeiTu_remove_ads.lpx |
 | mei-yan-xiang-ji | 美颜相机 | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/mei-yan-xiang-ji.conf | fmz200/wool_scripts raw |
-| meitu-myxj | 美颜相机 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | updated | Rewrite/Sources/Apps/meitu-myxj.conf | https://kelee.one/Tool/Loon/Lpx/MeituMYXJ_remove_ads.lpx |
+| meitu-myxj | 美颜相机 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/meitu-myxj.conf | https://kelee.one/Tool/Loon/Lpx/MeituMYXJ_remove_ads.lpx |
 | meituan | Meituan | reference_only | medium | False | False | False | unknown | 未记录 | missing-upstream-source | Rewrite/Sources/Apps/meituan.conf |  |
 | meizhixiuxing | 美丽修行 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/meizhixiuxing.conf | https://kelee.one/Tool/Loon/Lpx/Meizhixiuxing_remove_ads.lpx |
 | mgtv | MGTV | observe | medium | True | True | False | QingRex/LoonKissSurge | 未记录 | unchanged | Rewrite/Sources/Apps/mgtv.conf | QingRex/LoonKissSurge raw |
-| mi-ho-yo-bbs | 米游社 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | updated | Rewrite/Sources/Apps/mi-ho-yo-bbs.conf | https://kelee.one/Tool/Loon/Lpx/miHoYoBBS_remove_ads.lpx |
+| mi-ho-yo-bbs | 米游社 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/mi-ho-yo-bbs.conf | https://kelee.one/Tool/Loon/Lpx/miHoYoBBS_remove_ads.lpx |
 | miao-pai | 秒拍 | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/miao-pai.conf | fmz200/wool_scripts raw |
 | miao-read | 小喵看书 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/miao-read.conf | https://kelee.one/Tool/Loon/Lpx/MiaoRead_remove_ads.lpx |
 | mijia | 米家 | observe | high | True | True | True | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/mijia.conf | fmz200/wool_scripts raw |
 | mix | MIX | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/mix.conf | fmz200/wool_scripts raw |
-| mkz | 漫客栈 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | updated | Rewrite/Sources/Apps/mkz.conf | https://kelee.one/Tool/Loon/Lpx/MKZ_remove_ads.lpx |
+| mkz | 漫客栈 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/mkz.conf | https://kelee.one/Tool/Loon/Lpx/MKZ_remove_ads.lpx |
 | mobile-clouds | 中国移动云盘 | observe | high | True | True | True | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/mobile-clouds.conf | https://kelee.one/Tool/Loon/Lpx/mobileClouds_remove_ads.lpx |
 | moe-girl-wiki | 萌娘百科 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/moe-girl-wiki.conf | https://kelee.one/Tool/Loon/Lpx/MoeGirlWiki_remove_ads.lpx |
 | moji-weather | Moji Weather | observe | medium | True | True | False | QingRex/LoonKissSurge | 未记录 | unchanged | Rewrite/Sources/Apps/moji-weather.conf | QingRex/LoonKissSurge raw |
@@ -285,8 +285,8 @@
 | naver | Naver | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/naver.conf | fmz200/wool_scripts raw |
 | net-ease-godlike | 网易大神 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/net-ease-godlike.conf | https://kelee.one/Tool/Loon/Lpx/NetEaseGodlike_remove_ads.lpx |
 | netease-mail | Netease Mail | observe | high | True | True | True | QingRex/LoonKissSurge | 未记录 | unchanged | Rewrite/Sources/Apps/netease-mail.conf | QingRex/LoonKissSurge raw |
-| netease-music | Netease Music | observe | medium | True | True | False | QingRex/LoonKissSurge | 未记录 | updated | Rewrite/Sources/Apps/netease-music.conf | QingRex/LoonKissSurge raw |
-| netease-news | 网易新闻 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | updated | Rewrite/Sources/Apps/netease-news.conf | https://kelee.one/Tool/Loon/Lpx/NeteaseNews_remove_ads.lpx |
+| netease-music | Netease Music | observe | medium | True | True | False | QingRex/LoonKissSurge | 未记录 | unchanged | Rewrite/Sources/Apps/netease-music.conf | QingRex/LoonKissSurge raw |
+| netease-news | 网易新闻 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/netease-news.conf | https://kelee.one/Tool/Loon/Lpx/NeteaseNews_remove_ads.lpx |
 | new-relic | New Relic | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/new-relic.conf | fmz200/wool_scripts raw |
 | niu-ting-ting | 牛听听 | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/niu-ting-ting.conf | fmz200/wool_scripts raw |
 | ntplay | NTPlay | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/ntplay.conf | fmz200/wool_scripts raw |
@@ -300,24 +300,24 @@
 | outfit7 | Outfit7（会说话的汤姆猫） | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/outfit7.conf | fmz200/wool_scripts raw |
 | outlook | Outlook | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/outlook.conf | fmz200/wool_scripts raw |
 | oxford-ald10th | 牛津高阶词典第十版 | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/oxford-ald10th.conf | fmz200/wool_scripts raw |
-| pangguai-life | 胖乖生活 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | updated | Rewrite/Sources/Apps/pangguai-life.conf | https://kelee.one/Tool/Loon/Lpx/PangguaiLife_remove_ads.lpx |
+| pangguai-life | 胖乖生活 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/pangguai-life.conf | https://kelee.one/Tool/Loon/Lpx/PangguaiLife_remove_ads.lpx |
 | pcauto | PCAuto | reference_only | medium | False | False | False | unknown | 未记录 | missing-upstream-source | Rewrite/Sources/Apps/pcauto.conf |  |
 | perfect-world-esport | 完美世界电竞 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/perfect-world-esport.conf | https://kelee.one/Tool/Loon/Lpx/PerfectWorldEsport_remove_ads.lpx |
 | phoenix-new-media | 凤凰新媒体 | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/phoenix-new-media.conf | fmz200/wool_scripts raw |
 | photoable | Photoable | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/photoable.conf | fmz200/wool_scripts raw |
 | pi-pi-gao-xiao | 皮皮搞笑 | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/pi-pi-gao-xiao.conf | fmz200/wool_scripts raw |
 | pi-pi-xia | 皮皮虾 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/pi-pi-xia.conf | https://kelee.one/Tool/Loon/Lpx/PiPiXia_remove_ads.lpx |
-| picc-insurance | 中国人保 | observe | medium | True | True | True | Kelee PluginHub | 未记录 | updated | Rewrite/Sources/Apps/picc-insurance.conf | https://kelee.one/Tool/Loon/Lpx/PICC_Insurance_remove_ads.lpx |
+| picc-insurance | 中国人保 | observe | medium | True | True | True | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/picc-insurance.conf | https://kelee.one/Tool/Loon/Lpx/PICC_Insurance_remove_ads.lpx |
 | pinduoduo | Pinduoduo | observe | medium | True | True | False | QingRex/LoonKissSurge | 未记录 | unchanged | Rewrite/Sources/Apps/pinduoduo.conf | QingRex/LoonKissSurge raw |
 | pinterest | Pinterest | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/pinterest.conf | https://kelee.one/Tool/Loon/Lpx/Pinterest_remove_ads.lpx |
 | pptv | PPTV | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/pptv.conf | fmz200/wool_scripts raw |
 | pu-pu-mall | 朴朴超市 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/pu-pu-mall.conf | https://kelee.one/Tool/Loon/Lpx/PuPuMall_remove_ads.lpx |
-| qi-dian | 起点读书 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | updated | Rewrite/Sources/Apps/qi-dian.conf | https://kelee.one/Tool/Loon/Lpx/QiDian_remove_ads.lpx |
+| qi-dian | 起点读书 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/qi-dian.conf | https://kelee.one/Tool/Loon/Lpx/QiDian_remove_ads.lpx |
 | qi-shui-music | 汽水音乐 | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/qi-shui-music.conf | fmz200/wool_scripts raw |
 | qi-xin-bao | 启信宝 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/qi-xin-bao.conf | https://kelee.one/Tool/Loon/Lpx/QiXinBao_remove_ads.lpx |
 | qilu | 齐鲁网 | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/qilu.conf | fmz200/wool_scripts raw |
 | qqbrowser | QQ浏览器 | observe | high | True | True | True | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/qqbrowser.conf | fmz200/wool_scripts raw |
-| qqksong | 全民K歌 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | updated | Rewrite/Sources/Apps/qqksong.conf | https://kelee.one/Tool/Loon/Lpx/QQKSong_remove_ads.lpx |
+| qqksong | 全民K歌 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/qqksong.conf | https://kelee.one/Tool/Loon/Lpx/QQKSong_remove_ads.lpx |
 | qqmusic | QQ Music | observe | medium | True | True | False | QingRex/LoonKissSurge | 未记录 | unchanged | Rewrite/Sources/Apps/qqmusic.conf | QingRex/LoonKissSurge raw |
 | qqnews | QQ News | reference_only | medium | False | False | False | app2smile/rules | 未记录 | missing-upstream-source | Rewrite/Sources/Apps/qqnews.conf |  |
 | qting-fm | 蜻蜓FM | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/qting-fm.conf | https://kelee.one/Tool/Loon/Lpx/QtingFM_remove_ads.lpx |
@@ -330,7 +330,7 @@
 | rednote | RedNote | observe | medium | True | True | True | QingRex/LoonKissSurge | 未记录 | unchanged | Rewrite/Sources/Apps/rednote.conf | QingRex/LoonKissSurge raw |
 | reel-short | ReelShort | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/reel-short.conf | https://kelee.one/Tool/Loon/Lpx/ReelShort_remove_ads.lpx |
 | ri-ri-zhu | 日日煮 | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/ri-ri-zhu.conf | fmz200/wool_scripts raw |
-| risk-bird | 风鸟 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | updated | Rewrite/Sources/Apps/risk-bird.conf | https://kelee.one/Tool/Loon/Lpx/RiskBird_remove_ads.lpx |
+| risk-bird | 风鸟 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/risk-bird.conf | https://kelee.one/Tool/Loon/Lpx/RiskBird_remove_ads.lpx |
 | robo-taxi | 萝卜快跑 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/robo-taxi.conf | https://kelee.one/Tool/Loon/Lpx/RoboTaxi_remove_ads.lpx |
 | roborock | Roborock | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/roborock.conf | https://kelee.one/Tool/Loon/Lpx/Roborock_remove_ads.lpx |
 | rqrun | RQrun | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/rqrun.conf | https://kelee.one/Tool/Loon/Lpx/RQrun_remove_ads.lpx |
@@ -339,23 +339,23 @@
 | sape | Sape | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/sape.conf | fmz200/wool_scripts raw |
 | seasun-jx3 | 剑网三无界 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/seasun-jx3.conf | https://kelee.one/Tool/Loon/Lpx/SeasunJX3_remove_ads.lpx |
 | seven-cat | 七猫小说 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/seven-cat.conf | https://kelee.one/Tool/Loon/Lpx/SevenCat_remove_ads.lpx |
-| sf-express | 顺丰速运 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | updated | Rewrite/Sources/Apps/sf-express.conf | https://kelee.one/Tool/Loon/Lpx/SF-Express_remove_ads.lpx |
+| sf-express | 顺丰速运 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/sf-express.conf | https://kelee.one/Tool/Loon/Lpx/SF-Express_remove_ads.lpx |
 | shao-shu-pai | 少数派 | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/shao-shu-pai.conf | fmz200/wool_scripts raw |
 | sheng-qu-games | 盛趣游戏 | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/sheng-qu-games.conf | fmz200/wool_scripts raw |
 | shop-keeper-admin | 小店掌柜 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/shop-keeper-admin.conf | https://kelee.one/Tool/Loon/Lpx/ShopKeeperAdmin_remove_ads.lpx |
 | shou-yin-tong-merchant | 收银通商户端 | observe | high | True | True | True | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/shou-yin-tong-merchant.conf | https://kelee.one/Tool/Loon/Lpx/ShouYinTongMerchant_remove_ads.lpx |
-| shu-qi-center-reader | 书旗小说 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | updated | Rewrite/Sources/Apps/shu-qi-center-reader.conf | https://kelee.one/Tool/Loon/Lpx/ShuQiCenterReader_remove_ads.lpx |
+| shu-qi-center-reader | 书旗小说 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/shu-qi-center-reader.conf | https://kelee.one/Tool/Loon/Lpx/ShuQiCenterReader_remove_ads.lpx |
 | si-ji-xian-shang-ying-shi | 四季線上影視 | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/si-ji-xian-shang-ying-shi.conf | fmz200/wool_scripts raw |
 | skyworth | 创维 | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/skyworth.conf | fmz200/wool_scripts raw |
 | snail-sleep | 蜗牛睡眠 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/snail-sleep.conf | https://kelee.one/Tool/Loon/Lpx/SnailSleep_remove_ads.lpx |
 | snapchat | Snapchat | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/snapchat.conf | fmz200/wool_scripts raw |
-| snow-camera | B612咔叽 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | updated | Rewrite/Sources/Apps/snow-camera.conf | https://kelee.one/Tool/Loon/Lpx/SnowCamera_remove_ads.lpx |
+| snow-camera | B612咔叽 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/snow-camera.conf | https://kelee.one/Tool/Loon/Lpx/SnowCamera_remove_ads.lpx |
 | snowball | 雪球 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/snowball.conf | https://kelee.one/Tool/Loon/Lpx/Snowball_remove_ads.lpx |
-| soda-music | 汽水音乐 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | updated | Rewrite/Sources/Apps/soda-music.conf | https://kelee.one/Tool/Loon/Lpx/SodaMusic_remove_ads.lpx |
+| soda-music | 汽水音乐 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/soda-music.conf | https://kelee.one/Tool/Loon/Lpx/SodaMusic_remove_ads.lpx |
 | sogou-input | 搜狗输入法 | observe | high | True | True | True | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/sogou-input.conf | fmz200/wool_scripts raw |
 | soufun | 房天下 (Soufun) | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/soufun.conf | fmz200/wool_scripts raw |
 | soul | Soul | observe | medium | True | True | False | QingRex/LoonKissSurge | 未记录 | unchanged | Rewrite/Sources/Apps/soul.conf | QingRex/LoonKissSurge raw |
-| su-zhou-citizen-card | 智慧苏州 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | updated | Rewrite/Sources/Apps/su-zhou-citizen-card.conf | https://kelee.one/Tool/Loon/Lpx/SuZhouCitizenCard_remove_ads.lpx |
+| su-zhou-citizen-card | 智慧苏州 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/su-zhou-citizen-card.conf | https://kelee.one/Tool/Loon/Lpx/SuZhouCitizenCard_remove_ads.lpx |
 | taobao | Taobao | observe | medium | True | True | False | QingRex/LoonKissSurge | 未记录 | unchanged | Rewrite/Sources/Apps/taobao.conf | QingRex/LoonKissSurge raw |
 | taobao-travel | 飞猪旅行 | observe | high | True | True | True | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/taobao-travel.conf | https://kelee.one/Tool/Loon/Lpx/TaobaoTravel_remove_ads.lpx |
 | taopiaopiao | 淘票票 | observe | high | True | True | True | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/taopiaopiao.conf | https://kelee.one/Tool/Loon/Lpx/Taopiaopiao_remove_ads.lpx |
@@ -365,7 +365,7 @@
 | tencent-games-community | 腾讯游戏社区 | observe | high | True | True | True | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/tencent-games-community.conf | fmz200/wool_scripts raw |
 | tencent-mobile-manager | 腾讯手机管家 | observe | high | True | True | True | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/tencent-mobile-manager.conf | fmz200/wool_scripts raw |
 | tencent-sports | 腾讯体育 | observe | high | True | True | True | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/tencent-sports.conf | fmz200/wool_scripts raw |
-| tencent-video | 腾讯视频 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | updated | Rewrite/Sources/Apps/tencent-video.conf | https://kelee.one/Tool/Loon/Lpx/Tencent_Video_remove_ads.lpx |
+| tencent-video | 腾讯视频 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/tencent-video.conf | https://kelee.one/Tool/Loon/Lpx/Tencent_Video_remove_ads.lpx |
 | terabox | TeraBox | observe | high | True | True | True | QingRex/LoonKissSurge | 未记录 | unchanged | Rewrite/Sources/Apps/terabox.conf | QingRex/LoonKissSurge raw |
 | the-paper-news | 澎湃新闻 | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/the-paper-news.conf | fmz200/wool_scripts raw |
 | tian-shan-yun-tv | 天山云TV | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/tian-shan-yun-tv.conf | fmz200/wool_scripts raw |
@@ -378,11 +378,11 @@
 | tube-max | TubeMax | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/tube-max.conf | https://kelee.one/Tool/Loon/Lpx/TubeMax_remove_ads.lpx |
 | tui-lan | 推栏 | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/tui-lan.conf | fmz200/wool_scripts raw |
 | tumblr | Tumblr | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/tumblr.conf | https://kelee.one/Tool/Loon/Lpx/Tumblr_remove_ads.lpx |
-| tv-assistant | 乐播投屏 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | updated | Rewrite/Sources/Apps/tv-assistant.conf | https://kelee.one/Tool/Loon/Lpx/TV_Assistant_remove_ads.lpx |
+| tv-assistant | 乐播投屏 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/tv-assistant.conf | https://kelee.one/Tool/Loon/Lpx/TV_Assistant_remove_ads.lpx |
 | twitch | Twitch | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/twitch.conf | fmz200/wool_scripts raw |
 | twitter | Twitter | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/twitter.conf | fmz200/wool_scripts raw |
 | txdocs | 腾讯文档 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/txdocs.conf | https://kelee.one/Tool/Loon/Lpx/TXDocs_remove_ads.lpx |
-| uki | Uki | observe | medium | True | True | False | Kelee PluginHub | 未记录 | updated | Rewrite/Sources/Apps/uki.conf | https://kelee.one/Tool/Loon/Lpx/Uki_remove_ads.lpx |
+| uki | Uki | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/uki.conf | https://kelee.one/Tool/Loon/Lpx/Uki_remove_ads.lpx |
 | umetrip | Umetrip | observe | medium | True | True | False | QingRex/LoonKissSurge | 未记录 | unchanged | Rewrite/Sources/Apps/umetrip.conf | QingRex/LoonKissSurge raw |
 | valorant-bible | 掌上无畏契约 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/valorant-bible.conf | https://kelee.one/Tool/Loon/Lpx/ValorantBible_remove_ads.lpx |
 | vgtime | vgTime | observe | medium | True | True | False | app2smile/rules | 未记录 | unchanged | Rewrite/Sources/Apps/vgtime.conf | app2smile/rules raw |
@@ -392,7 +392,7 @@
 | walmart | 沃尔玛 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/walmart.conf | https://kelee.one/Tool/Loon/Lpx/Walmart_remove_ads.lpx |
 | wasu-tv | 华数TV | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/wasu-tv.conf | fmz200/wool_scripts raw |
 | wechat | WeChat | observe | high | True | True | True | QingRex/LoonKissSurge | 未记录 | unchanged | Rewrite/Sources/Apps/wechat.conf | QingRex/LoonKissSurge raw |
-| wechat-mini-programs | 微信小程序 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | updated | Rewrite/Sources/Apps/wechat-mini-programs.conf | https://kelee.one/Tool/Loon/Lpx/WexinMiniPrograms_Remove_ads.lpx |
+| wechat-mini-programs | 微信小程序 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/wechat-mini-programs.conf | https://kelee.one/Tool/Loon/Lpx/WexinMiniPrograms_Remove_ads.lpx |
 | wechat-official-accounts | 微信公众号 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/wechat-official-accounts.conf | https://kelee.one/Tool/Loon/Lpx/Weixin_Official_Accounts_remove_ads.lpx |
 | weibo | Weibo | observe | high | True | True | True | QingRex/LoonKissSurge | 未记录 | unchanged | Rewrite/Sources/Apps/weibo.conf | QingRex/LoonKissSurge raw |
 | weibo-intl | 微博轻享版 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/weibo-intl.conf | https://kelee.one/Tool/Loon/Lpx/Weibo_intl_remove_ads.lpx |
@@ -421,16 +421,16 @@
 | youku | Youku | observe | medium | True | True | False | QingRex/LoonKissSurge | 未记录 | unchanged | Rewrite/Sources/Apps/youku.conf | QingRex/LoonKissSurge raw |
 | youtube | YouTube | reference_only | high | False | False | True | Maasea/sgmodule | 未记录 | remote-script-only | Rewrite/Sources/Apps/youtube.conf | Maasea/sgmodule raw |
 | yue-dan-ba | 省钱快报 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/yue-dan-ba.conf | https://kelee.one/Tool/Loon/Lpx/YueDanBa_remove_ads.lpx |
-| yueyou | 阅友 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | updated | Rewrite/Sources/Apps/yueyou.conf | https://kelee.one/Tool/Loon/Lpx/Yueyou_remove_ads.lpx |
-| yy-voice | YY | observe | medium | True | True | False | Kelee PluginHub | 未记录 | updated | Rewrite/Sources/Apps/yy-voice.conf | https://kelee.one/Tool/Loon/Lpx/YY_Voice_remove_ads.lpx |
+| yueyou | 阅友 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/yueyou.conf | https://kelee.one/Tool/Loon/Lpx/Yueyou_remove_ads.lpx |
+| yy-voice | YY | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/yy-voice.conf | https://kelee.one/Tool/Loon/Lpx/YY_Voice_remove_ads.lpx |
 | yyvoice-tool | YY语音 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/yyvoice-tool.conf | https://kelee.one/Tool/Loon/Lpx/YYVoiceTool_remove_ads.lpx |
 | zaker | ZAKER | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/zaker.conf | https://kelee.one/Tool/Loon/Lpx/ZAKER_remove_ads.lpx |
 | zdm | ZDM | observe | medium | True | True | False | QingRex/LoonKissSurge | 未记录 | unchanged | Rewrite/Sources/Apps/zdm.conf | QingRex/LoonKissSurge raw |
-| zhi-lian-zhao-pin | 智联招聘 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | updated | Rewrite/Sources/Apps/zhi-lian-zhao-pin.conf | https://kelee.one/Tool/Loon/Lpx/ZhiLianZhaoPin_remove_ads.lpx |
+| zhi-lian-zhao-pin | 智联招聘 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/zhi-lian-zhao-pin.conf | https://kelee.one/Tool/Loon/Lpx/ZhiLianZhaoPin_remove_ads.lpx |
 | zhihu | Zhihu | observe | high | True | True | True | QingRex/LoonKissSurge | 未记录 | unchanged | Rewrite/Sources/Apps/zhihu.conf | QingRex/LoonKissSurge raw |
-| zhuan-zhuan | 转转 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | updated | Rewrite/Sources/Apps/zhuan-zhuan.conf | https://kelee.one/Tool/Loon/Lpx/ZhuanZhuan_remove_ads.lpx |
+| zhuan-zhuan | 转转 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/zhuan-zhuan.conf | https://kelee.one/Tool/Loon/Lpx/ZhuanZhuan_remove_ads.lpx |
 | zong-heng | 纵横小说 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/zong-heng.conf | https://kelee.one/Tool/Loon/Lpx/ZongHeng_remove_ads.lpx |
-| zui-you | 最右 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | updated | Rewrite/Sources/Apps/zui-you.conf | https://kelee.one/Tool/Loon/Lpx/ZuiYou_remove_ads.lpx |
+| zui-you | 最右 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/zui-you.conf | https://kelee.one/Tool/Loon/Lpx/ZuiYou_remove_ads.lpx |
 | zuoyebang | Zuoyebang | reference_only | medium | False | False | False | unknown | 未记录 | missing-upstream-source | Rewrite/Sources/Apps/zuoyebang.conf |  |
 
 ## 远程规则与参考模块台账

@@ -13,8 +13,8 @@
 
 ## Capability summary
 
-- deep: 170
-- rewrite: 154
+- deep: 171
+- rewrite: 153
 - rule: 72
 - mitm-only: 0
 - empty: 0
@@ -787,8 +787,9 @@
 ## GrandpaNiu 大师兄 Source
 - Source: `Rewrite/Sources/Apps/da-shi-xiong.conf`
 - Discovery: auto
-- Capability: rewrite
+- Capability: deep
 - URL Rewrite: 4
+- Body Rewrite: 1
 - MITM: 1
 
 ## GrandpaNiu 推栏 Source
@@ -1044,6 +1045,7 @@
 - Discovery: auto
 - Capability: deep
 - URL Rewrite: 5
+- Body Rewrite: 1
 - Script: 2
 - MITM: 1
 

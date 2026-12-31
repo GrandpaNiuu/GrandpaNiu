@@ -866,8 +866,8 @@
       "name": "GrandpaNiu 大师兄 Source",
       "file": "Release/Modules/da-shi-xiong.sgmodule",
       "source": "Rewrite/Sources/Apps/da-shi-xiong.conf",
-      "capability": "rewrite",
-      "sections": "URL Rewrite:4, MITM:1",
+      "capability": "deep",
+      "sections": "URL Rewrite:4, Body Rewrite:1, MITM:1",
       "raw_url": "https://raw.githubusercontent.com/GrandpaNiuu/GrandpaNiu/main/Release/Modules/da-shi-xiong.sgmodule"
     },
     {
@@ -1139,7 +1139,7 @@
       "file": "Release/Modules/fei-ke-cha-guan.sgmodule",
       "source": "Rewrite/Sources/Apps/fei-ke-cha-guan.conf",
       "capability": "deep",
-      "sections": "URL Rewrite:5, Script:2, MITM:1",
+      "sections": "URL Rewrite:5, Body Rewrite:1, Script:2, MITM:1",
       "raw_url": "https://raw.githubusercontent.com/GrandpaNiuu/GrandpaNiu/main/Release/Modules/fei-ke-cha-guan.sgmodule"
     },
     {

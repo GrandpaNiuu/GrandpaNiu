@@ -107,7 +107,7 @@ Capability is derived from static sections and does not certify runtime effectiv
 | GrandpaNiu crunchyroll Source | `crunchyroll.sgmodule` | `Rewrite/Sources/Apps/crunchyroll.conf` | deep | Body Rewrite:1, MITM:1 |
 | GrandpaNiu CSDN Source | `csdn.sgmodule` | `Rewrite/Sources/Apps/csdn.conf` | rewrite | Rule:5, URL Rewrite:3, MITM:1 |
 | GrandpaNiu 南网在线 Source | `csg.sgmodule` | `Rewrite/Sources/Apps/csg.conf` | deep | URL Rewrite:2, Body Rewrite:1, MITM:1 |
-| GrandpaNiu 大师兄 Source | `da-shi-xiong.sgmodule` | `Rewrite/Sources/Apps/da-shi-xiong.conf` | rewrite | URL Rewrite:4, MITM:1 |
+| GrandpaNiu 大师兄 Source | `da-shi-xiong.sgmodule` | `Rewrite/Sources/Apps/da-shi-xiong.conf` | deep | URL Rewrite:4, Body Rewrite:1, MITM:1 |
 | GrandpaNiu 推栏 Source | `daily.sgmodule` | `Rewrite/Sources/Apps/daily.conf` | deep | Body Rewrite:1, MITM:1 |
 | GrandpaNiu 大麦 Source | `damai.sgmodule` | `Rewrite/Sources/Apps/damai.conf` | deep | URL Rewrite:2, Body Rewrite:3, MITM:1 |
 | GrandpaNiu 当当阅读 Source | `dang-dang-reading.sgmodule` | `Rewrite/Sources/Apps/dang-dang-reading.conf` | rewrite | URL Rewrite:4, MITM:1 |
@@ -141,7 +141,7 @@ Capability is derived from static sections and does not certify runtime effectiv
 | GrandpaNiu 樊登读书 Source | `fan-deng-reading.sgmodule` | `Rewrite/Sources/Apps/fan-deng-reading.conf` | rewrite | URL Rewrite:1, MITM:1 |
 | GrandpaNiu 番茄小说 Source | `fan-qie-novel.sgmodule` | `Rewrite/Sources/Apps/fan-qie-novel.conf` | rewrite | Rule:14, URL Rewrite:12, MITM:1 |
 | GrandpaNiu 丰巢 Source | `fc-box.sgmodule` | `Rewrite/Sources/Apps/fc-box.conf` | deep | URL Rewrite:9, Body Rewrite:1, MITM:1 |
-| GrandpaNiu 飞客茶馆 Source | `fei-ke-cha-guan.sgmodule` | `Rewrite/Sources/Apps/fei-ke-cha-guan.conf` | deep | URL Rewrite:5, Script:2, MITM:1 |
+| GrandpaNiu 飞客茶馆 Source | `fei-ke-cha-guan.sgmodule` | `Rewrite/Sources/Apps/fei-ke-cha-guan.conf` | deep | URL Rewrite:5, Body Rewrite:1, Script:2, MITM:1 |
 | GrandpaNiu 粉笔 Source | `fen-bi.sgmodule` | `Rewrite/Sources/Apps/fen-bi.conf` | deep | URL Rewrite:10, Body Rewrite:2, Map Local:1, MITM:1 |
 | GrandpaNiu 凤凰秀 Source | `feng-huang-xiu.sgmodule` | `Rewrite/Sources/Apps/feng-huang-xiu.conf` | rewrite | URL Rewrite:2, MITM:1 |
 | GrandpaNiu 摩天轮 Source | `ferris-wheel.sgmodule` | `Rewrite/Sources/Apps/ferris-wheel.conf` | rewrite | URL Rewrite:5, MITM:1 |
