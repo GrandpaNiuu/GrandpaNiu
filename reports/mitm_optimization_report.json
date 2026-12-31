@@ -28389,7 +28389,7 @@
     },
     {
       "action": "https://raw.githubusercontent.com/Maasea/sgmodule/master/Script/Youtube/youtube.response.js",
-      "expression": "^https:\\/\\/youtubei\\.googleapis\\.com\\/(youtubei\\/v1\\/(browse|next|player|search|reel\\/reel_watch_sequence|guide|account\\/get_setting|get_watch))(\\?(.*))?$",
+      "expression": "^https:\\/\\/youtubei\\.googleapis\\.com\\/(youtubei\\/v1\\/(browse|next|player|search|reel\\/reel_watch_sequence|guide|account\\/get_setting|get_watch|log_event|config))(\\?(.*))?$",
       "host_constraints": [
         "youtubei.googleapis.com"
       ],
@@ -34852,7 +34852,7 @@
     "spclient.wg.spotify.com",
     "youtubei.googleapis.com"
   ],
-  "generated_at": "2027-01-01T00:18:29.083791+08:00",
+  "generated_at": "2027-01-01T00:28:09.196901+08:00",
   "host_entries": [
     {
       "normalized": "api.zhihu.com",
@@ -43522,7 +43522,7 @@
   "mode": "equivalent",
   "non_mitm_fingerprint": {
     "line_count": 2765,
-    "sha256": "c5afc839eeca9c5c02cb5bb24f4329833ae4b46048e9bb904436986b72cab2a0"
+    "sha256": "6434aad66b47f9ae30dc46a3de62b9be1dd2597030a34f0ef07e437dae3b5c06"
   },
   "normalized_hostname_token_count": 1191,
   "opaque_retained_count": 168,

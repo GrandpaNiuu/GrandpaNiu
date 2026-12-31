@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-31T16:18:22.112543Z",
+  "generated_at": "2026-12-31T16:28:01.722250Z",
   "module": "Release/Ronghemokuai.sgmodule",
   "module_exists": true,
-  "module_size": 2886767,
+  "module_size": 2886784,
   "section_counts": {
     "Body Rewrite": 1447,
     "Header Rewrite": 2,
@@ -12,7 +12,7 @@
     "Script": 43,
     "URL Rewrite": 40
   },
-  "semantic_sha256": "614837af39de91074d1eb823b2b979588931a26f48cfe8c90bcffd36388a564f",
+  "semantic_sha256": "d59fd2fe99dcdd780a1552c3bbfa29a9f55f2374c0cdd21c5f03fde082df3efe",
   "stable_metadata_sha256": "c3b8403ed22f1c378f3f0d0a10fa449026264553e2339579afa3b952dad5784b",
   "section_sha256": {
     "Rule": "649e1632d433618c3593cfa4dee7549425272738816e67aaf59cad5984202c4f",
@@ -20,21 +20,20 @@
     "Header Rewrite": "86b549348433276677483714dc3f03b71c9eed95690b06f1fb040f25549e7907",
     "Body Rewrite": "e77399ff9bf4988d7d83cf34db4aaa1c5178cd15cbae4a0c4f9e7c3fcedfb722",
     "Map Local": "ec3a0afdd9fcd038a626326dc7a743ac1a4346440d3446f8f4866ea075bd5532",
-    "Script": "22b20a35101d9b7513e794d205dca89a905ab1ddf4122e3ac3319b0aec8b6d5e",
+    "Script": "7d23e8e43559c6802e05c8148090ae1b3500ee75023550488dd98b2553c4818c",
     "MITM": "cb2a484b368b78c0581dae64b31d9af3ae5a768bfbcb39a072c5282a03606cab"
   },
   "change": {
     "classification": "module-semantic-changed",
     "changed_sections": [
-      "MITM",
       "Script"
     ],
     "stable_metadata_changed": false
   },
   "comparison_baseline": {
     "ref": "HEAD",
-    "commit": "a34ac12833db42b7406f08b3e6d3d9f66a1929e6",
-    "module_blob": "ad53f51143fbaa8c7de751ce54a283bf795589e9"
+    "commit": "6b0dd6941f61b66bb7e4bda48b6a61244e5d4259",
+    "module_blob": "8f94686fa563afbfa87c066e8f492bd137a6005d"
   },
   "release_modules": 397,
   "checksum_files": 417

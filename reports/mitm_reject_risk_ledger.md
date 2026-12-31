@@ -1,6 +1,6 @@
 # MITM / REJECT 风险台账
 
-- 生成时间：2027-01-01 00:18:31 +0800
+- 生成时间：2027-01-01 00:28:11 +0800
 - 扫描 MITM hostname：800
 - 标记 MITM 风险项：166
 - 扫描 REJECT / rewrite reject 条目：4225
@@ -142,10 +142,10 @@
 | MITM | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/tencent-video.conf:30` | `final-exact` | `vv.video.qq.com` | 命中敏感链路关键词 |
 | MITM | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/youku.conf:40` | `final-exact` | `push.m.youku.com` | 命中敏感链路关键词 |
 | MITM | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/youku.conf:40` | `final-exact` | `un-acs.youku.com` | 命中敏感链路关键词 |
-| MITM | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/youtube.conf:26` | `final-exact` | `youtubei.googleapis.com` | 命中敏感链路关键词 |
+| MITM | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/youtube.conf:27` | `final-exact` | `youtubei.googleapis.com` | 命中敏感链路关键词 |
 | MITM | medium | 视频 / 音乐播放链路 / 通配 MITM | `Rewrite/Sources/Apps/i-qi-yi-video.conf:47` | `final-exact` | `*.iqiyi.com` | 命中敏感链路关键词；包含通配 MITM 范围 |
 | MITM | medium | 视频 / 音乐播放链路 / 通配 MITM | `Rewrite/Sources/Apps/spotify.conf:17` | `final-exact` | `*spclient.spotify.com` | 命中敏感链路关键词；包含通配 MITM 范围 |
-| MITM | medium | 视频 / 音乐播放链路 / 通配 MITM | `Rewrite/Sources/Apps/youtube.conf:26` | `final-exact` | `*.googlevideo.com` | 命中敏感链路关键词；包含通配 MITM 范围 |
+| MITM | medium | 视频 / 音乐播放链路 / 通配 MITM | `Rewrite/Sources/Apps/youtube.conf:27` | `final-exact` | `*.googlevideo.com` | 命中敏感链路关键词；包含通配 MITM 范围 |
 | MITM | medium | 通配 MITM | `Rewrite/Sources/Apps/caixin-media.conf:33` | `final-exact` | `e*.caixin.com` | 包含通配 MITM 范围 |
 | MITM | medium | 通配 MITM | `Rewrite/Sources/Apps/caixin-media.conf:33` | `final-exact` | `g*.caixin.com` | 包含通配 MITM 范围 |
 | MITM | medium | 通配 MITM | `Rewrite/Sources/Apps/caixin-media.conf:33` | `final-exact` | `m*.caixin.com` | 包含通配 MITM 范围 |
@@ -2894,8 +2894,8 @@
 | REJECT | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/youku.conf:24` | `final-exact` | `DOMAIN,mc.atm.youku.com,REJECT,extended-matching,pre-matching` | 命中敏感链路关键词 |
 | REJECT | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/youku.conf:27` | `final-exact` | `DOMAIN-SUFFIX,iyes.youku.com,REJECT,extended-matching,pre-matching` | 命中敏感链路关键词 |
 | REJECT | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/youku.conf:29` | `final-exact` | `DOMAIN,pre-acs.youku.com,REJECT,extended-matching,pre-matching` | 命中敏感链路关键词 |
-| REJECT | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/youtube.conf:16` | `final-exact` | `AND,((DOMAIN-SUFFIX,googlevideo.com), (PROTOCOL,UDP)),REJECT` | 命中敏感链路关键词 |
-| REJECT | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/youtube.conf:17` | `final-exact` | `AND,((DOMAIN,youtubei.googleapis.com), (PROTOCOL,UDP)),REJECT` | 命中敏感链路关键词 |
+| REJECT | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/youtube.conf:17` | `final-exact` | `AND,((DOMAIN-SUFFIX,googlevideo.com), (PROTOCOL,UDP)),REJECT` | 命中敏感链路关键词 |
+| REJECT | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/youtube.conf:18` | `final-exact` | `AND,((DOMAIN,youtubei.googleapis.com), (PROTOCOL,UDP)),REJECT` | 命中敏感链路关键词 |
 | REJECT | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Rule.conf:100` | `final-exact` | `DOMAIN,iadmusicmatvideo.music.126.net,REJECT,pre-matching` | 命中敏感链路关键词 |
 | REJECT | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Rule.conf:105` | `source-only-or-compiled` | `DOMAIN,ipv4.music.163.com,REJECT,pre-matching` | 命中敏感链路关键词 |
 | REJECT | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Rule.conf:106` | `source-only-or-compiled` | `DOMAIN,ipv6.music.163.com,REJECT,pre-matching` | 命中敏感链路关键词 |

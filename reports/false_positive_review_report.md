@@ -1,6 +1,6 @@
 # 误伤复核队列报告
 
-- 生成时间：2027-01-01 00:18:34 +0800
+- 生成时间：2027-01-01 00:28:16 +0800
 - 风险台账条目：2982
 - high：73
 - medium：2909
@@ -240,10 +240,10 @@
 | MITM | medium | 视频 / 音乐播放链路 | Rewrite/Sources/Apps/tencent-video.conf:30 | final-exact | vv.video.qq.com | 命中敏感链路关键词 |
 | MITM | medium | 视频 / 音乐播放链路 | Rewrite/Sources/Apps/youku.conf:40 | final-exact | push.m.youku.com | 命中敏感链路关键词 |
 | MITM | medium | 视频 / 音乐播放链路 | Rewrite/Sources/Apps/youku.conf:40 | final-exact | un-acs.youku.com | 命中敏感链路关键词 |
-| MITM | medium | 视频 / 音乐播放链路 | Rewrite/Sources/Apps/youtube.conf:26 | final-exact | youtubei.googleapis.com | 命中敏感链路关键词 |
+| MITM | medium | 视频 / 音乐播放链路 | Rewrite/Sources/Apps/youtube.conf:27 | final-exact | youtubei.googleapis.com | 命中敏感链路关键词 |
 | MITM | medium | 视频 / 音乐播放链路 / 通配 MITM | Rewrite/Sources/Apps/i-qi-yi-video.conf:47 | final-exact | *.iqiyi.com | 命中敏感链路关键词；包含通配 MITM 范围 |
 | MITM | medium | 视频 / 音乐播放链路 / 通配 MITM | Rewrite/Sources/Apps/spotify.conf:17 | final-exact | *spclient.spotify.com | 命中敏感链路关键词；包含通配 MITM 范围 |
-| MITM | medium | 视频 / 音乐播放链路 / 通配 MITM | Rewrite/Sources/Apps/youtube.conf:26 | final-exact | *.googlevideo.com | 命中敏感链路关键词；包含通配 MITM 范围 |
+| MITM | medium | 视频 / 音乐播放链路 / 通配 MITM | Rewrite/Sources/Apps/youtube.conf:27 | final-exact | *.googlevideo.com | 命中敏感链路关键词；包含通配 MITM 范围 |
 | MITM | medium | 通配 MITM | Rewrite/Sources/Apps/caixin-media.conf:33 | final-exact | e*.caixin.com | 包含通配 MITM 范围 |
 | MITM | medium | 通配 MITM | Rewrite/Sources/Apps/caixin-media.conf:33 | final-exact | g*.caixin.com | 包含通配 MITM 范围 |
 | MITM | medium | 通配 MITM | Rewrite/Sources/Apps/caixin-media.conf:33 | final-exact | m*.caixin.com | 包含通配 MITM 范围 |
