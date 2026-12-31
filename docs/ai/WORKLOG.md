@@ -2368,3 +2368,22 @@ git diff --check
 - What was not good enough: both issues sat unanswered since July, and the JD generic-cleaner overlap was invisible from jd.conf alone.
 - What I changed to reduce that risk: regression tests lock both defaults, and the sync-side argument lines were changed together with the sources so the fix survives upstream sync.
 - What I would check first next time: every layer intercepting a protected core API (dedicated scripts, generic cleaners, body rewrites) before judging an app source file in isolation.
+
+## 2026-12-31 CI Hardening: Failure Artifacts, Timeouts, PR CI
+
+- Task summary: add failure-report artifacts, per-job timeouts, and a read-only PR CI workflow, per owner selection after the repository audit.
+- Starting branch and git status: `main`, clean tree at `7abf74d6` (fresh clone; includes manual sync `41e05070` and watchdog recovery commit).
+- Files changed: all 11 existing `.github/workflows/*.yml` (timeouts; artifacts in sync/watchdog/Module Factory), new `.github/workflows/pr-ci.yml`, `PROJECT_STATE.md`, `AI_HANDOFF.md`, `docs/ai/TASKS.md`, `docs/ai/WORKLOG.md`.
+- Reason: sync rollback discarded the reports needed to diagnose failures (the October kelee format change required browser log inspection); no job had a timeout except Pages deploy; changes reached main with no PR gate.
+- Change: sync preserves changed reports plus sync/module-budget reports into `failure-artifacts/` before rollback, then uploads on `failure()` (30-day retention, run id/attempt in name, `if-no-files-found: ignore`); watchdog and Module Factory preserve/upload the same way before lock release. Timeouts: 75 minutes for the nine lock-acquiring maintenance workflows (lock wait alone is up to 240x15s=60 minutes; observed job durations are under 2 minutes), 10 for Pages source detection and both workflow-failure-issue jobs, 45 kept for Pages deploy, 30 for PR CI. PR CI runs unit tests, Builder `--profile fusion --release --check`, and `validate_repository.py` with `contents: read` only, per-PR concurrency with cancel-in-progress; it is excluded from watchdog expectations and the failure-issue watcher so red PRs do not open automation issues.
+- Commands run: `git status`, `git branch --show-current`, YAML parse of all 12 workflows with per-job timeout assertion and `bash -n` on every run block, local simulation of the preserve snippet against a modified sync report, `python3 -m unittest discover -s tests`, `python3 Rewrite/Generator/Builder.py --profile fusion --release --check`, `python3 scripts/validate_repository.py`, `git diff --stat`, `git diff`.
+- Validation result: 103 unit tests passed; Builder check passed in ~79s locally; repository validation passed; preserve simulation captured the modified report and key budget reports. Generated outputs from local validation were reverted; only workflow and record files are in this change.
+- Risks: low. No traffic policy, module content, schedules, or existing permissions changed. `actions/upload-artifact@v4` is a new third-party action dependency (tag-pinned like the rest; SHA pinning is a separate follow-up). Artifact contents are reports already committed to the repo on success paths, so no new sensitive data is exposed. A 75-minute timeout still bounds a hung lock holder far below the 360-minute platform default.
+- Landing note: connector push of `.github/workflows/` was rejected (403, GitHub App integration lacks Workflows write permission), so the 12 workflow files were committed through the github.com web editor in multiple commits ending at `509cd16`, with Module Factory output `f721d4a` after; remote workflow files were verified byte-identical to the intended local versions and a manual PR CI dispatch run succeeded. These four record files were pushed separately via the connector.
+- Next step: Action SHA pinning + Dependabot and branch ruleset with automation-bot bypass.
+
+### Self-Review
+
+- What was not good enough: the first timeout values I considered (20-30 minutes) would have killed maintenance jobs legitimately waiting on the cross-workflow lock, whose wait bound is 60 minutes.
+- What I changed to reduce that risk: read `tools/acquire_automation_lock.sh` before choosing values and set 75 minutes with the rationale recorded in PROJECT_STATE and AI_HANDOFF; also added `!cancelled()` to the sync preserve step so a failed Protect Douyin step cannot skip diagnostics via implicit `success()`.
+- What I would check first next time: hidden wait bounds (locks, retries, sleeps) inside helper scripts before setting any CI timeout.

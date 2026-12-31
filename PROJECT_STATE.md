@@ -1,6 +1,13 @@
 # GrandpaNiu Project State
 
-Last updated: 2026-12-31 22:55 +08:00
+Last updated: 2026-12-31 23:20 +08:00
+
+## 2026-12-31 CI Hardening: Failure Artifacts, Timeouts, PR CI
+
+- Upstream app module sync, Daily schedule watchdog, and Module Factory Build now preserve failure diagnostics as workflow artifacts (30-day retention, named with run id/attempt): a failure summary plus every report changed during the run and the key sync/automation-status/module-budget reports. Sync preserves reports before its rollback step restores `reports/` and overwrites the sync report with a stub, which previously destroyed the evidence needed to diagnose upstream format changes.
+- Every workflow job now has `timeout-minutes`. The nine maintenance workflows use 75 minutes because the cross-workflow lock wait alone can take up to 60 minutes (240 attempts x 15s); a shorter timeout would kill legitimately queued jobs. Pages source detection and the two workflow-failure-issue jobs use 10 minutes; Pages deploy keeps 45; PR CI uses 30.
+- New read-only `PR CI` workflow (`.github/workflows/pr-ci.yml`) runs on pull requests and manual dispatch with `contents: read` only: unit tests, Builder `--profile fusion --release --check`, and repository validation. It never commits. It is deliberately absent from watchdog expectations and the workflow-failure-issue watcher, so a red PR does not open automation-failure issues.
+- No Rules, Rewrite sources, Scripts behavior, MITM declarations, schedules, triggers, or existing workflow permissions changed. Action SHA pinning, Dependabot, and branch protection remain follow-ups.
 
 ## 2026-12-31 Bilibili/JD False-Positive Fixes (#255, #256)
 

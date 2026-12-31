@@ -1,6 +1,18 @@
 # AI Maintenance Tasks
 
-Last updated: 2026-12-31 22:55 +08:00
+Last updated: 2026-12-31 23:20 +08:00
+
+## Current CI Hardening Task
+
+Status: landed and verified. The connector GitHub App lacked Workflows write permission, so the 12 workflow files were committed via the github.com web editor in multiple commits ending at `509cd16`, followed by Module Factory output `f721d4a`; remote workflow content was verified identical to the intended local versions, and a manual PR CI dispatch run succeeded. These record files were pushed separately via the connector.
+
+Scope:
+
+- Failure artifacts (30-day retention) for Upstream app module sync, Daily schedule watchdog, and Module Factory Build, preserving changed reports before sync rollback destroys them.
+- `timeout-minutes` on every workflow job, respecting the 60-minute cross-workflow lock wait.
+- Read-only PR CI: unit tests, Builder fusion check, repository validation; no write permission, no automation-failure issue noise.
+
+Next task: Action SHA pinning + Dependabot, branch ruleset with bot bypass, CHANGELOG/rollback documentation.
 
 ## Current False-Positive Fix Task (#255, #256)
 

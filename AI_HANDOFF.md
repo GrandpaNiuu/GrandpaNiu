@@ -1,6 +1,13 @@
 # GrandpaNiu AI Handoff
 
-Last updated: 2026-12-31 22:55 +08:00
+Last updated: 2026-12-31 23:20 +08:00
+
+## 2026-12-31 CI Hardening Handoff
+
+- Failure artifacts: sync/watchdog/Module Factory upload `failure-artifacts/` on `failure()` with 30-day retention. In sync, the preserve step must stay before "Roll back failed sync" (rollback restores `reports/` and stubs the sync report) and keep its `!cancelled()` condition so a failed non-continue-on-error step cannot skip it via implicit `success()`.
+- Do not lower maintenance-workflow timeouts below the 60-minute lock-wait bound without also changing `tools/acquire_automation_lock.sh` attempts; 75 minutes is lock wait plus work headroom, not slack.
+- PR CI is read-only by design. Do not add it to `check_automation_status.py` expectations or the workflow-failure-issue watcher list; PR failures belong on the PR.
+- Remaining governance follow-ups: pin Actions to SHAs with Dependabot updates, enable Dependabot/secret scanning, add branch ruleset with an automation-bot bypass, CHANGELOG/rollback docs.
 
 ## 2026-12-31 False-Positive Fix Handoff (#255, #256)
 
