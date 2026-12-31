@@ -1,20 +1,21 @@
 # 变更影响报告
 
-- 生成时间：2026-12-31 22:47:58 +0800
+- 生成时间：2026-12-31 22:58:58 +0800
 - 变更识别模式：git diff HEAD~1..HEAD (committed-change mode)
 
 ## 本次修改文件
 
 - `AI_HANDOFF.md`
 - `PROJECT_STATE.md`
-- `docs/ai/DECISIONS.md`
+- `Rewrite/Sources/Apps/bilibili.conf`
+- `Rewrite/Sources/Meta.conf`
+- `Scripts/app-cleaner-active.conf`
+- `Scripts/app-cleaner.js`
 - `docs/ai/RISK_LOG.md`
 - `docs/ai/TASKS.md`
 - `docs/ai/WORKLOG.md`
-- `scripts/build_module.py`
 - `scripts/sync_upstream_app_modules.py`
 - `tests/test_app_source_conversion.py`
-- `tools/validate_upstream_risk_gate.py`
 
 ## 新增文件
 
@@ -28,30 +29,41 @@
 
 - `AI_HANDOFF.md`
 - `PROJECT_STATE.md`
-- `docs/ai/DECISIONS.md`
+- `Rewrite/Sources/Apps/bilibili.conf`
+- `Rewrite/Sources/Meta.conf`
+- `Scripts/app-cleaner-active.conf`
+- `Scripts/app-cleaner.js`
 - `docs/ai/RISK_LOG.md`
 - `docs/ai/TASKS.md`
 - `docs/ai/WORKLOG.md`
-- `scripts/build_module.py`
 - `scripts/sync_upstream_app_modules.py`
 - `tests/test_app_source_conversion.py`
-- `tools/validate_upstream_risk_gate.py`
 
 ## 影响的模块层
 
 - Other
 - README/docs
+- Rewrite/Sources
+- Scripts
 - Scripts/maintenance
 
 ## 可能影响的 App
 
 - Spotify
 - YouTube
-- 知乎
 - Bilibili
-- 微博
+- 酷安
+- 淘宝
+- 闲鱼
+- 京东
+- 拼多多
+- 美团
 - 滴滴
-- 12306
+- 高德地图
+- 百度地图
+- 喜马拉雅
+- 小宇宙
+- 斗鱼
 - Reddit
 
 ## 风险判断
@@ -63,7 +75,7 @@
 - 是否需要测试 Spotify：是
 - 是否需要测试 YouTube：是
 - 是否需要测试知乎：是
-- 是否需要测试登录/支付/验证码：按需
+- 是否需要测试登录/支付/验证码：是
 
 ## 回滚建议
 

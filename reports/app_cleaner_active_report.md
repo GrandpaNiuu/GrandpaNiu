@@ -1,6 +1,6 @@
 # App Cleaner Active Report
 
-- Generated at: 2026-12-31 22:47:55 +0800
+- Generated at: 2026-12-31 22:58:54 +0800
 - Active entry file: `Scripts/app-cleaner-active.conf`
 - Cleaner script: `Scripts/app-cleaner.js`
 - Cleaner version: `2026-05-31-dispatcher-v3-safe-generic`
@@ -13,7 +13,7 @@
 
 | Name | Type | Requires body | Pattern alternatives | Script path |
 |---|---|---:|---:|---|
-| `app-cleaner-active-json-clean` | `http-response` | 1 | 67 | `https://raw.githubusercontent.com/GrandpaNiuu/GrandpaNiu/main/Scripts/app-cleaner.js` |
+| `app-cleaner-active-json-clean` | `http-response` | 1 | 66 | `https://raw.githubusercontent.com/GrandpaNiuu/GrandpaNiu/main/Scripts/app-cleaner.js` |
 
 ## Safety Contract
 
