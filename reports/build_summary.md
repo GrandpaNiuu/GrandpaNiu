@@ -1,13 +1,13 @@
 # Build Summary
 
-- Generated at: `2026-12-31T15:01:29.798534Z`
+- Generated at: `2026-12-31T15:26:07.760108Z`
 - Main module: `Release/Ronghemokuai.sgmodule`
 - Main module size: `2887366` bytes
 - Release modules: `398`
 - Checksum entries: `418`
 - Semantic SHA-256: `0795d3ff0ce50899ad6daecd00d49fdf22f72a6625549187026e57a8c5132124`
-- Change classification: `module-semantic-changed`
-- Comparison baseline: `HEAD` commit `6b203946f71cc72242831f1bfb3e024c0277bdb6` / module blob `093edffc6604e8a06c5f90ca886307d84bfb5d3f`
+- Change classification: `unchanged`
+- Comparison baseline: `HEAD` commit `54f5b41f22af22083f956b5b05780118e0bb71db` / module blob `ad53f51143fbaa8c7de751ce54a283bf795589e9`
 
 ## Section counts
 
@@ -23,8 +23,8 @@
 
 ## Semantic change
 
-- Classification: `module-semantic-changed`
-- Changed sections: `Body Rewrite, Map Local, Rule, Script, URL Rewrite`
+- Classification: `unchanged`
+- Changed sections: `none`
 - Stable metadata changed: `False`
 - Volatile date text in `#!desc` is excluded from the semantic fingerprint.
 - Boundary: this fingerprint covers module configuration text, not runtime behavior or remote content changing behind an unchanged URL.
