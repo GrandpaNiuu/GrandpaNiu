@@ -1,6 +1,6 @@
 # Repository Health Report
 
-- Generated at: 2027-01-01 00:42:08 +0800
+- Generated at: 2027-01-01 00:51:25 +0800
 - Blocking issues: 0
 - Root and Release identical: yes
 - Release alias identical: yes
@@ -8,17 +8,17 @@
 - validate_repository.py: passed
 - automated quality evidence: passed
 - node --check Scripts/app-cleaner.js: passed
-- Script entries: 26
-- MITM hostnames: 1191
+- Script entries: 30
+- MITM hostnames: 1193
 
 ## Section Counts
 
-- [Rule]: 1201
+- [Rule]: 1203
 - [URL Rewrite]: 40
 - [Header Rewrite]: 2
 - [Body Rewrite]: 1447
-- [Map Local]: 37
-- [Script]: 43
+- [Map Local]: 39
+- [Script]: 47
 - [MITM]: 1
 
 ## Blocking Issues

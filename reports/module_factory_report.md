@@ -5,8 +5,8 @@
 - 默认公开入口：单一融合版
 - 是否从 root 反拆：否
 - 构建阶段 Root/Release 是否一致：是
-- Release 行数：2786
-- Release MITM hostname 数量：1191
+- Release 行数：2794
+- Release MITM hostname 数量：1193
 
 ## 源文件统计
 - Rule: 115 行
@@ -14,7 +14,7 @@
 - Header Rewrite: 5 行
 - Body Rewrite: 445 行
 - Map Local: 11 行
-- Script: 132 行
+- Script: 136 行
 - MITM: 2 行
 
 ## 构建输入
@@ -45,4 +45,4 @@
 - Release 已同步回根目录主模块：yes
 - 同步后 diff lines：0
 - Scripts/spotify.conf 仅保留 Spotify 核心脚本。
-- 其他 app2smile 脚本归入 Scripts/app-clean.conf。
+- 其他 app 脚本归入 Scripts/app-clean.conf。

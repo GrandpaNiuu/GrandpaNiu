@@ -1,39 +1,43 @@
 {
-  "generated_at": "2026-12-31T16:41:30.057634Z",
+  "generated_at": "2026-12-31T16:50:49.692211Z",
   "module": "Release/Ronghemokuai.sgmodule",
   "module_exists": true,
-  "module_size": 2887027,
+  "module_size": 2890421,
   "section_counts": {
     "Body Rewrite": 1447,
     "Header Rewrite": 2,
     "MITM": 1,
-    "Map Local": 37,
-    "Rule": 1201,
-    "Script": 43,
+    "Map Local": 39,
+    "Rule": 1203,
+    "Script": 47,
     "URL Rewrite": 40
   },
-  "semantic_sha256": "917aa0c81fee3e694286e97f840be65ccacf52aab24060974dfa3013830fd42d",
-  "stable_metadata_sha256": "c3b8403ed22f1c378f3f0d0a10fa449026264553e2339579afa3b952dad5784b",
+  "semantic_sha256": "2c55f51d8dcba58e5e743e6da769f49e7ba33bd3cd43005da61c18686b0f2813",
+  "stable_metadata_sha256": "0a337378af80ee517a6346039a4636b8c0c79a9add46a599e69c8b4dc5e8aa70",
   "section_sha256": {
-    "Rule": "44d441d9dfd0e2aaeda48ab077488caed18166656dd9a78810055bc441ff0170",
-    "URL Rewrite": "06936c8941ffdcad90a5797b9e61b83e3dc254e004750aa112fcd1d88cee967e",
+    "Rule": "480d299abc40b629ca76299aa78ab62b24475678e25bce79f06312ac7f954bfa",
+    "URL Rewrite": "49fd55a119362228b32989a695500131c9b6d6639b93c680b8eb74976bd9f297",
     "Header Rewrite": "86b549348433276677483714dc3f03b71c9eed95690b06f1fb040f25549e7907",
     "Body Rewrite": "e77399ff9bf4988d7d83cf34db4aaa1c5178cd15cbae4a0c4f9e7c3fcedfb722",
-    "Map Local": "ec3a0afdd9fcd038a626326dc7a743ac1a4346440d3446f8f4866ea075bd5532",
-    "Script": "7d23e8e43559c6802e05c8148090ae1b3500ee75023550488dd98b2553c4818c",
-    "MITM": "cb2a484b368b78c0581dae64b31d9af3ae5a768bfbcb39a072c5282a03606cab"
+    "Map Local": "c49907461a02293117aa61a9c1a0822cc4c21b947f93d8300654185f85a3d59f",
+    "Script": "f60e8f73f3061fd58730cdc176336d77fad40a80679379774b480ebd013f12a8",
+    "MITM": "dc18d47fb56b9bb78d4810847f477e5d71630806f0b0a82dc41fa20484d48848"
   },
   "change": {
     "classification": "module-semantic-changed",
     "changed_sections": [
-      "Rule"
+      "MITM",
+      "Map Local",
+      "Rule",
+      "Script",
+      "URL Rewrite"
     ],
-    "stable_metadata_changed": false
+    "stable_metadata_changed": true
   },
   "comparison_baseline": {
     "ref": "HEAD",
-    "commit": "5f4b8c621a58117f30a626034d3ab8a4050f7ce0",
-    "module_blob": "273c3fa1f81e43474c5d34f6c4247ef4b9e78c5d"
+    "commit": "2049dc242088e684fb242b4354bb16ac9878f1de",
+    "module_blob": "9e56a540754b1112385b3143d4855c56ffc17743"
   },
   "release_modules": 397,
   "checksum_files": 417

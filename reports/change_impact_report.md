@@ -1,16 +1,31 @@
 # 变更影响报告
 
-- 生成时间：2027-01-01 00:41:49 +0800
+- 生成时间：2027-01-01 00:51:07 +0800
 - 变更识别模式：git diff HEAD~1..HEAD (committed-change mode)
 
 ## 本次修改文件
 
 - `AI_HANDOFF.md`
 - `PROJECT_STATE.md`
-- `Rewrite/Sources/Apps/meituan.conf`
+- `Rewrite/Remotes/app-modules.json`
+- `Rewrite/Sources/Apps/spotify.conf`
+- `Rewrite/Sources/Meta.conf`
+- `Rewrite/Sources/Script.conf`
+- `Scripts/spotify.conf`
 - `docs/ai/RISK_LOG.md`
 - `docs/ai/TASKS.md`
 - `docs/ai/WORKLOG.md`
+- `scripts/audit_and_repair_module.py`
+- `scripts/audit_repair_invalid_sources.py`
+- `scripts/build_module.py`
+- `scripts/collect_upstreams.py`
+- `scripts/factory_finalize.py`
+- `scripts/repository_health_check.py`
+- `scripts/safe_refine_module.py`
+- `scripts/sync_upstream_app_modules.py`
+- `scripts/validate_profiles.py`
+- `scripts/validate_repository.py`
+- `tests/test_app_source_conversion.py`
 
 ## 新增文件
 
@@ -24,34 +39,54 @@
 
 - `AI_HANDOFF.md`
 - `PROJECT_STATE.md`
-- `Rewrite/Sources/Apps/meituan.conf`
+- `Rewrite/Remotes/app-modules.json`
+- `Rewrite/Sources/Apps/spotify.conf`
+- `Rewrite/Sources/Meta.conf`
+- `Rewrite/Sources/Script.conf`
+- `Scripts/spotify.conf`
 - `docs/ai/RISK_LOG.md`
 - `docs/ai/TASKS.md`
 - `docs/ai/WORKLOG.md`
+- `scripts/audit_and_repair_module.py`
+- `scripts/audit_repair_invalid_sources.py`
+- `scripts/build_module.py`
+- `scripts/collect_upstreams.py`
+- `scripts/factory_finalize.py`
+- `scripts/repository_health_check.py`
+- `scripts/safe_refine_module.py`
+- `scripts/sync_upstream_app_modules.py`
+- `scripts/validate_profiles.py`
+- `scripts/validate_repository.py`
+- `tests/test_app_source_conversion.py`
 
 ## 影响的模块层
 
 - Other
 - README/docs
+- Remotes
 - Rewrite/Sources
+- Scripts
+- Scripts/maintenance
 
 ## 可能影响的 App
 
+- Spotify
 - YouTube
+- 知乎
 - Bilibili
-- 京东
+- 百度贴吧
 - 美团
-- 大众点评
+- 网易云音乐
 
 ## 风险判断
 
-- 是否涉及脚本：否
-- 是否涉及 MITM：否
-- 是否涉及 Body Rewrite：否
-- 是否涉及远程规则源：否
-- 是否需要测试 Spotify：按需
+- 是否涉及脚本：是
+- 是否涉及 MITM：是
+- 是否涉及 Body Rewrite：是
+- 是否涉及远程规则源：是
+- 是否需要测试 Spotify：是
 - 是否需要测试 YouTube：是
-- 是否需要测试知乎：按需
+- 是否需要测试知乎：是
 - 是否需要测试登录/支付/验证码：是
 
 ## 回滚建议

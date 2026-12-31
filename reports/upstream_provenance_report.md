@@ -1,6 +1,6 @@
 # 上游来源、许可证与可信分层报告
 
-- 生成时间：2027-01-01 00:41:44 +0800
+- 生成时间：2027-01-01 00:51:03 +0800
 - App 同步记录：397
 - 远程规则 / 参考模块记录：40
 - 未记录 license 的来源：437
@@ -27,9 +27,10 @@
 | Kelee PluginHub | 174 | 123-net-work-disk, 12306, 2bulu, 36-kr, 360-smart-camera, 51-job, 555-dy, 91160, aiinquiry, ali-yun-drive, auto-home, baby-tree, baidu-input-method, baidu-map, baidu-net-disk, baid |
 | QingRex/LoonKissSurge | 36 | 123pan, amap, baidu, baidu-wenku, baidupan, cainiao, caiyun-weather, china-unicom, didi, goofish, ithome, jd, keep, mgtv, moji-weather, netease-mail, netease-music, pinduoduo, qqmu |
 | unknown | 6 | huya, meituan, pcauto, xiaopeng, yiche, zuoyebang |
-| app2smile/rules | 3 | qqnews, spotify, vgtime |
+| app2smile/rules | 2 | qqnews, vgtime |
 | NobyDa/Script | 1 | bahamut-anime |
 | kokoryh/Sparkle | 1 | bilibili |
+| LOWERTOP/Shadowrocket-First | 1 | spotify |
 | Maasea/sgmodule | 1 | youtube |
 
 ## App 模块来源台账
@@ -355,7 +356,7 @@
 | sogou-input | 搜狗输入法 | observe | high | True | True | True | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/sogou-input.conf | fmz200/wool_scripts raw |
 | soufun | 房天下 (Soufun) | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/soufun.conf | fmz200/wool_scripts raw |
 | soul | Soul | observe | medium | True | True | False | QingRex/LoonKissSurge | 未记录 | unchanged | Rewrite/Sources/Apps/soul.conf | QingRex/LoonKissSurge raw |
-| spotify | Spotify | observe | high | True | True | True | app2smile/rules | 未记录 | unchanged | Rewrite/Sources/Apps/spotify.conf | app2smile/rules raw |
+| spotify | Spotify | observe | high | True | True | True | LOWERTOP/Shadowrocket-First | 未记录 | updated | Rewrite/Sources/Apps/spotify.conf | LOWERTOP/Shadowrocket-First raw |
 | su-zhou-citizen-card | 智慧苏州 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | updated | Rewrite/Sources/Apps/su-zhou-citizen-card.conf | https://kelee.one/Tool/Loon/Lpx/SuZhouCitizenCard_remove_ads.lpx |
 | taobao | Taobao | observe | medium | True | True | False | QingRex/LoonKissSurge | 未记录 | unchanged | Rewrite/Sources/Apps/taobao.conf | QingRex/LoonKissSurge raw |
 | taobao-travel | 飞猪旅行 | observe | high | True | True | True | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/taobao-travel.conf | https://kelee.one/Tool/Loon/Lpx/TaobaoTravel_remove_ads.lpx |

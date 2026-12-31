@@ -51,7 +51,7 @@
       "file": "Release/Modules/spotify.sgmodule",
       "source": "Rewrite/Sources/Apps/spotify.conf",
       "capability": "deep",
-      "sections": "Header Rewrite:1, Script:2, MITM:1",
+      "sections": "Rule:2, URL Rewrite:3, Map Local:2, Script:6, MITM:1",
       "raw_url": "https://raw.githubusercontent.com/GrandpaNiuu/GrandpaNiu/main/Release/Modules/spotify.sgmodule"
     },
     {

@@ -1,7 +1,7 @@
 # MITM Scope Report
 
-- Generated at: 2027-01-01 00:41:44 +0800
-- Total hostnames: 1191
+- Generated at: 2027-01-01 00:51:02 +0800
+- Total hostnames: 1193
 - Wildcard hostnames: 34
 - Unique base domains: 672
 
@@ -11,7 +11,7 @@
 |---|---:|
 | `payment_bank_wallet` | 2 |
 | `login_account_auth` | 1 |
-| `video_music_playback` | 30 |
+| `video_music_playback` | 32 |
 | `image_static_cdn` | 14 |
 | `httpdns` | 0 |
 | `shopping_life` | 30 |
@@ -42,6 +42,7 @@
 - `line.me`: 6
 - `ksedt.com`: 6
 - `qtfm.cn`: 6
+- `spotify.com`: 5
 - `bilibili.com`: 5
 - `douyucdn.cn`: 5
 - `xiaohongshu.com`: 5
@@ -59,7 +60,6 @@
 - `huazhu.com`: 4
 - `sf-express.com`: 4
 - `seeyouyima.com`: 4
-- `alicdn.com`: 4
 
 ## Maintenance Notes
 

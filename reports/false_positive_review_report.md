@@ -1,11 +1,11 @@
 # 误伤复核队列报告
 
-- 生成时间：2027-01-01 00:41:48 +0800
-- 风险台账条目：2987
+- 生成时间：2027-01-01 00:51:07 +0800
+- 风险台账条目：2994
 - high：73
-- medium：2914
-- MITM：166
-- REJECT：2821
+- medium：2921
+- MITM：168
+- REJECT：2826
 - 保护链路台账：存在
 
 ## 复核原则
@@ -19,10 +19,10 @@
 
 | category | count |
 | --- | --- |
-| 未分类 REJECT | 1897 |
+| 未分类 REJECT | 1898 |
 | 图片 / 静态 CDN | 522 |
 | 国内 App 核心 API | 219 |
-| 视频 / 音乐播放链路 | 165 |
+| 视频 / 音乐播放链路 | 170 |
 | 通配 MITM | 42 |
 | 登录 / 账号 / 鉴权 | 38 |
 | 图片 / 静态 CDN / 国内 App 核心 API | 29 |
@@ -31,9 +31,9 @@
 | HTTPDNS / DNS | 7 |
 | 银行 / 支付 / 钱包 / 图片 / 静态 CDN | 4 |
 | 图片 / 静态 CDN / 通配 MITM | 4 |
+| 视频 / 音乐播放链路 / 通配 MITM | 4 |
 | 登录 / 账号 / 鉴权 / 图片 / 静态 CDN | 4 |
 | 视频 / 音乐播放链路 / 国内 App 核心 API | 4 |
-| 视频 / 音乐播放链路 / 通配 MITM | 3 |
 | 登录 / 账号 / 鉴权 / 国内 App 核心 API | 3 |
 | 国内 App 核心 API / 通配 MITM | 2 |
 | 银行 / 支付 / 钱包 / 国内 App 核心 API | 2 |
@@ -236,17 +236,17 @@
 | MITM | medium | 视频 / 音乐播放链路 | Rewrite/Sources/Apps/netease-music.conf:28 | final-exact | ipv4.music.163.com | 命中敏感链路关键词 |
 | MITM | medium | 视频 / 音乐播放链路 | Rewrite/Sources/Apps/netease-news.conf:30 | final-exact | interface.music.163.com | 命中敏感链路关键词 |
 | MITM | medium | 视频 / 音乐播放链路 | Rewrite/Sources/Apps/netease-news.conf:30 | final-exact | interface3?.music.163.com | 命中敏感链路关键词 |
-| MITM | medium | 视频 / 音乐播放链路 | Rewrite/Sources/Apps/spotify.conf:17 | final-exact | spclient.wg.spotify.com | 命中敏感链路关键词 |
+| MITM | medium | 视频 / 音乐播放链路 | Rewrite/Sources/Apps/spotify.conf:40 | final-exact | spclient.spotify.com | 命中敏感链路关键词 |
+| MITM | medium | 视频 / 音乐播放链路 | Rewrite/Sources/Apps/spotify.conf:40 | final-exact | spclient.wg.spotify.com | 命中敏感链路关键词 |
 | MITM | medium | 视频 / 音乐播放链路 | Rewrite/Sources/Apps/tencent-video.conf:30 | final-exact | vv.video.qq.com | 命中敏感链路关键词 |
 | MITM | medium | 视频 / 音乐播放链路 | Rewrite/Sources/Apps/youku.conf:40 | final-exact | push.m.youku.com | 命中敏感链路关键词 |
 | MITM | medium | 视频 / 音乐播放链路 | Rewrite/Sources/Apps/youku.conf:40 | final-exact | un-acs.youku.com | 命中敏感链路关键词 |
 | MITM | medium | 视频 / 音乐播放链路 | Rewrite/Sources/Apps/youtube.conf:27 | final-exact | youtubei.googleapis.com | 命中敏感链路关键词 |
 | MITM | medium | 视频 / 音乐播放链路 / 通配 MITM | Rewrite/Sources/Apps/i-qi-yi-video.conf:47 | final-exact | *.iqiyi.com | 命中敏感链路关键词；包含通配 MITM 范围 |
-| MITM | medium | 视频 / 音乐播放链路 / 通配 MITM | Rewrite/Sources/Apps/spotify.conf:17 | final-exact | *spclient.spotify.com | 命中敏感链路关键词；包含通配 MITM 范围 |
+| MITM | medium | 视频 / 音乐播放链路 / 通配 MITM | Rewrite/Sources/Apps/spotify.conf:40 | final-exact | *-spclient.wg.spotify.com | 命中敏感链路关键词；包含通配 MITM 范围 |
+| MITM | medium | 视频 / 音乐播放链路 / 通配 MITM | Rewrite/Sources/Apps/spotify.conf:40 | final-exact | *spclient.spotify.com | 命中敏感链路关键词；包含通配 MITM 范围 |
 | MITM | medium | 视频 / 音乐播放链路 / 通配 MITM | Rewrite/Sources/Apps/youtube.conf:27 | final-exact | *.googlevideo.com | 命中敏感链路关键词；包含通配 MITM 范围 |
 | MITM | medium | 通配 MITM | Rewrite/Sources/Apps/caixin-media.conf:33 | final-exact | e*.caixin.com | 包含通配 MITM 范围 |
-| MITM | medium | 通配 MITM | Rewrite/Sources/Apps/caixin-media.conf:33 | final-exact | g*.caixin.com | 包含通配 MITM 范围 |
-| MITM | medium | 通配 MITM | Rewrite/Sources/Apps/caixin-media.conf:33 | final-exact | m*.caixin.com | 包含通配 MITM 范围 |
 
 ## 建议处理流程
 

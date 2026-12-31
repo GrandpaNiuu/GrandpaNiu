@@ -23,8 +23,10 @@
 - Source: `Rewrite/Sources/Apps/spotify.conf`
 - Discovery: manual
 - Capability: deep
-- Header Rewrite: 1
-- Script: 2
+- Rule: 2
+- URL Rewrite: 3
+- Map Local: 2
+- Script: 6
 - MITM: 1
 
 ## GrandpaNiu YouTube
