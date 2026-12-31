@@ -1,0 +1,63 @@
+name: PR CI
+
+# Read-only gate for pull requests: unit tests, Fusion builder check, and
+# repository validation. This workflow never commits or pushes; generated
+# outputs remain owned by Module Factory Build after merge to main.
+# It is intentionally not in the watchdog expectations or the
+# workflow-failure-issue watcher list: a red PR is visible on the PR itself
+# and must not open automation-failure issues.
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    shell: bash
+
+env:
+  PYTHONUTF8: "1"
+  LANG: C.UTF-8
+  LC_ALL: C.UTF-8
+
+concurrency:
+  group: pr-ci-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  pr-ci:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+
+      - name: Setup Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v5
+        with:
+          node-version: "24"
+
+      - name: Run unit tests
+        run: |
+          set -euo pipefail
+          python3 -m unittest discover -s tests
+
+      - name: Build and validate Fusion module
+        run: |
+          set -euo pipefail
+          python3 Rewrite/Generator/Builder.py --profile fusion --release --check
+
+      - name: Validate repository
+        run: |
+          set -euo pipefail
+          python3 scripts/validate_repository.py
