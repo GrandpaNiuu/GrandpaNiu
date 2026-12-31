@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T14:58:43.955763Z",
+  "generated_at": "2026-12-31T15:01:29.615659Z",
   "algorithm": "sha256",
   "count": 418,
   "files": [
@@ -15,8 +15,8 @@
     },
     {
       "path": "Release/Module.sgmodule",
-      "size": 2910677,
-      "sha256": "fa23e16426d0c405a123f52dd83352a4712f1d03af875e3d61119bb11b15aad0"
+      "size": 2887366,
+      "sha256": "96a84b85bb215af74b7592ebb7f09ea595c265f4e634f9b424f8bfca62b71237"
     },
     {
       "path": "Release/Modules/123-net-work-disk.sgmodule",
@@ -190,8 +190,8 @@
     },
     {
       "path": "Release/Modules/auto-home.sgmodule",
-      "size": 3925,
-      "sha256": "20cf54a24d11c640083be89211b5b1c92b7b8a37b38a2957c288166cfc42e182"
+      "size": 3927,
+      "sha256": "ecb7b68f6ac6fff7273bb6fd1bb61ec5377df4ffc14f5606ed1f98895c10acd2"
     },
     {
       "path": "Release/Modules/baby-tree-parenting.sgmodule",
@@ -201,7 +201,7 @@
     {
       "path": "Release/Modules/baby-tree.sgmodule",
       "size": 1503,
-      "sha256": "ac108d52364fa69db8846b7178dfcd8c811a606ff4686aee27e1698a3ae72a01"
+      "sha256": "dbc3a855af34841ac09975dcb271290af51ae13be731db5a02153c7345c77153"
     },
     {
       "path": "Release/Modules/bahamut-anime.sgmodule",
@@ -220,8 +220,8 @@
     },
     {
       "path": "Release/Modules/baidu-map.sgmodule",
-      "size": 1420,
-      "sha256": "6d09c6e3d573f815e779d71127c08d4c13876cc9a8372b82e27752544b4f1a67"
+      "size": 1422,
+      "sha256": "8d293bcfca801f399d829ffb7bc83e992f47e2415f2e99c82caccd9d3852e3a4"
     },
     {
       "path": "Release/Modules/baidu-net-disk.sgmodule",
@@ -291,12 +291,12 @@
     {
       "path": "Release/Modules/bilibili-comic.sgmodule",
       "size": 2075,
-      "sha256": "00d6ca48d9f048154242e218737bc938d468c4a84bb71ad908837125cfc7b481"
+      "sha256": "e7a8249753ba047b8e8883df55b5e8d9a7b4a95534d038ae0c528c314ac351e2"
     },
     {
       "path": "Release/Modules/bilibili.sgmodule",
-      "size": 14907,
-      "sha256": "5da81bf4df7088eba2edd541d601251e85cf44e48ff4e7b935add8583e253a09"
+      "size": 15957,
+      "sha256": "67ef04591a283efdd97f96ce83d9be2ab8d9a85e564fb809cceab6af20001531"
     },
     {
       "path": "Release/Modules/bing.sgmodule",
@@ -325,13 +325,13 @@
     },
     {
       "path": "Release/Modules/bodian-music.sgmodule",
-      "size": 2595,
-      "sha256": "c20b6a1e9982af999cc3b380eff11b94ed01ebb96b29776ef1055b439cda48f8"
+      "size": 2633,
+      "sha256": "ff54478381c3b412eefba87c5289e96cec76103c4eea34f903f22ca4dc75c4b3"
     },
     {
       "path": "Release/Modules/boo-hee.sgmodule",
       "size": 1487,
-      "sha256": "630cf914da4cbb892f20b53d1631a69584989a263de10278276621b705cbd7ce"
+      "sha256": "d30ae4b898557c16d883be73f25d17a1e7d23ff754a103dd0d730bbdd1ff996b"
     },
     {
       "path": "Release/Modules/cai-jing-za-zhi.sgmodule",
@@ -350,8 +350,8 @@
     },
     {
       "path": "Release/Modules/caixin-media.sgmodule",
-      "size": 1983,
-      "sha256": "b31d169b990b0043c4bb496686c5634584bcd93157a6e21a780d93b450dfff70"
+      "size": 1985,
+      "sha256": "117bad1ad9cf5f3678d61a648249ac197c85367b29635de31deb43505ee6dac7"
     },
     {
       "path": "Release/Modules/caiyun-weather.sgmodule",
@@ -365,8 +365,8 @@
     },
     {
       "path": "Release/Modules/cat-ear-fm.sgmodule",
-      "size": 1686,
-      "sha256": "d2b4204c8173bff955719ee135b74fdb9afd8976f5e91d57c754170f3fd8315b"
+      "size": 1692,
+      "sha256": "2e6bc54f442ea04393dc2204932948b0651270b4d04adc4fba23cbb2fe5de62a"
     },
     {
       "path": "Release/Modules/cclive.sgmodule",
@@ -375,8 +375,8 @@
     },
     {
       "path": "Release/Modules/cece.sgmodule",
-      "size": 2540,
-      "sha256": "b60ec6eb5bec5d4fecea945943ba8afc48dc2afbf0d764778382ad8f38fb8894"
+      "size": 4392,
+      "sha256": "4dc7628d8039cc468080676823ccd2f23339b0625873b244168613fbf04a6013"
     },
     {
       "path": "Release/Modules/chao-ji-ke-cheng-biao.sgmodule",
@@ -405,8 +405,8 @@
     },
     {
       "path": "Release/Modules/chuzhan.sgmodule",
-      "size": 1005,
-      "sha256": "1860a51c9322c90974963bd72c600fc6afe0e90eb28d2d3cd172faa63f8903b5"
+      "size": 1025,
+      "sha256": "de91417c63d4ae57bbc9f434b910631225d667e4080ef68daaf8105640943718"
     },
     {
       "path": "Release/Modules/ci-wei-mao-yue-du.sgmodule",
@@ -485,8 +485,8 @@
     },
     {
       "path": "Release/Modules/di-di.sgmodule",
-      "size": 5220,
-      "sha256": "6e0b28ae0366f224b17dd9976385848335177c430c886b39dff7e160912e219b"
+      "size": 5224,
+      "sha256": "2b6bae25884fe324f0b9fd3a81c1c4f70eeda948d4ecc154bbbf65e8787c0730"
     },
     {
       "path": "Release/Modules/di-duan-ying-shi.sgmodule",
@@ -510,8 +510,8 @@
     },
     {
       "path": "Release/Modules/digital-heartbeat.sgmodule",
-      "size": 1392,
-      "sha256": "308604968b0f44152449f47979299e208fe7ad3914d0e868c30cfc3d63c00c8f"
+      "size": 1394,
+      "sha256": "d791a342583b2ba7389eeb90098ce262e4d80c02954cf20d9bf0676e7a3046b4"
     },
     {
       "path": "Release/Modules/ding-xiang-doctor.sgmodule",
@@ -560,8 +560,8 @@
     },
     {
       "path": "Release/Modules/douyu.sgmodule",
-      "size": 1264,
-      "sha256": "183ed25e3971079d20e397b099c309bb781d383e0d5cf092eddddd21c5c08c15"
+      "size": 1361,
+      "sha256": "aebea73ba52beb1aea59765c28579ce5feacf5d5179853306c7229a346c3c817"
     },
     {
       "path": "Release/Modules/dragon-read.sgmodule",
@@ -570,13 +570,13 @@
     },
     {
       "path": "Release/Modules/dreame.sgmodule",
-      "size": 1128,
-      "sha256": "29dab226c54405e57352226d12797c0e64c357e3c4f1dd8cc341ffff6c21c8fa"
+      "size": 1127,
+      "sha256": "a4605358714d68160cf341e3d5622d8e48f56a957c9255c7696d7aa05a32b4f2"
     },
     {
       "path": "Release/Modules/dubbing-show.sgmodule",
       "size": 845,
-      "sha256": "9230878a362cf870781f201c1c2ba1d978434ea8160f7f527f84fa68c0d02fb0"
+      "sha256": "cdfe4319aed17a75e0a5cf0c2c4ea52a40919472e0ba480c8cbe33a1d0f915e9"
     },
     {
       "path": "Release/Modules/dui-tang.sgmodule",
@@ -625,8 +625,8 @@
     },
     {
       "path": "Release/Modules/fen-bi.sgmodule",
-      "size": 2149,
-      "sha256": "61e26a6f226ede54f30d02e7cce49f4d95071ae4ccbd6bffbc573214c8bdc895"
+      "size": 2148,
+      "sha256": "a49a2018893015819f50dfb170f594032626c987ae8979921441a1317c5554bf"
     },
     {
       "path": "Release/Modules/feng-huang-xiu.sgmodule",
@@ -656,7 +656,7 @@
     {
       "path": "Release/Modules/flyer-tea.sgmodule",
       "size": 1057,
-      "sha256": "a615dc445042027c42cebd3df7340d27dd64f92ce4ea7224a5b6f1e801658dbe"
+      "sha256": "ddb4efe8686c7b8952bcaae9a7062e885160f50776f3f9806f3a147ddf215166"
     },
     {
       "path": "Release/Modules/foodie.sgmodule",
@@ -786,12 +786,12 @@
     {
       "path": "Release/Modules/i-mai-cai.sgmodule",
       "size": 1019,
-      "sha256": "fbcbd56830b605f27a24ca7e2655d82778afb417c0ea44f28ab0721033cd82dd"
+      "sha256": "af5f6ee99459cf14299d61ac557e3edabe0d1f04955de8cc9a74325d8244681c"
     },
     {
       "path": "Release/Modules/i-qi-yi-video.sgmodule",
-      "size": 3804,
-      "sha256": "b52ead2b2100288740b3cede1fd950eb1466b9b95114375e0c9494fd2618810c"
+      "size": 3874,
+      "sha256": "90d37d86e8f40a8f5af1ef2c289051f37b9612192671f174ba4043f3bd3e6e9d"
     },
     {
       "path": "Release/Modules/i-reader-dejian.sgmodule",
@@ -800,8 +800,8 @@
     },
     {
       "path": "Release/Modules/i-reader.sgmodule",
-      "size": 1135,
-      "sha256": "9b78051c3ec85e2a0a49c3b653ab25c4978f54ccda7232d1687baf09e01d7c0b"
+      "size": 1136,
+      "sha256": "23bfbd570d3ee1ab9496beb1503e95fb30ddb1e8dff47cb4b7e2f1510967afcf"
     },
     {
       "path": "Release/Modules/ithome.sgmodule",
@@ -960,8 +960,8 @@
     },
     {
       "path": "Release/Modules/kuai-kan-comic.sgmodule",
-      "size": 2964,
-      "sha256": "a5a972c9e4922c9cd25e495dce94fe30015eb82c12bf9ba28bc3b050b758813a"
+      "size": 2965,
+      "sha256": "31876cfc445c91c2bab028ba6845a295ae0f686f44313dbe681ec46cdc7b68dc"
     },
     {
       "path": "Release/Modules/kuai-kan.sgmodule",
@@ -1126,7 +1126,7 @@
     {
       "path": "Release/Modules/mai-mai.sgmodule",
       "size": 891,
-      "sha256": "dc698e7aedead0ebc93b77d1834ca640d1399acbaf6b94d17c5586bdd91269a5"
+      "sha256": "5168c546812c8781f90e74818d5e71cfd719c54c9868b4377dc58e8b44bbffc2"
     },
     {
       "path": "Release/Modules/mail-master.sgmodule",
@@ -1170,8 +1170,8 @@
     },
     {
       "path": "Release/Modules/meitu-myxj.sgmodule",
-      "size": 1040,
-      "sha256": "84f1579180ef285431afd80b324363204650eadff4c29ed595b75890e25015c3"
+      "size": 1076,
+      "sha256": "2252ec795fbeeccd5b961fe116cb190126ed7878f08157f26087b2c58515a5a5"
     },
     {
       "path": "Release/Modules/meituan.sgmodule",
@@ -1190,8 +1190,8 @@
     },
     {
       "path": "Release/Modules/mi-ho-yo-bbs.sgmodule",
-      "size": 1195,
-      "sha256": "5f58fbdb79b3779bdf64425b038da19c53d8e6ee6f3c7a2d242ceb279ceb398b"
+      "size": 1263,
+      "sha256": "8076eff02e388f9bdfb870478d9a109ebfaff7d24d6639244adc2669c9c31f40"
     },
     {
       "path": "Release/Modules/miao-pai.sgmodule",
@@ -1216,7 +1216,7 @@
     {
       "path": "Release/Modules/mkz.sgmodule",
       "size": 702,
-      "sha256": "f96c3e8d6e297f2d76ca47e4decdff7bc308fb17eed1c608b2775a617d04a5e6"
+      "sha256": "4b2de16d0eacd003b1a6aa50d8a6f588ac5b8777534b6a0cd55782b80260a2e3"
     },
     {
       "path": "Release/Modules/mobile-clouds.sgmodule",
@@ -1270,8 +1270,8 @@
     },
     {
       "path": "Release/Modules/netease-music.sgmodule",
-      "size": 1933,
-      "sha256": "ebb3d6c385ce2f6716572de3fb6ffca8c905402d096d20302cbf815629a69dde"
+      "size": 4366,
+      "sha256": "e202ce37fe6b52a836d4c78382df0e50d8f62ab0fe72ead14826f0d61d38696a"
     },
     {
       "path": "Release/Modules/netease-news.sgmodule",
@@ -1345,8 +1345,8 @@
     },
     {
       "path": "Release/Modules/pangguai-life.sgmodule",
-      "size": 861,
-      "sha256": "dda12ac79c157361f02de233394465cf3e6d44a5bfa746b3ffe868f4c3e1d837"
+      "size": 865,
+      "sha256": "ea1d49017fb981db64c74a841fb4f634ccab988922f08d2b07bc6fdf9e3bfdb3"
     },
     {
       "path": "Release/Modules/pcauto.sgmodule",
@@ -1381,7 +1381,7 @@
     {
       "path": "Release/Modules/picc-insurance.sgmodule",
       "size": 960,
-      "sha256": "b01fd3718a07a42e0e9e1c39006c12e5337edc4acf405eaa59f9288ae09cbdc2"
+      "sha256": "9cdef76398258f6eb8b144b2db0c4117971d739920cfb29b89ae8919351e89b9"
     },
     {
       "path": "Release/Modules/pinduoduo.sgmodule",
@@ -1405,8 +1405,8 @@
     },
     {
       "path": "Release/Modules/qi-dian.sgmodule",
-      "size": 1908,
-      "sha256": "d89ed6557688cb08156b97a29e5a9c6a7545d0f968ccc2108b62035f19b5d3ff"
+      "size": 1923,
+      "sha256": "ba42a5c03f1263402f802f5a3b0512e26b56b897f202167bab4a568b79f1215a"
     },
     {
       "path": "Release/Modules/qi-shui-music.sgmodule",
@@ -1496,7 +1496,7 @@
     {
       "path": "Release/Modules/risk-bird.sgmodule",
       "size": 619,
-      "sha256": "98d9d6b4941979d6520d70adf2e1ac5a6fcc6076220082a0b9725eb6cff7da1b"
+      "sha256": "4b292ea71f7b6109a61f57594a3472d527fd43e294e83df72500881b48756970"
     },
     {
       "path": "Release/Modules/robo-taxi.sgmodule",
@@ -1540,8 +1540,8 @@
     },
     {
       "path": "Release/Modules/sf-express.sgmodule",
-      "size": 27905,
-      "sha256": "cdc92f87f51f509aa76195f266505beb9085c69326128373c9c39c5c227844db"
+      "size": 1355,
+      "sha256": "4f0d13a46f589ef9cf9dc7676077e9e32387d2a708670c9d283562fad3f2dcfa"
     },
     {
       "path": "Release/Modules/shao-shu-pai.sgmodule",
@@ -1566,7 +1566,7 @@
     {
       "path": "Release/Modules/shu-qi-center-reader.sgmodule",
       "size": 853,
-      "sha256": "873e59cd26642b232b86f4a060763f3de8ec63685d13a71eac9ac98e51d0ab4a"
+      "sha256": "45c03283dcb8741c493f673cffabc761cc74ed0f3bda46d46b897fae601c7214"
     },
     {
       "path": "Release/Modules/si-ji-xian-shang-ying-shi.sgmodule",
@@ -1600,8 +1600,8 @@
     },
     {
       "path": "Release/Modules/soda-music.sgmodule",
-      "size": 2438,
-      "sha256": "5c419c220cd39002ec612ad5a0c76731cae043f5731412ebbf20f5f9e3ab2768"
+      "size": 2485,
+      "sha256": "36d3a630ab2ccc52dfce716c49542f435f283d79b8024e8ac471cb5c582b13ef"
     },
     {
       "path": "Release/Modules/sogou-input.sgmodule",
@@ -1625,8 +1625,8 @@
     },
     {
       "path": "Release/Modules/su-zhou-citizen-card.sgmodule",
-      "size": 694,
-      "sha256": "a64f9fc8b0c5c362987eb799ff38858924a2f4cc7769e91e7b10bd51ad9ac90e"
+      "size": 692,
+      "sha256": "9517297e0e833011a37cc6d2c0056644a5d186795898cf3dcaa8ae475a5420f1"
     },
     {
       "path": "Release/Modules/taobao-travel.sgmodule",
@@ -1675,8 +1675,8 @@
     },
     {
       "path": "Release/Modules/tencent-video.sgmodule",
-      "size": 1259,
-      "sha256": "3aae2146eb87704a5ae288d658b241cf57ff34060b33c7264b1f1d053f43ec1d"
+      "size": 1064,
+      "sha256": "178ccea2879ae83eecc5022f47125f32a0bad608b313414dd5e19cb74cc7c3f7"
     },
     {
       "path": "Release/Modules/terabox.sgmodule",
@@ -1741,7 +1741,7 @@
     {
       "path": "Release/Modules/tv-assistant.sgmodule",
       "size": 963,
-      "sha256": "04675e58b861d0a402edd99a9a690ccf12eda11efdedbc6db6376ded88c82dab"
+      "sha256": "0bb5d7286bb5dd2a849c1473e8c5176637ea3d4d29cf53b9e1e92628032e0167"
     },
     {
       "path": "Release/Modules/twitch.sgmodule",
@@ -1760,8 +1760,8 @@
     },
     {
       "path": "Release/Modules/uki.sgmodule",
-      "size": 1430,
-      "sha256": "2a7b7ade460a7dd6f60d8bc94ac0317c8dec8d7066311156bd4a889dbf8a23c4"
+      "size": 1431,
+      "sha256": "30ef9658c2b47473325b7403e8730d10cc9938cfc4c7ad9ae4d88996adb01ba6"
     },
     {
       "path": "Release/Modules/umetrip.sgmodule",
@@ -1805,8 +1805,8 @@
     },
     {
       "path": "Release/Modules/wechat-mini-programs.sgmodule",
-      "size": 14481,
-      "sha256": "6fb95f6f5e2c555f28d056cec20c5bda65fae09bd7e94631275c2b296b05bf5e"
+      "size": 14483,
+      "sha256": "b143ded51f65e2ef17db9dccc5b76b1c8a500e2b5be30c8381b2e7c95d87530d"
     },
     {
       "path": "Release/Modules/wechat-official-accounts.sgmodule",
@@ -1990,8 +1990,8 @@
     },
     {
       "path": "Release/Modules/zhuan-zhuan.sgmodule",
-      "size": 2649,
-      "sha256": "c7e820fd7b7ecdb0af6d11fbb72643d9231bb72a7b36e32d8c4272e307271905"
+      "size": 2646,
+      "sha256": "6cdb8e5a2a73a4d43814cf6b06ddae4557febc925178552a0b2815615058c054"
     },
     {
       "path": "Release/Modules/zong-heng.sgmodule",
@@ -2010,23 +2010,23 @@
     },
     {
       "path": "Release/Ronghemokuai.sgmodule",
-      "size": 2910677,
-      "sha256": "fa23e16426d0c405a123f52dd83352a4712f1d03af875e3d61119bb11b15aad0"
+      "size": 2887366,
+      "sha256": "96a84b85bb215af74b7592ebb7f09ea595c265f4e634f9b424f8bfca62b71237"
     },
     {
       "path": "Release/Rules.conf",
-      "size": 57147,
-      "sha256": "d3799f362a2250cbdfe00a933d7236c40205e5830445e6db46ca2e968f84a98d"
+      "size": 57161,
+      "sha256": "ea92b668bb242cebdbbebc38222073a811fe26bf792ca7bb3cb63f3f03dad917"
     },
     {
       "path": "Release/RulesGroup.conf",
-      "size": 57226,
-      "sha256": "5e3fa9ab667f7282f0890e08598a26d7417bd1161f3cf6da31217de0fc376291"
+      "size": 57240,
+      "sha256": "f0eccc2c4fc71623537d9891d0969c49e5ad128e868a2ff777cebba10671b055"
     },
     {
       "path": "Release/Stable/Module.sgmodule",
-      "size": 2910677,
-      "sha256": "fa23e16426d0c405a123f52dd83352a4712f1d03af875e3d61119bb11b15aad0"
+      "size": 2887366,
+      "sha256": "96a84b85bb215af74b7592ebb7f09ea595c265f4e634f9b424f8bfca62b71237"
     },
     {
       "path": "Release/Stable/README.md",
@@ -2035,18 +2035,18 @@
     },
     {
       "path": "Release/Stable/Ronghemokuai.sgmodule",
-      "size": 2910677,
-      "sha256": "fa23e16426d0c405a123f52dd83352a4712f1d03af875e3d61119bb11b15aad0"
+      "size": 2887366,
+      "sha256": "96a84b85bb215af74b7592ebb7f09ea595c265f4e634f9b424f8bfca62b71237"
     },
     {
       "path": "Release/Stable/Rules.conf",
-      "size": 57147,
-      "sha256": "d3799f362a2250cbdfe00a933d7236c40205e5830445e6db46ca2e968f84a98d"
+      "size": 57161,
+      "sha256": "ea92b668bb242cebdbbebc38222073a811fe26bf792ca7bb3cb63f3f03dad917"
     },
     {
       "path": "Release/Stable/RulesGroup.conf",
-      "size": 57226,
-      "sha256": "5e3fa9ab667f7282f0890e08598a26d7417bd1161f3cf6da31217de0fc376291"
+      "size": 57240,
+      "sha256": "f0eccc2c4fc71623537d9891d0969c49e5ad128e868a2ff777cebba10671b055"
     },
     {
       "path": "Web/README.md",
@@ -2055,8 +2055,8 @@
     },
     {
       "path": "Web/catalog.md",
-      "size": 102965,
-      "sha256": "20e4775e0bbc0126019c6306e83bb68d334be00b394b0af29038faaeae6ccc07"
+      "size": 102968,
+      "sha256": "3e3604ce0bc42673f37c24527614b07d9278dcfcaac50d4031a5a94a1c7a9252"
     },
     {
       "path": "Web/index.html",
@@ -2065,8 +2065,8 @@
     },
     {
       "path": "Web/modules.html",
-      "size": 401454,
-      "sha256": "7774f70e7f3c77c04c6db0819bc0d789c750c0efb75f645634a502bda79c793d"
+      "size": 401457,
+      "sha256": "3dba3c31bf774d3e3e70b88aebbda977ec9465a959add7c3d498ae9d1cf36524"
     },
     {
       "path": "Web/registry.md",
@@ -2075,8 +2075,8 @@
     },
     {
       "path": "Web/release-links.json",
-      "size": 147234,
-      "sha256": "022c58ee9ddb03f840140e9acd4dceb2b32016511f1badb9c81cc183f93d567e"
+      "size": 147237,
+      "sha256": "4efc0f57450a4fb8e4f2c2451cacd9ee724b4505345666fe88a8d814f0045ff5"
     },
     {
       "path": "Web/remotes.md",
@@ -2085,8 +2085,8 @@
     },
     {
       "path": "Windows/v2rayN/GrandpaNiu-v2rayN-custom-routing.json",
-      "size": 32763,
-      "sha256": "78437ffa60152f5ba4f1eb4bbb74fa63963a5953096cd77e1ce1a6ee719fd6f5"
+      "size": 32788,
+      "sha256": "cb0bf5f482394c1fd8669efde18f6c0551527f80b3b13f1f1bed7949e08f32bf"
     },
     {
       "path": "Windows/v2rayN/README.md",

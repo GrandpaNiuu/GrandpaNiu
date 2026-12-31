@@ -11,7 +11,7 @@ DOMAIN,saad.ms.zhangyue.net,REJECT
 ^https://(webboot\.zhangyue\.com|ih2\.ireader\.com)/zybk/api/pop/index\? - reject-dict
 ^https://(webboot\.zhangyue\.com|ih2\.ireader\.com)/zyapi/bookstore/user/mytab\? - reject-dict
 ^https://(webboot\.zhangyue\.com|ih2\.ireader\.com)/zyboot/activity/mytab\? - reject-dict
-https://(webboot\.zhangyue\.com|ih2\.ireader\.com)/zyam/app/app\.php\? - reject-dict
+^https://(webboot\.zhangyue\.com|ih2\.ireader\.com)/zyam/app/app\.php\? - reject-dict
 
 [Body Rewrite]
 http-response-jq ^https://(webboot\.zhangyue\.com|ih2\.ireader\.com)/zybook4/iphone/u/p/api\.php\? 'del(.Splash)'

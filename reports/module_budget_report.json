@@ -2,15 +2,15 @@
   "status": "passed",
   "errors": [],
   "module": {
-    "bytes": 2910677,
+    "bytes": 2887366,
     "max_bytes": 3500000,
-    "lines": 2779,
+    "lines": 2782,
     "max_lines": 3300,
-    "active_lines": 2771,
+    "active_lines": 2774,
     "max_default_line_chars": 50000
   },
   "section_counts": {
-    "Body Rewrite": 1444,
+    "Body Rewrite": 1447,
     "Header Rewrite": 2,
     "MITM": 1,
     "Map Local": 37,
@@ -50,7 +50,7 @@
   },
   "longest_lines": [
     {
-      "line": 2699,
+      "line": 2702,
       "section": "Map Local",
       "chars": 2269910,
       "sha256": "1130e43c8c291b6659d890229dd5093472283e60ed6141b86d14334cf9194a93",
@@ -58,7 +58,7 @@
       "exception_id": "xiaojukeji-charge-map-local"
     },
     {
-      "line": 2173,
+      "line": 2176,
       "section": "Body Rewrite",
       "chars": 29975,
       "sha256": "150840c15f2af145d81a67326a61bebdbae62e7c405debbdef7a0147f009e4a3",
@@ -66,19 +66,19 @@
       "exception_id": null
     },
     {
-      "line": 2716,
-      "section": "Map Local",
-      "chars": 26300,
-      "sha256": "47c6f638ca9aaf1b080fd68929cbd0c4eaf7df0da8681959beb3a00cea2f3015",
-      "prefix": "(?:^https://ucmp(-static)?\\.sf-express\\.com/proxy/ccspBase/module-config/(login/)?query\\?) data-type=json data=\"{\\\"versi",
-      "exception_id": null
-    },
-    {
-      "line": 2779,
+      "line": 2782,
       "section": "MITM",
       "chars": 22504,
       "sha256": "0fcd7bc5ee77983f9104004166c820a2e0f41c8f45796ec0d9ad9a72713427c5",
       "prefix": "hostname = %APPEND% spclient.wg.spotify.com,*.spclient.spotify.com,youtubei.googleapis.com,acs.m.goofish.com,acs.m.taoba",
+      "exception_id": null
+    },
+    {
+      "line": 1240,
+      "section": "URL Rewrite",
+      "chars": 5999,
+      "sha256": "fd304722760fb9efed5c73816709fa64990546cf8a2a47cdbccee67c4fc10f94",
+      "prefix": "(?:^https://(webboot\\.zhangyue\\.com|ih2\\.ireader\\.com)/zyboot/activity/mytab\\?)|(?:^https://(webboot\\.zhangyue\\.com|ih2\\",
       "exception_id": null
     },
     {
@@ -87,14 +87,6 @@
       "chars": 5998,
       "sha256": "3c62a94e160cef4103a6dc48690543f670bf87fe3c40f844897a9bfc3f7a29b1",
       "prefix": "(?:^https?:\\/\\/userapi\\.qiekj\\.com\\/integralRecord\\/integralDailStatistics$)|(?:^https?:\\/\\/userapi\\.qiekj\\.com\\/local-l",
-      "exception_id": null
-    },
-    {
-      "line": 1240,
-      "section": "URL Rewrite",
-      "chars": 5998,
-      "sha256": "805168f99c273bb1f40e8cfe2694c9ed62918ed2fcea4a65dbc8138b2dd4bc04",
-      "prefix": "(?:^https://(webboot\\.zhangyue\\.com|ih2\\.ireader\\.com)/zyboot/activity/mytab\\?)|(?:https://(webboot\\.zhangyue\\.com|ih2\\.",
       "exception_id": null
     },
     {
@@ -128,6 +120,14 @@
       "sha256": "c0df5f9c00a21c57a4975786c79904ea96fc61fad4c1a57f25c28aab78c9bac3",
       "prefix": "(?:^https://magev6\\.if\\.qidian\\.com/argus/api/v1/booksearch/hotWords\\?)|(?:^https://magev6\\.if\\.qidian\\.com/argus/api/v1",
       "exception_id": null
+    },
+    {
+      "line": 1226,
+      "section": "URL Rewrite",
+      "chars": 5984,
+      "sha256": "cb7db3b7e049b9eb4bf1c7c4c5aee4989de09c4ab0af240e1b3edc57754b6533",
+      "prefix": "(?:^https?:\\/\\/(webboot\\.zhangyue\\.com|ih2\\.ireader\\.com)\\/zybk\\/api\\/pop\\/index\\?)|(?:^https?:\\/\\/(webboot\\.zhangyue\\.c",
+      "exception_id": null
     }
   ],
   "exception_matches": {
@@ -143,7 +143,7 @@
       "reason": "Existing auto-synced Xiaojukeji Charge JavaScript payload; preserve until an equivalent Shadowrocket resource form is proven."
     }
   ],
-  "generated_at": "2026-12-31T14:58:53.769471Z",
+  "generated_at": "2026-12-31T15:01:29.870448Z",
   "module_path": "Release/Ronghemokuai.sgmodule",
   "config_path": "Rewrite/Generator/module-budgets.json"
 }

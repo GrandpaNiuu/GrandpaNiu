@@ -16,7 +16,7 @@
       "risk": "high",
       "backup": true,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "12306",
@@ -28,7 +28,7 @@
       "risk": "high",
       "backup": true,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "updated"
     },
     {
       "id": "123pan",
@@ -136,7 +136,7 @@
       "risk": "medium",
       "backup": true,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "36-kr",
@@ -148,7 +148,7 @@
       "risk": "medium",
       "backup": true,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "updated"
     },
     {
       "id": "360-child-guard",
@@ -172,7 +172,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "365-calendar",
@@ -220,7 +220,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "555-dy",
@@ -232,7 +232,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "58-auto",
@@ -280,7 +280,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "acfun",
@@ -352,7 +352,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "ali-yun-drive",
@@ -364,7 +364,7 @@
       "risk": "high",
       "backup": true,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "all-football",
@@ -424,7 +424,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "updated"
     },
     {
       "id": "baby-tree",
@@ -436,7 +436,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "updated"
     },
     {
       "id": "baby-tree-parenting",
@@ -496,7 +496,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "baidu-map",
@@ -508,7 +508,7 @@
       "risk": "high",
       "backup": true,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "updated"
     },
     {
       "id": "baidu-net-disk",
@@ -520,7 +520,7 @@
       "risk": "high",
       "backup": true,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "baidu-photo",
@@ -532,7 +532,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "baidu-translation",
@@ -640,7 +640,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "betty-kitchen",
@@ -664,7 +664,7 @@
       "risk": "high",
       "backup": true,
       "upstream_project": "kokoryh/Sparkle",
-      "last_sync_mode": "unchanged"
+      "last_sync_mode": "updated"
     },
     {
       "id": "bilibili-comic",
@@ -676,7 +676,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "updated"
     },
     {
       "id": "bing",
@@ -712,7 +712,7 @@
       "risk": "high",
       "backup": true,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "blued",
@@ -748,7 +748,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "updated"
     },
     {
       "id": "boo-hee",
@@ -760,7 +760,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "updated"
     },
     {
       "id": "cai-jing-za-zhi",
@@ -808,7 +808,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "updated"
     },
     {
       "id": "caiyun-weather",
@@ -844,7 +844,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "updated"
     },
     {
       "id": "cclive",
@@ -856,7 +856,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "cece",
@@ -868,7 +868,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "updated"
     },
     {
       "id": "chao-ji-ke-cheng-biao",
@@ -916,7 +916,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "china-unicom",
@@ -940,7 +940,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "updated"
     },
     {
       "id": "ci-wei-mao-yue-du",
@@ -988,7 +988,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "coolapk",
@@ -1036,7 +1036,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "da-shi-xiong",
@@ -1060,7 +1060,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "damai",
@@ -1072,7 +1072,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "dang-dang",
@@ -1120,7 +1120,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "di-di",
@@ -1132,7 +1132,7 @@
       "risk": "high",
       "backup": true,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "updated"
     },
     {
       "id": "di-duan-ying-shi",
@@ -1168,7 +1168,7 @@
       "risk": "high",
       "backup": true,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "didi",
@@ -1192,7 +1192,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "updated"
     },
     {
       "id": "ding-xiang-doctor",
@@ -1228,7 +1228,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "dlabel",
@@ -1240,7 +1240,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "dlabel-cloud-tag",
@@ -1276,7 +1276,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "douban-read",
@@ -1288,7 +1288,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "douyin",
@@ -1312,7 +1312,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "updated"
     },
     {
       "id": "dragon-read",
@@ -1324,7 +1324,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "updated"
     },
     {
       "id": "dreame",
@@ -1336,7 +1336,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "updated"
     },
     {
       "id": "dubbing-show",
@@ -1348,7 +1348,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "updated"
     },
     {
       "id": "dui-tang",
@@ -1360,7 +1360,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "eastday",
@@ -1384,7 +1384,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "etouch-ecalendar",
@@ -1396,7 +1396,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "facebook",
@@ -1444,7 +1444,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "fei-ke-cha-guan",
@@ -1468,7 +1468,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "updated"
     },
     {
       "id": "feng-huang-xiu",
@@ -1492,7 +1492,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "finance-news",
@@ -1504,7 +1504,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "flea-market",
@@ -1516,7 +1516,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "flightradar24",
@@ -1540,7 +1540,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "updated"
     },
     {
       "id": "foodie",
@@ -1552,7 +1552,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "updated"
     },
     {
       "id": "funshion",
@@ -1588,7 +1588,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "go-com",
@@ -1636,7 +1636,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "hanju-tv",
@@ -1660,7 +1660,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "hao-hao-zhu",
@@ -1732,7 +1732,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "hkdou-yin",
@@ -1744,7 +1744,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "updated"
     },
     {
       "id": "hong-ban-bao",
@@ -1816,7 +1816,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "huxiu",
@@ -1828,7 +1828,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "huya",
@@ -1852,7 +1852,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "updated"
     },
     {
       "id": "i-qi-yi-video",
@@ -1864,7 +1864,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "updated"
     },
     {
       "id": "i-reader",
@@ -1876,7 +1876,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "updated"
     },
     {
       "id": "i-reader-dejian",
@@ -1888,7 +1888,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "updated"
     },
     {
       "id": "ithome",
@@ -1936,7 +1936,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "ji-he-wang",
@@ -1960,7 +1960,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "jia-xiao-drive",
@@ -1972,7 +1972,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "jia-xiao-yi-dian-tong",
@@ -2032,7 +2032,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "updated"
     },
     {
       "id": "kan-dong-fang",
@@ -2080,7 +2080,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "keep",
@@ -2116,7 +2116,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "kingdee-my-money",
@@ -2128,7 +2128,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "kingsoft-power-word",
@@ -2152,7 +2152,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "kou-dai-xiao-yuan",
@@ -2176,7 +2176,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "ku-gou-music",
@@ -2200,7 +2200,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "ku6",
@@ -2236,7 +2236,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "kuai-dong-baike",
@@ -2260,7 +2260,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "updated"
     },
     {
       "id": "kuai-kan",
@@ -2284,7 +2284,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "updated"
     },
     {
       "id": "kuai-le-guang-bo",
@@ -2308,7 +2308,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "kuaishou",
@@ -2332,7 +2332,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "kuwo",
@@ -2344,7 +2344,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "updated"
     },
     {
       "id": "kwai-videoeditor",
@@ -2356,7 +2356,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "lai-dian",
@@ -2488,7 +2488,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "updated"
     },
     {
       "id": "linkedin",
@@ -2512,7 +2512,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "lofter",
@@ -2536,7 +2536,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "lu-ban-dao-jia",
@@ -2560,7 +2560,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "lv-fa-shi-ying-di",
@@ -2608,7 +2608,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "updated"
     },
     {
       "id": "ma-ka-long-wan-tu",
@@ -2668,7 +2668,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "updated"
     },
     {
       "id": "mail-master",
@@ -2680,7 +2680,7 @@
       "risk": "high",
       "backup": true,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "mama",
@@ -2716,7 +2716,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "updated"
     },
     {
       "id": "mei-ri-jing-xuan",
@@ -2740,7 +2740,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "mei-tu",
@@ -2752,7 +2752,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "mei-yan-xiang-ji",
@@ -2776,7 +2776,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "updated"
     },
     {
       "id": "meituan",
@@ -2800,7 +2800,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "mgtv",
@@ -2824,7 +2824,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "updated"
     },
     {
       "id": "miao-pai",
@@ -2848,7 +2848,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "mijia",
@@ -2884,7 +2884,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "updated"
     },
     {
       "id": "mobile-clouds",
@@ -2896,7 +2896,7 @@
       "risk": "high",
       "backup": true,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "moe-girl-wiki",
@@ -2908,7 +2908,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "moji-weather",
@@ -2944,7 +2944,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "nai-fei-ying-shi",
@@ -2968,7 +2968,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "naver",
@@ -2992,7 +2992,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "netease-mail",
@@ -3016,7 +3016,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "QingRex/LoonKissSurge",
-      "last_sync_mode": "unchanged"
+      "last_sync_mode": "updated"
     },
     {
       "id": "netease-news",
@@ -3028,7 +3028,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "updated"
     },
     {
       "id": "new-relic",
@@ -3088,7 +3088,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "one",
@@ -3124,7 +3124,7 @@
       "risk": "medium",
       "backup": true,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "oschina",
@@ -3196,7 +3196,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "updated"
     },
     {
       "id": "pcauto",
@@ -3220,7 +3220,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "phoenix-new-media",
@@ -3268,7 +3268,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "picc-insurance",
@@ -3280,7 +3280,7 @@
       "risk": "medium",
       "backup": true,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "updated"
     },
     {
       "id": "pinduoduo",
@@ -3304,7 +3304,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "pptv",
@@ -3328,7 +3328,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "qi-dian",
@@ -3340,7 +3340,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "updated"
     },
     {
       "id": "qi-shui-music",
@@ -3364,7 +3364,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "qilu",
@@ -3400,7 +3400,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "updated"
     },
     {
       "id": "qqmusic",
@@ -3436,7 +3436,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "quan-min-ge-ge",
@@ -3484,7 +3484,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "railway12306",
@@ -3532,7 +3532,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "ri-ri-zhu",
@@ -3556,7 +3556,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "updated"
     },
     {
       "id": "robo-taxi",
@@ -3568,7 +3568,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "roborock",
@@ -3580,7 +3580,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "rqrun",
@@ -3592,7 +3592,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "safety-home",
@@ -3604,7 +3604,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "san-lian-zhong-du",
@@ -3640,7 +3640,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "seven-cat",
@@ -3652,7 +3652,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "sf-express",
@@ -3664,7 +3664,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "updated"
     },
     {
       "id": "shao-shu-pai",
@@ -3700,7 +3700,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "shou-yin-tong-merchant",
@@ -3712,7 +3712,7 @@
       "risk": "high",
       "backup": true,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "shu-qi-center-reader",
@@ -3724,7 +3724,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "updated"
     },
     {
       "id": "si-ji-xian-shang-ying-shi",
@@ -3760,7 +3760,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "snapchat",
@@ -3784,7 +3784,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "updated"
     },
     {
       "id": "snowball",
@@ -3796,7 +3796,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "soda-music",
@@ -3808,7 +3808,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "updated"
     },
     {
       "id": "sogou-input",
@@ -3868,7 +3868,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "updated"
     },
     {
       "id": "taobao",
@@ -3892,7 +3892,7 @@
       "risk": "high",
       "backup": true,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "taopiaopiao",
@@ -3904,7 +3904,7 @@
       "risk": "high",
       "backup": true,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "tap-tap",
@@ -3928,7 +3928,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "tencent-games",
@@ -3988,7 +3988,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "updated"
     },
     {
       "id": "terabox",
@@ -4096,7 +4096,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "tube-max",
@@ -4108,7 +4108,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "tui-lan",
@@ -4132,7 +4132,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "tv-assistant",
@@ -4144,7 +4144,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "updated"
     },
     {
       "id": "twitch",
@@ -4180,7 +4180,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "uki",
@@ -4192,7 +4192,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "updated"
     },
     {
       "id": "umetrip",
@@ -4216,7 +4216,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "vgtime",
@@ -4240,7 +4240,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "wa-cai-ji-zhang",
@@ -4252,7 +4252,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "wall-street-cn",
@@ -4276,7 +4276,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "wasu-tv",
@@ -4312,7 +4312,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "updated"
     },
     {
       "id": "wechat-official-accounts",
@@ -4324,7 +4324,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "weibo",
@@ -4348,7 +4348,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "weimai",
@@ -4360,7 +4360,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "weread",
@@ -4384,7 +4384,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "wps",
@@ -4396,7 +4396,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "wuta-camera",
@@ -4408,7 +4408,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "xfuse",
@@ -4420,7 +4420,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "xia-chu-fang",
@@ -4432,7 +4432,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "xiao-can",
@@ -4444,7 +4444,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "xiao-hei-he",
@@ -4456,7 +4456,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "xiaojukeji-charge",
@@ -4468,7 +4468,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "xiaomi-speaker",
@@ -4480,7 +4480,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "xiaopeng",
@@ -4528,7 +4528,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "yahoo",
@@ -4552,7 +4552,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "yiche",
@@ -4576,7 +4576,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "youdao-dict",
@@ -4588,7 +4588,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "youdao-note",
@@ -4600,7 +4600,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "youdao-trans",
@@ -4612,7 +4612,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "youku",
@@ -4648,7 +4648,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "yueyou",
@@ -4660,7 +4660,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "updated"
     },
     {
       "id": "yy-voice",
@@ -4672,7 +4672,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "updated"
     },
     {
       "id": "yyvoice-tool",
@@ -4684,7 +4684,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "zaker",
@@ -4696,7 +4696,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "zdm",
@@ -4720,7 +4720,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "updated"
     },
     {
       "id": "zhihu",
@@ -4744,7 +4744,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "updated"
     },
     {
       "id": "zong-heng",
@@ -4756,7 +4756,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "zui-you",
@@ -4768,7 +4768,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "Kelee PluginHub",
-      "last_sync_mode": "fetch-failed"
+      "last_sync_mode": "updated"
     },
     {
       "id": "zuoyebang",

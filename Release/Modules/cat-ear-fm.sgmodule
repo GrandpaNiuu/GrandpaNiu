@@ -11,7 +11,7 @@
 
 [Body Rewrite]
 http-response-jq ^https://app\.missevan\.com/site/launch\? 'del(.info.splash,.info.splash_ready)'
-http-response-jq ^https://app\.missevan\.com/site/config$ 'del(.info.tab_bar_live,.0,.info.enable_tab_bar_live_notice,.false,.info.teenager_popup_mode,.0)'
+http-response-jq ^https://app\.missevan\.com/site/config$ 'del(.info.tab_bar_live,["0"],.info.enable_tab_bar_live_notice,.false,.info.teenager_popup_mode,["0"])'
 http-response-jq ^https://app\.missevan\.com/site/config$ 'del(.info.httpdns,.info.homepage_top_task_button)'
 http-response-jq ^https://app\.missevan\.com/site/config$ '.info.cronet |= (fromjson | .quic=false | tojson)'
 http-response-jq ^https://app\.missevan\.com/site/tabs\? '.info.tabs |= map(select(.title as $t | ["直播", "发现", "广播剧", "听书", "分类"] | index($t) != null))'

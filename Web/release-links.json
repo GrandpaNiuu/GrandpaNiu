@@ -75,7 +75,7 @@
       "file": "Release/Modules/bilibili.sgmodule",
       "source": "Rewrite/Sources/Apps/bilibili.conf",
       "capability": "deep",
-      "sections": "Rule:35, Body Rewrite:18, Map Local:8, Script:7, MITM:1",
+      "sections": "Rule:35, Body Rewrite:21, Map Local:8, Script:8, MITM:1",
       "raw_url": "https://raw.githubusercontent.com/GrandpaNiuu/GrandpaNiu/main/Release/Modules/bilibili.sgmodule"
     },
     {
@@ -139,7 +139,7 @@
       "file": "Release/Modules/netease-music.sgmodule",
       "source": "Rewrite/Sources/Apps/netease-music.conf",
       "capability": "deep",
-      "sections": "Rule:3, Map Local:6, MITM:1",
+      "sections": "Rule:3, Map Local:6, Script:7, MITM:1",
       "raw_url": "https://raw.githubusercontent.com/GrandpaNiuu/GrandpaNiu/main/Release/Modules/netease-music.sgmodule"
     },
     {
@@ -2754,8 +2754,8 @@
       "name": "GrandpaNiu 腾讯视频 Source",
       "file": "Release/Modules/tencent-video.sgmodule",
       "source": "Rewrite/Sources/Apps/tencent-video.conf",
-      "capability": "deep",
-      "sections": "Rule:16, URL Rewrite:1, Script:1, MITM:1",
+      "capability": "rewrite",
+      "sections": "Rule:16, URL Rewrite:1, MITM:1",
       "raw_url": "https://raw.githubusercontent.com/GrandpaNiuu/GrandpaNiu/main/Release/Modules/tencent-video.sgmodule"
     },
     {

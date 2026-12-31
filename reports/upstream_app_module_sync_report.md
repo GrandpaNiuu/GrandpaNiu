@@ -1,24 +1,82 @@
 # Upstream App Module Sync Report
 
-- generated: 2026-10-30T21:35:08Z
+- generated: 2026-12-31T15:01:21Z
 - modules: 398
 - enabled: 390
 - direct_commit: 390
-- updated: 1
-- skipped: 397
+- updated: 60
+- skipped: 338
 - blocked: 0
 - errors: 0
 
 ## Updated
 | id | upstream | backup | source |
 | --- | --- | --- | --- |
+| 12306 | 12306去广告 | backup/upstream-app-modules/12306/20261231-150041.conf | https://kelee.one/Tool/Loon/Lpx/12306_remove_ads.lpx |
+| 36-kr | 36氪去广告 | backup/upstream-app-modules/36-kr/20261231-150041.conf | https://kelee.one/Tool/Loon/Lpx/36Kr_remove_ads.lpx |
+| auto-home | 汽车之家去广告 |  | https://kelee.one/Tool/Loon/Lpx/AutoHome_remove_ads.lpx |
+| baby-tree | 宝宝树孕育去广告 |  | https://kelee.one/Tool/Loon/Lpx/BabyTree_remove_ads.lpx |
+| baidu-map | 百度地图去广告 | backup/upstream-app-modules/baidu-map/20261231-150041.conf | https://kelee.one/Tool/Loon/Lpx/BaiduMap_remove_ads.lpx |
+| bilibili | 哔哩哔哩增强 | backup/upstream-app-modules/bilibili/20261231-150041.conf | https://raw.githubusercontent.com/kokoryh/Sparkle/master/release/surge/module/bilibili.sgmodule |
+| bilibili-comic | 哔哩哔哩漫画去广告 |  | https://kelee.one/Tool/Loon/Lpx/BiliComic_remove_ads.lpx |
+| bodian-music | 波点音乐去广告 |  | https://kelee.one/Tool/Loon/Lpx/BodianMusic_remove_ads.lpx |
+| boo-hee | 薄荷健康去广告 |  | https://kelee.one/Tool/Loon/Lpx/BooHee_remove_ads.lpx |
+| caixin-media | 财新去广告 |  | https://kelee.one/Tool/Loon/Lpx/CaixinMedia_remove_ads.lpx |
+| cat-ear-fm | 猫耳FM去广告 |  | https://kelee.one/Tool/Loon/Lpx/CatEarFM_remove_ads.lpx |
+| cece | 测测去广告 |  | https://kelee.one/Tool/Loon/Lpx/Cece_remove_ads.lpx |
+| chuzhan | 触站去广告 |  | https://kelee.one/Tool/Loon/Lpx/Chuzhan_remove_ads.lpx |
+| di-di | 滴滴去广告 | backup/upstream-app-modules/di-di/20261231-150041.conf | https://kelee.one/Tool/Loon/Lpx/DiDi_remove_ads.lpx |
+| digital-heartbeat | 数字心动去广告 |  | https://kelee.one/Tool/Loon/Lpx/DigitalHeartbeat_remove_ads.lpx |
 | douyin | 抖音 |  | https://raw.githubusercontent.com/fmz200/wool_scripts/main/QuantumultX/rewrite/split/partD/TikTok.snippet |
+| douyu | 斗鱼去广告 |  | https://kelee.one/Tool/Loon/Lpx/Douyu_remove_ads.lpx |
+| dragon-read | 番茄小说去广告 |  | https://kelee.one/Tool/Loon/Lpx/DragonRead_remove_ads.lpx |
+| dreame | DREAME去广告 |  | https://kelee.one/Tool/Loon/Lpx/DREAME_remove_ads.lpx |
+| dubbing-show | 配音秀去广告 |  | https://kelee.one/Tool/Loon/Lpx/DubbingShow_remove_ads.lpx |
+| fen-bi | 粉笔去广告 |  | https://kelee.one/Tool/Loon/Lpx/FenBi_remove_ads.lpx |
+| flyer-tea | 飞客去广告 |  | https://kelee.one/Tool/Loon/Lpx/FlyerTea_remove_ads.lpx |
+| foodie | Foodie去广告 |  | https://kelee.one/Tool/Loon/Lpx/Foodie_remove_ads.lpx |
+| hkdou-yin | 香港抖音去广告 |  | https://kelee.one/Tool/Loon/Lpx/HKDouYin_remove_ads.lpx |
+| i-mai-cai | 小象超市去广告 |  | https://kelee.one/Tool/Loon/Lpx/iMaiCai_remove_ads.lpx |
+| i-qi-yi-video | 爱奇艺去广告 |  | https://kelee.one/Tool/Loon/Lpx/iQiYi_Video_remove_ads.lpx |
+| i-reader | 掌阅去广告 |  | https://kelee.one/Tool/Loon/Lpx/iReader_remove_ads.lpx |
+| i-reader-dejian | 得间小说去广告 |  | https://kelee.one/Tool/Loon/Lpx/iReaderDejian_remove_ads.lpx |
+| jump | Jump去广告 |  | https://kelee.one/Tool/Loon/Lpx/Jump_remove_ads.lpx |
+| kuai-dui-zuo-ye | 快对去广告 |  | https://kelee.one/Tool/Loon/Lpx/KuaiDuiZuoYe_remove_ads.lpx |
+| kuai-kan-comic | 快看漫画去广告 |  | https://kelee.one/Tool/Loon/Lpx/KuaiKanComic_remove_ads.lpx |
+| kuwo | 酷我音乐去广告 |  | https://kelee.one/Tool/Loon/Lpx/Kuwo_remove_ads.lpx |
+| line | Line去广告 |  | https://kelee.one/Tool/Loon/Lpx/Line_remove_ads.lpx |
+| ma-feng-wo | 马蜂窝去广告 |  | https://kelee.one/Tool/Loon/Lpx/MaFengWo_remove_ads.lpx |
+| mai-mai | 脉脉去广告 |  | https://kelee.one/Tool/Loon/Lpx/MaiMai_remove_ads.lpx |
+| meet-you | 美柚去广告 |  | https://kelee.one/Tool/Loon/Lpx/MeetYou_remove_ads.lpx |
+| meitu-myxj | 美颜相机去广告 |  | https://kelee.one/Tool/Loon/Lpx/MeituMYXJ_remove_ads.lpx |
+| mi-ho-yo-bbs | 米游社去广告 |  | https://kelee.one/Tool/Loon/Lpx/miHoYoBBS_remove_ads.lpx |
+| mkz | 漫客栈去广告 |  | https://kelee.one/Tool/Loon/Lpx/MKZ_remove_ads.lpx |
+| netease-music | 去广告 - 网易云音乐 |  | https://raw.githubusercontent.com/QingRex/LoonKissSurge/main/Surge/Official/%E7%BD%91%E6%98%93%E4%BA%91%E9%9F%B3%E4%B9%90%E5%8E%BB%E5%B9%BF%E5%91%8A.official.sgmodule |
+| netease-news | 网易新闻去广告 |  | https://kelee.one/Tool/Loon/Lpx/NeteaseNews_remove_ads.lpx |
+| pangguai-life | 胖乖生活去广告 |  | https://kelee.one/Tool/Loon/Lpx/PangguaiLife_remove_ads.lpx |
+| picc-insurance | 中国人保去广告 | backup/upstream-app-modules/picc-insurance/20261231-150041.conf | https://kelee.one/Tool/Loon/Lpx/PICC_Insurance_remove_ads.lpx |
+| qi-dian | 起点读书去广告 |  | https://kelee.one/Tool/Loon/Lpx/QiDian_remove_ads.lpx |
+| qqksong | 全民K歌去广告 |  | https://kelee.one/Tool/Loon/Lpx/QQKSong_remove_ads.lpx |
+| risk-bird | 风鸟去广告 |  | https://kelee.one/Tool/Loon/Lpx/RiskBird_remove_ads.lpx |
+| sf-express | 顺丰速运去广告 |  | https://kelee.one/Tool/Loon/Lpx/SF-Express_remove_ads.lpx |
+| shu-qi-center-reader | 书旗小说去广告 |  | https://kelee.one/Tool/Loon/Lpx/ShuQiCenterReader_remove_ads.lpx |
+| snow-camera | B612咔叽去广告 |  | https://kelee.one/Tool/Loon/Lpx/SnowCamera_remove_ads.lpx |
+| soda-music | 汽水音乐去广告 |  | https://kelee.one/Tool/Loon/Lpx/SodaMusic_remove_ads.lpx |
+| su-zhou-citizen-card | 智慧苏州去广告 |  | https://kelee.one/Tool/Loon/Lpx/SuZhouCitizenCard_remove_ads.lpx |
+| tencent-video | 腾讯视频去广告 |  | https://kelee.one/Tool/Loon/Lpx/Tencent_Video_remove_ads.lpx |
+| tv-assistant | 乐播投屏去广告 |  | https://kelee.one/Tool/Loon/Lpx/TV_Assistant_remove_ads.lpx |
+| uki | Uki去广告 |  | https://kelee.one/Tool/Loon/Lpx/Uki_remove_ads.lpx |
+| wechat-mini-programs | 微信小程序去广告 |  | https://kelee.one/Tool/Loon/Lpx/WexinMiniPrograms_Remove_ads.lpx |
+| yueyou | 阅友去广告 |  | https://kelee.one/Tool/Loon/Lpx/Yueyou_remove_ads.lpx |
+| yy-voice | YY去广告 |  | https://kelee.one/Tool/Loon/Lpx/YY_Voice_remove_ads.lpx |
+| zhi-lian-zhao-pin | 智联招聘去广告 |  | https://kelee.one/Tool/Loon/Lpx/ZhiLianZhaoPin_remove_ads.lpx |
+| zhuan-zhuan | 转转去广告 |  | https://kelee.one/Tool/Loon/Lpx/ZhuanZhuan_remove_ads.lpx |
+| zui-you | 最右去广告 |  | https://kelee.one/Tool/Loon/Lpx/ZuiYou_remove_ads.lpx |
 
 ## Skipped
 | id | reason |
 | --- | --- |
-| 123-net-work-disk | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
-| 12306 | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
+| 123-net-work-disk | unchanged |
 | 123pan | unchanged |
 | 17173-game | unchanged |
 | 178-game | unchanged |
@@ -27,40 +85,36 @@
 | 21-economic-net | unchanged |
 | 2345-weather-king | unchanged |
 | 2345-web-navigation | unchanged |
-| 2bulu | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
-| 36-kr | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
+| 2bulu | unchanged |
 | 360-child-guard | unchanged |
-| 360-smart-camera | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
+| 360-smart-camera | unchanged |
 | 365-calendar | unchanged |
 | 39-health | unchanged |
 | 51-cto | unchanged |
-| 51-job | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
-| 555-dy | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
+| 51-job | unchanged |
+| 555-dy | unchanged |
 | 58-auto | unchanged |
 | 58-tong-cheng | unchanged |
 | 9-game | unchanged |
-| 91160 | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
+| 91160 | unchanged |
 | acfun | unchanged |
 | ai-mei-ju | unchanged |
 | ai-pai | unchanged |
 | ai-si-assistant | unchanged |
 | ai-yue-shu-xiang | unchanged |
-| aiinquiry | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
-| ali-yun-drive | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
+| aiinquiry | unchanged |
+| ali-yun-drive | unchanged |
 | all-football | unchanged |
 | amap | unchanged |
 | aol | unchanged |
 | appso | unchanged |
-| auto-home | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
-| baby-tree | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
 | baby-tree-parenting | unchanged |
 | bahamut-anime | unchanged |
 | baicizhan | unchanged |
 | baidu | unchanged |
-| baidu-input-method | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
-| baidu-map | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
-| baidu-net-disk | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
-| baidu-photo | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
+| baidu-input-method | unchanged |
+| baidu-net-disk | unchanged |
+| baidu-photo | unchanged |
 | baidu-translation | unchanged |
 | baidu-wenku | unchanged |
 | baidupan | unchanged |
@@ -69,149 +123,123 @@
 | bao-mi-hua | unchanged |
 | baofeng-player | unchanged |
 | bbc | unchanged |
-| beike | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
+| beike | unchanged |
 | betty-kitchen | unchanged |
-| bilibili | unchanged |
-| bilibili-comic | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
 | bing | unchanged |
 | biquge | unchanged |
-| bitqiu-pan | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
+| bitqiu-pan | unchanged |
 | blued | unchanged |
 | bo-luo-bao-light-novel | unchanged |
-| bodian-music | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
-| boo-hee | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
 | cai-jing-za-zhi | unchanged |
 | cai-lian-she | unchanged |
 | cainiao | unchanged |
-| caixin-media | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
 | caiyun-weather | unchanged |
 | camera360 | unchanged |
-| cat-ear-fm | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
-| cclive | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
-| cece | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
+| cclive | unchanged |
 | chao-ji-ke-cheng-biao | unchanged |
 | chao-xing-xue-xi-tong | unchanged |
 | che-lai-le | unchanged |
-| cheng-fen-miao | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
+| cheng-fen-miao | unchanged |
 | china-unicom | unchanged |
-| chuzhan | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
 | ci-wei-mao-yue-du | unchanged |
 | clicli | unchanged |
 | cnn | unchanged |
-| cool-apk | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
+| cool-apk | unchanged |
 | coolapk | unchanged |
 | crunchyroll | unchanged |
 | csdn | unchanged |
-| csg | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
+| csg | unchanged |
 | da-shi-xiong | unchanged |
-| daily | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
-| damai | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
+| daily | unchanged |
+| damai | unchanged |
 | dang-dang | unchanged |
 | dang-dang-reading | unchanged |
 | dao-meng-kong-jian | unchanged |
-| dewu | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
-| di-di | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
+| dewu | unchanged |
 | di-duan-ying-shi | unchanged |
 | dian-shi-jia | unchanged |
-| dida-pinche-taxi | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
+| dida-pinche-taxi | unchanged |
 | didi | unchanged |
-| digital-heartbeat | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
 | ding-xiang-doctor | unchanged |
 | ding-xiang-yuan | unchanged |
-| dingdong-maicai | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
-| dlabel | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
+| dingdong-maicai | unchanged |
+| dlabel | unchanged |
 | dlabel-cloud-tag | unchanged |
 | dong-hua-feng | unchanged |
-| dou-ban | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
-| douban-read | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
-| douyu | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
-| dragon-read | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
-| dreame | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
-| dubbing-show | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
-| dui-tang | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
+| dou-ban | unchanged |
+| douban-read | unchanged |
+| dui-tang | unchanged |
 | eastday | unchanged |
-| ecovacs-home | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
-| etouch-ecalendar | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
+| ecovacs-home | unchanged |
+| etouch-ecalendar | unchanged |
 | facebook | unchanged |
 | fan-deng-reading | unchanged |
 | fan-qie-novel | unchanged |
-| fc-box | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
+| fc-box | unchanged |
 | fei-ke-cha-guan | unchanged |
-| fen-bi | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
 | feng-huang-xiu | unchanged |
-| ferris-wheel | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
-| finance-news | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
-| flea-market | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
+| ferris-wheel | unchanged |
+| finance-news | unchanged |
+| flea-market | unchanged |
 | flightradar24 | unchanged |
-| flyer-tea | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
-| foodie | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
 | funshion | unchanged |
 | ganji | unchanged |
-| gao-ding | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
+| gao-ding | unchanged |
 | go-com | unchanged |
 | gong-kao-lei-da | unchanged |
 | goofish | unchanged |
-| guide-rank | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
+| guide-rank | unchanged |
 | hanju-tv | unchanged |
-| hanting-hotels | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
+| hanting-hotels | unchanged |
 | hao-hao-zhu | unchanged |
 | hao-qi-xin-daily | unchanged |
 | hao-you-kuai-bao | unchanged |
 | hao123 | unchanged |
 | he-feng-weather | unchanged |
-| heartide-brain-wave | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
-| hkdou-yin | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
+| heartide-brain-wave | unchanged |
 | hong-ban-bao | unchanged |
 | hua-sheng-di-tie | unchanged |
 | huang-you-xiang-ji | unchanged |
 | hujiang-online-school | unchanged |
 | huo-mao | unchanged |
-| hupu | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
-| huxiu | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
+| hupu | unchanged |
+| huxiu | unchanged |
 | huya | disabled |
-| i-mai-cai | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
-| i-qi-yi-video | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
-| i-reader | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
-| i-reader-dejian | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
 | ithome | unchanged |
 | jd | unchanged |
 | jdreading | unchanged |
-| jdwaimai | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
+| jdwaimai | unchanged |
 | ji-he-wang | unchanged |
-| jia-kao-bao-dian | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
-| jia-xiao-drive | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
+| jia-kao-bao-dian | unchanged |
+| jia-xiao-drive | unchanged |
 | jia-xiao-yi-dian-tong | unchanged |
 | jian-xun | unchanged |
 | jie-mian-news | unchanged |
 | jin-ri-shui-yin-camera | unchanged |
-| jump | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
 | kan-dong-fang | unchanged |
 | kan-li-xiang | unchanged |
 | kan-tian-xia | unchanged |
-| kebida-dushu | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
+| kebida-dushu | unchanged |
 | keep | unchanged |
 | kfc | unchanged |
-| kgring | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
-| kingdee-my-money | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
+| kgring | unchanged |
+| kingdee-my-money | unchanged |
 | kingsoft-power-word | unchanged |
-| kook | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
+| kook | unchanged |
 | kou-dai-xiao-yuan | unchanged |
-| ku-gou | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
+| ku-gou | unchanged |
 | ku-gou-music | unchanged |
-| ku-gou-youth | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
+| ku-gou-youth | unchanged |
 | ku6 | unchanged |
 | kua-ya-zip | unchanged |
-| kuai-di100 | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
+| kuai-di100 | unchanged |
 | kuai-dong-baike | unchanged |
-| kuai-dui-zuo-ye | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
 | kuai-kan | unchanged |
-| kuai-kan-comic | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
 | kuai-le-guang-bo | unchanged |
-| kuai-shou | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
+| kuai-shou | unchanged |
 | kuaishou | unchanged |
-| kuro-bbs | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
-| kuwo | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
-| kwai-videoeditor | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
+| kuro-bbs | unchanged |
+| kwai-videoeditor | unchanged |
 | lai-dian | unchanged |
 | lai-feng | unchanged |
 | lan-jie100 | unchanged |
@@ -222,132 +250,112 @@
 | leju | unchanged |
 | lenovo-print | unchanged |
 | lie-pin | unchanged |
-| line | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
 | linkedin | unchanged |
-| live-lab | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
+| live-lab | unchanged |
 | lofter | unchanged |
-| lol-bible | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
+| lol-bible | unchanged |
 | lu-ban-dao-jia | unchanged |
-| luckin-coffee | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
+| luckin-coffee | unchanged |
 | lv-fa-shi-ying-di | unchanged |
 | lv-tu-sui-shen-ting | unchanged |
 | lycos | unchanged |
-| ma-feng-wo | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
 | ma-ka-long-wan-tu | unchanged |
 | ma-ma-wang-yun-yu | unchanged |
 | mac-keeper | unchanged |
 | mai-dui-dui | unchanged |
-| mai-mai | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
-| mail-master | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
+| mail-master | unchanged |
 | mama | unchanged |
 | man-hua-ren | unchanged |
-| meet-you | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
 | mei-ri-jing-xuan | unchanged |
-| mei-shi-jie | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
-| mei-tu | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
+| mei-shi-jie | unchanged |
+| mei-tu | unchanged |
 | mei-yan-xiang-ji | unchanged |
-| meitu-myxj | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
 | meituan | disabled |
-| meizhixiuxing | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
+| meizhixiuxing | unchanged |
 | mgtv | unchanged |
-| mi-ho-yo-bbs | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
 | miao-pai | unchanged |
-| miao-read | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
+| miao-read | unchanged |
 | mijia | unchanged |
 | mix | unchanged |
-| mkz | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
-| mobile-clouds | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
-| moe-girl-wiki | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
+| mobile-clouds | unchanged |
+| moe-girl-wiki | unchanged |
 | moji-weather | unchanged |
 | mop | unchanged |
-| mr-hema | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
+| mr-hema | unchanged |
 | nai-fei-ying-shi | unchanged |
-| narwel-robots | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
+| narwel-robots | unchanged |
 | naver | unchanged |
-| net-ease-godlike | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
+| net-ease-godlike | unchanged |
 | netease-mail | unchanged |
-| netease-music | unchanged |
-| netease-news | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
 | new-relic | unchanged |
 | niu-ting-ting | unchanged |
 | ntplay | unchanged |
 | omofun | unchanged |
-| on-the-way | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
+| on-the-way | unchanged |
 | one | unchanged |
 | openmultimedia | unchanged |
-| oray-sunlogin | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
+| oray-sunlogin | unchanged |
 | oschina | unchanged |
 | oupeng | unchanged |
 | outfit7 | unchanged |
 | outlook | unchanged |
 | oxford-ald10th | unchanged |
-| pangguai-life | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
 | pcauto | disabled |
-| perfect-world-esport | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
+| perfect-world-esport | unchanged |
 | phoenix-new-media | unchanged |
 | photoable | unchanged |
 | pi-pi-gao-xiao | unchanged |
-| pi-pi-xia | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
-| picc-insurance | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
+| pi-pi-xia | unchanged |
 | pinduoduo | unchanged |
-| pinterest | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
+| pinterest | unchanged |
 | pptv | unchanged |
-| pu-pu-mall | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
-| qi-dian | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
+| pu-pu-mall | unchanged |
 | qi-shui-music | unchanged |
-| qi-xin-bao | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
+| qi-xin-bao | unchanged |
 | qilu | unchanged |
 | qqbrowser | unchanged |
-| qqksong | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
 | qqmusic | unchanged |
 | qqnews | disabled |
-| qting-fm | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
+| qting-fm | unchanged |
 | quan-min-ge-ge | unchanged |
 | quan-neng-browser | unchanged |
 | quark | unchanged |
-| quark-scan | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
+| quark-scan | unchanged |
 | railway12306 | unchanged |
 | reddit | unchanged |
 | rednote | unchanged |
-| reel-short | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
+| reel-short | unchanged |
 | ri-ri-zhu | unchanged |
-| risk-bird | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
-| robo-taxi | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
-| roborock | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
-| rqrun | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
-| safety-home | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
+| robo-taxi | unchanged |
+| roborock | unchanged |
+| rqrun | unchanged |
+| safety-home | unchanged |
 | san-lian-zhong-du | unchanged |
 | sape | unchanged |
-| seasun-jx3 | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
-| seven-cat | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
-| sf-express | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
+| seasun-jx3 | unchanged |
+| seven-cat | unchanged |
 | shao-shu-pai | unchanged |
 | sheng-qu-games | unchanged |
-| shop-keeper-admin | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
-| shou-yin-tong-merchant | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
-| shu-qi-center-reader | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
+| shop-keeper-admin | unchanged |
+| shou-yin-tong-merchant | unchanged |
 | si-ji-xian-shang-ying-shi | unchanged |
 | skyworth | unchanged |
-| snail-sleep | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
+| snail-sleep | unchanged |
 | snapchat | unchanged |
-| snow-camera | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
-| snowball | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
-| soda-music | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
+| snowball | unchanged |
 | sogou-input | unchanged |
 | soufun | unchanged |
 | soul | unchanged |
 | spotify | unchanged |
-| su-zhou-citizen-card | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
 | taobao | unchanged |
-| taobao-travel | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
-| taopiaopiao | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
+| taobao-travel | unchanged |
+| taopiaopiao | unchanged |
 | tap-tap | unchanged |
-| taqu | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
+| taqu | unchanged |
 | tencent-games | unchanged |
 | tencent-games-community | unchanged |
 | tencent-mobile-manager | unchanged |
 | tencent-sports | unchanged |
-| tencent-video | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
 | terabox | unchanged |
 | the-paper-news | unchanged |
 | tian-shan-yun-tv | unchanged |
@@ -356,63 +364,55 @@
 | top-widget | unchanged |
 | truth-social | unchanged |
 | ttvoice | unchanged |
-| tu-guai-shou | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
-| tube-max | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
+| tu-guai-shou | unchanged |
+| tube-max | unchanged |
 | tui-lan | unchanged |
-| tumblr | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
-| tv-assistant | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
+| tumblr | unchanged |
 | twitch | unchanged |
 | twitter | unchanged |
-| txdocs | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
-| uki | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
+| txdocs | unchanged |
 | umetrip | unchanged |
-| valorant-bible | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
+| valorant-bible | unchanged |
 | vgtime | unchanged |
-| video-go | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
-| wa-cai-ji-zhang | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
+| video-go | unchanged |
+| wa-cai-ji-zhang | unchanged |
 | wall-street-cn | unchanged |
-| walmart | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
+| walmart | unchanged |
 | wasu-tv | unchanged |
 | wechat | unchanged |
-| wechat-mini-programs | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
-| wechat-official-accounts | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
+| wechat-official-accounts | unchanged |
 | weibo | unchanged |
-| weibo-intl | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
-| weimai | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
+| weibo-intl | unchanged |
+| weimai | unchanged |
 | weread | unchanged |
-| wpforum | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
-| wps | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
-| wuta-camera | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
-| xfuse | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
-| xia-chu-fang | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
-| xiao-can | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
-| xiao-hei-he | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
-| xiaojukeji-charge | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
-| xiaomi-speaker | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
+| wpforum | unchanged |
+| wps | unchanged |
+| wuta-camera | unchanged |
+| xfuse | unchanged |
+| xia-chu-fang | unchanged |
+| xiao-can | unchanged |
+| xiao-hei-he | unchanged |
+| xiaojukeji-charge | unchanged |
+| xiaomi-speaker | unchanged |
 | xiaopeng | disabled |
 | xiaoyuzhou | unchanged |
 | ximalaya | unchanged |
-| xun-lei | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
+| xun-lei | unchanged |
 | yahoo | unchanged |
-| yi-kao-bang | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
+| yi-kao-bang | unchanged |
 | yiche | disabled |
-| yitian | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
-| youdao-dict | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
-| youdao-note | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
-| youdao-trans | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
+| yitian | unchanged |
+| youdao-dict | unchanged |
+| youdao-note | unchanged |
+| youdao-trans | unchanged |
 | youku | unchanged |
 | youtube | disabled |
-| yue-dan-ba | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
-| yueyou | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
-| yy-voice | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
-| yyvoice-tool | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
-| zaker | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
+| yue-dan-ba | unchanged |
+| yyvoice-tool | unchanged |
+| zaker | unchanged |
 | zdm | unchanged |
-| zhi-lian-zhao-pin | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
 | zhihu | unchanged |
-| zhuan-zhuan | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
-| zong-heng | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
-| zui-you | fetch failed: <urlopen error [Errno -5] No address associated with hostname>; kept existing source |
+| zong-heng | unchanged |
 | zuoyebang | disabled |
 
 ## Blocked

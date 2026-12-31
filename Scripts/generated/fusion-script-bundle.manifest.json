@@ -3,14 +3,14 @@
     "chunks": 2,
     "path": "Scripts/generated/fusion-script-bundle.js",
     "routes": 52,
-    "sha256": "3a6d0d64694e94f4a6172ac7cfd2ba05b15ab02ac64f37c07e557bd8d0d71130",
+    "sha256": "26a20e949fb1264f2a1ac09807f0ef79effcbd5f7d9872777774edac056ea63b",
     "sources": 52,
     "url": "https://raw.githubusercontent.com/GrandpaNiuu/GrandpaNiu/main/Scripts/generated/fusion-script-bundle.js",
     "version": "grandpaniu-fusion-script-bundle-v1"
   },
   "fetch_cached": [],
   "fetch_failed": [],
-  "generated": "2026-12-31T14:58:49Z",
+  "generated": "2026-12-31T15:01:36Z",
   "policy": {
     "allowed_prefixes": [
       "https://kelee.one/Resource/JavaScript/",
@@ -54,9 +54,9 @@
     ]
   },
   "preserved_reasons": {
-    "preserved: binary body": 1,
+    "preserved: binary body": 2,
     "preserved: no response body": 4,
-    "preserved: not http-response": 5,
+    "preserved: not http-response": 4,
     "preserved: protected app or account/payment token": 16,
     "preserved: unparsable or protected": 148,
     "preserved: upstream not in aggregator allowlist": 5

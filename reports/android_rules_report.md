@@ -1,8 +1,8 @@
 # Android rules build report
 
-- generated: 2026-12-31 22:58:43 Asia/Shanghai
+- generated: 2026-12-31 23:01:29 Asia/Shanghai
 - app rule files: 22
-- main Android rules: 954
+- main Android rules: 955
 - source: Android/mihomo/apps/*.yaml
 - iOS common source: Rules/reject.list -> iOS-Compatible-Reject
 - iOS app source: Rewrite/Sources/Apps/*.conf [Rule] REJECT -> iOS-App-Compatible-Reject
@@ -19,7 +19,7 @@
 | Bilibili | 1 | yes |
 | Domestic-Apps | 146 | yes |
 | Douyin | 12 | yes |
-| iOS-App-Compatible-Reject | 684 | yes |
+| iOS-App-Compatible-Reject | 685 | yes |
 | iOS-Compatible-Reject | 91 | yes |
 | iOS-Rewrite-Compatible-Reject | 10 | yes |
 | iQiyi | 2 | yes |
@@ -65,7 +65,7 @@
 | bao-mi-hua | 3 |
 | baofeng-player | 44 |
 | bbc | 1 |
-| bilibili | 15 |
+| bilibili | 16 |
 | bing | 2 |
 | biquge | 3 |
 | caiyun-weather | 3 |

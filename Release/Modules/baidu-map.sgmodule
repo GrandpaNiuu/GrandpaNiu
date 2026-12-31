@@ -14,7 +14,7 @@
 [Body Rewrite]
 http-response-jq ^https://newclient\.map\.baidu\.com/feed/govui/rich_content 'del(.data)'
 http-response-jq ^https://newclient\.map\.baidu\.com/client/noticebar/get\? 'del(.content.multi_data)'
-http-response-jq ^https://newclient\.map\.baidu\.com/(client/)?usersystem/mine/page\? '.data = {}'
+http-response-jq ^https://newclient\.map\.baidu\.com/(client/)?usersystem/mine/page\? '.data = "{}"'
 http-response-jq ^https://newclient\.map\.baidu\.com/client/phpui2/\?qt=ads&type=user_home_new_service 'del(.ads)'
 http-response-jq ^https://newclient\.map\.baidu\.com/living/nearby/api\? 'del(.Result.cards[1],.Result.cards[4],.Result.cards[5],.Result.cards[9])'
 

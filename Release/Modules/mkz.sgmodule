@@ -9,7 +9,7 @@
 ^https://base\.mkzcdn\.com/advert/app/user/slide\d/v\d/ - reject-dict
 
 [Script]
-mkz.response.1 = type=http-response,pattern=^https://base\.mkzcdn\.com/app/config/,requires-body=1,script-path=https://kelee.one/Resource/JavaScript/MKZ/MKZ_remove_ads.js
+mkz.response.2 = type=http-response,pattern=^https://base\.mkzcdn\.com/app/config/,requires-body=1,script-path=https://kelee.one/Resource/JavaScript/MKZ/MKZ_remove_ads.js
 
 [MITM]
 hostname = %APPEND% base.mkzcdn.com

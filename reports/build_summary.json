@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-31T14:58:44.139740Z",
+  "generated_at": "2026-12-31T15:01:29.798534Z",
   "module": "Release/Ronghemokuai.sgmodule",
   "module_exists": true,
-  "module_size": 2910677,
+  "module_size": 2887366,
   "section_counts": {
-    "Body Rewrite": 1444,
+    "Body Rewrite": 1447,
     "Header Rewrite": 2,
     "MITM": 1,
     "Map Local": 37,
@@ -12,28 +12,32 @@
     "Script": 44,
     "URL Rewrite": 40
   },
-  "semantic_sha256": "be653da71ce3e3bd26f40fb877f779f421f0285222793f741f3ff8c0671c1e28",
+  "semantic_sha256": "0795d3ff0ce50899ad6daecd00d49fdf22f72a6625549187026e57a8c5132124",
   "stable_metadata_sha256": "c3b8403ed22f1c378f3f0d0a10fa449026264553e2339579afa3b952dad5784b",
   "section_sha256": {
-    "Rule": "9d3f7923fadba99f1941f76067d661e838b70dc2d98f4709af22f7b2f7120b95",
-    "URL Rewrite": "e77537515a466371056a76a0033cf6fd2d7a48106387a979b64d33b97e97a9a5",
+    "Rule": "649e1632d433618c3593cfa4dee7549425272738816e67aaf59cad5984202c4f",
+    "URL Rewrite": "06936c8941ffdcad90a5797b9e61b83e3dc254e004750aa112fcd1d88cee967e",
     "Header Rewrite": "86b549348433276677483714dc3f03b71c9eed95690b06f1fb040f25549e7907",
-    "Body Rewrite": "5f26254976206db1d97034d7a011cff9a1fee3fcea02c99a1f852c327bc708e7",
-    "Map Local": "a586b9f7d012740c310b2231b1076d1f9e23a00cd18538ec493d65f03e0272b5",
-    "Script": "2fa716f2653f8260cc00050531d10b1567895185ffc9e95a20444447cd8676bd",
+    "Body Rewrite": "e77399ff9bf4988d7d83cf34db4aaa1c5178cd15cbae4a0c4f9e7c3fcedfb722",
+    "Map Local": "ec3a0afdd9fcd038a626326dc7a743ac1a4346440d3446f8f4866ea075bd5532",
+    "Script": "bc9c1893e3a074ee12e999cd93c2473baeac7acddd6bd3b833adb8ea4c263887",
     "MITM": "0fcd7bc5ee77983f9104004166c820a2e0f41c8f45796ec0d9ad9a72713427c5"
   },
   "change": {
     "classification": "module-semantic-changed",
     "changed_sections": [
-      "Script"
+      "Body Rewrite",
+      "Map Local",
+      "Rule",
+      "Script",
+      "URL Rewrite"
     ],
-    "stable_metadata_changed": true
+    "stable_metadata_changed": false
   },
   "comparison_baseline": {
     "ref": "HEAD",
-    "commit": "3505a57a121c5687e0507ddf4e49c6e5f852e2ce",
-    "module_blob": "8e5a8ce116498d09c4b1fcb02f55ae22ad96d250"
+    "commit": "6b203946f71cc72242831f1bfb3e024c0277bdb6",
+    "module_blob": "093edffc6604e8a06c5f90ca886307d84bfb5d3f"
   },
   "release_modules": 398,
   "checksum_files": 418

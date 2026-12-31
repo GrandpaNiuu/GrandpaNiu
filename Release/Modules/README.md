@@ -8,7 +8,7 @@ Capability is derived from static sections and does not certify runtime effectiv
 | GrandpaNiu Spotify | `spotify.sgmodule` | `Rewrite/Sources/Apps/spotify.conf` | deep | Header Rewrite:1, Script:2, MITM:1 |
 | GrandpaNiu YouTube | `youtube.sgmodule` | `Rewrite/Sources/Apps/youtube.conf` | deep | Rule:2, Map Local:1, Script:1, MITM:1 |
 | GrandpaNiu Zhihu | `zhihu.sgmodule` | `Rewrite/Sources/Apps/zhihu.conf` | deep | Rule:10, URL Rewrite:3, Body Rewrite:5, Map Local:22, Script:10, MITM:1 |
-| GrandpaNiu Bilibili | `bilibili.sgmodule` | `Rewrite/Sources/Apps/bilibili.conf` | deep | Rule:35, Body Rewrite:18, Map Local:8, Script:7, MITM:1 |
+| GrandpaNiu Bilibili | `bilibili.sgmodule` | `Rewrite/Sources/Apps/bilibili.conf` | deep | Rule:35, Body Rewrite:21, Map Local:8, Script:8, MITM:1 |
 | GrandpaNiu RedNote | `rednote.sgmodule` | `Rewrite/Sources/Apps/rednote.conf` | deep | Rule:1, Body Rewrite:5, Map Local:5, Script:12, MITM:1 |
 | GrandpaNiu WeChat | `wechat.sgmodule` | `Rewrite/Sources/Apps/wechat.conf` | deep | Rule:1, Map Local:2, MITM:1 |
 | GrandpaNiu QQ News | `qqnews.sgmodule` | `Rewrite/Sources/Apps/qqnews.conf` | deep | URL Rewrite:1, Body Rewrite:1, Script:1, MITM:1 |
@@ -16,7 +16,7 @@ Capability is derived from static sections and does not certify runtime effectiv
 | GrandpaNiu Pinduoduo | `pinduoduo.sgmodule` | `Rewrite/Sources/Apps/pinduoduo.conf` | deep | Rule:17, Body Rewrite:16, Map Local:19, MITM:1 |
 | GrandpaNiu JD | `jd.sgmodule` | `Rewrite/Sources/Apps/jd.conf` | deep | Rule:1, Body Rewrite:3, Map Local:1, Script:1, MITM:1 |
 | GrandpaNiu Taobao | `taobao.sgmodule` | `Rewrite/Sources/Apps/taobao.conf` | deep | Rule:5, Map Local:11, Script:2, MITM:1 |
-| GrandpaNiu Netease Music | `netease-music.sgmodule` | `Rewrite/Sources/Apps/netease-music.conf` | deep | Rule:3, Map Local:6, MITM:1 |
+| GrandpaNiu Netease Music | `netease-music.sgmodule` | `Rewrite/Sources/Apps/netease-music.conf` | deep | Rule:3, Map Local:6, Script:7, MITM:1 |
 | GrandpaNiu MGTV | `mgtv.sgmodule` | `Rewrite/Sources/Apps/mgtv.conf` | deep | Rule:13, Body Rewrite:23, Map Local:7, MITM:1 |
 | GrandpaNiu Huya | `huya.sgmodule` | `Rewrite/Sources/Apps/huya.conf` | rule | Rule:6, MITM:1 |
 | GrandpaNiu Yiche | `yiche.sgmodule` | `Rewrite/Sources/Apps/yiche.conf` | rule | Rule:3, MITM:1 |
@@ -343,7 +343,7 @@ Capability is derived from static sections and does not certify runtime effectiv
 | GrandpaNiu 腾讯游戏 Source | `tencent-games.sgmodule` | `Rewrite/Sources/Apps/tencent-games.conf` | rewrite | URL Rewrite:1, MITM:1 |
 | GrandpaNiu 腾讯手机管家 Source | `tencent-mobile-manager.sgmodule` | `Rewrite/Sources/Apps/tencent-mobile-manager.conf` | rewrite | URL Rewrite:1, MITM:1 |
 | GrandpaNiu 腾讯体育 Source | `tencent-sports.sgmodule` | `Rewrite/Sources/Apps/tencent-sports.conf` | rewrite | URL Rewrite:2, MITM:1 |
-| GrandpaNiu 腾讯视频 Source | `tencent-video.sgmodule` | `Rewrite/Sources/Apps/tencent-video.conf` | deep | Rule:16, URL Rewrite:1, Script:1, MITM:1 |
+| GrandpaNiu 腾讯视频 Source | `tencent-video.sgmodule` | `Rewrite/Sources/Apps/tencent-video.conf` | rewrite | Rule:16, URL Rewrite:1, MITM:1 |
 | GrandpaNiu TeraBox Source | `terabox.sgmodule` | `Rewrite/Sources/Apps/terabox.conf` | deep | Rule:1, Map Local:4, MITM:1 |
 | GrandpaNiu 澎湃新闻 Source | `the-paper-news.sgmodule` | `Rewrite/Sources/Apps/the-paper-news.conf` | rewrite | Rule:5, URL Rewrite:1, MITM:1 |
 | GrandpaNiu 天山云TV Source | `tian-shan-yun-tv.sgmodule` | `Rewrite/Sources/Apps/tian-shan-yun-tv.conf` | rewrite | URL Rewrite:1, MITM:1 |

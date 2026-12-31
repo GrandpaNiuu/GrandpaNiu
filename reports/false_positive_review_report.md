@@ -1,11 +1,11 @@
 # 误伤复核队列报告
 
-- 生成时间：2026-12-31 22:58:57 +0800
-- 风险台账条目：2981
+- 生成时间：2026-12-31 23:01:41 +0800
+- 风险台账条目：2982
 - high：73
-- medium：2908
+- medium：2909
 - MITM：166
-- REJECT：2815
+- REJECT：2816
 - 保护链路台账：存在
 
 ## 复核原则
@@ -19,7 +19,7 @@
 
 | category | count |
 | --- | --- |
-| 未分类 REJECT | 1895 |
+| 未分类 REJECT | 1896 |
 | 图片 / 静态 CDN | 522 |
 | 国内 App 核心 API | 215 |
 | 视频 / 音乐播放链路 | 165 |
@@ -51,11 +51,11 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | MITM | high | 登录 / 账号 / 鉴权 | Rewrite/Sources/Apps/appso.conf:12 | final-exact | sso.ifanr.com | 命中敏感链路关键词 |
 | MITM | high | 登录 / 账号 / 鉴权 | Rewrite/Sources/Apps/mobile-clouds.conf:14 | final-exact | jzts.cmpassport.com | 命中敏感链路关键词 |
-| MITM | high | 银行 / 支付 / 钱包 | Rewrite/Sources/Apps/kuai-kan-comic.conf:43 | final-exact | pay.kkmh.com | 命中敏感链路关键词 |
-| MITM | high | 银行 / 支付 / 钱包 | Rewrite/Sources/Apps/wechat-mini-programs.conf:167 | final-exact | ccmsupport-sz.tenpay.com | 命中敏感链路关键词 |
-| MITM | high | 银行 / 支付 / 钱包 | Rewrite/Sources/Apps/wechat-mini-programs.conf:167 | final-exact | creditcardapp.bankcomm.com | 命中敏感链路关键词 |
-| MITM | high | 银行 / 支付 / 钱包 | Rewrite/Sources/Apps/wechat-mini-programs.conf:167 | final-exact | mbmodule-openapi.paas.cmbchina.com | 命中敏感链路关键词 |
-| MITM | high | 银行 / 支付 / 钱包 / 图片 / 静态 CDN | Rewrite/Sources/Apps/kuai-kan-comic.conf:43 | final-exact | cdn-pay.kkmh.com | 命中敏感链路关键词 |
+| MITM | high | 银行 / 支付 / 钱包 | Rewrite/Sources/Apps/kuai-kan-comic.conf:47 | final-exact | pay.kkmh.com | 命中敏感链路关键词 |
+| MITM | high | 银行 / 支付 / 钱包 | Rewrite/Sources/Apps/wechat-mini-programs.conf:183 | final-exact | ccmsupport-sz.tenpay.com | 命中敏感链路关键词 |
+| MITM | high | 银行 / 支付 / 钱包 | Rewrite/Sources/Apps/wechat-mini-programs.conf:183 | final-exact | creditcardapp.bankcomm.com | 命中敏感链路关键词 |
+| MITM | high | 银行 / 支付 / 钱包 | Rewrite/Sources/Apps/wechat-mini-programs.conf:183 | final-exact | mbmodule-openapi.paas.cmbchina.com | 命中敏感链路关键词 |
+| MITM | high | 银行 / 支付 / 钱包 / 图片 / 静态 CDN | Rewrite/Sources/Apps/kuai-kan-comic.conf:47 | final-exact | cdn-pay.kkmh.com | 命中敏感链路关键词 |
 | REJECT | high | 登录 / 账号 / 鉴权 | Rewrite/Sources/Apps/51-job.conf:12 | source-only-or-compiled | ^https://cupid\.51jobapp\.com/open/noauth/jobs/detail/sesame-competitive/ - reject-dict | 命中敏感链路关键词 |
 | REJECT | high | 登录 / 账号 / 鉴权 | Rewrite/Sources/Apps/51-job.conf:13 | source-only-or-compiled | ^https://cupid\.51jobapp\.com/open/noauth/jobs/job-detail/user-rights\? - reject-dict | 命中敏感链路关键词 |
 | REJECT | high | 登录 / 账号 / 鉴权 | Rewrite/Sources/Apps/51-job.conf:15 | source-only-or-compiled | ^https://cupid\.51jobapp\.com/launch-hub/open/noauth/popUp/ - reject-dict | 命中敏感链路关键词 |
@@ -66,9 +66,9 @@
 | REJECT | high | 登录 / 账号 / 鉴权 | Rewrite/Sources/Apps/etouch-ecalendar.conf:12 | source-only-or-compiled | ^https://client-lz\.rili\.cn/lizhi/api/auth/voice_room_entrance/list\? - reject-dict | 命中敏感链路关键词 |
 | REJECT | high | 登录 / 账号 / 鉴权 | Rewrite/Sources/Apps/huo-mao.conf:9 | source-only-or-compiled | ^https?://api\.huomao\.com/channels/loginAd - reject | 命中敏感链路关键词 |
 | REJECT | high | 登录 / 账号 / 鉴权 | Rewrite/Sources/Apps/pu-pu-mall.conf:9 | source-only-or-compiled | ^https://j1\.pupuapi\.com/client/account/discount/order - reject | 命中敏感链路关键词 |
-| REJECT | high | 登录 / 账号 / 鉴权 | Rewrite/Sources/Apps/wechat-mini-programs.conf:101 | source-only-or-compiled | ^https://gw-passenger-wap\.01zhuanche\.com/gw-passenger-wap/zhuanche-passenger-token/commonSkipToken/common/getAdList - reject-dict | 命中敏感链路关键词 |
-| REJECT | high | 登录 / 账号 / 鉴权 | Rewrite/Sources/Apps/wechat-mini-programs.conf:104 | source-only-or-compiled | ^https://passenger\.t3go\.cn/passenger-activity-api/notoken/api/v1/resource/getSource - reject-dict | 命中敏感链路关键词 |
-| REJECT | high | 登录 / 账号 / 鉴权 | Rewrite/Sources/Apps/wechat-mini-programs.conf:126 | source-only-or-compiled | ^https://api\.szbgcx\.cn/account/adv/ - reject | 命中敏感链路关键词 |
+| REJECT | high | 登录 / 账号 / 鉴权 | Rewrite/Sources/Apps/wechat-mini-programs.conf:105 | source-only-or-compiled | ^https://gw-passenger-wap\.01zhuanche\.com/gw-passenger-wap/zhuanche-passenger-token/commonSkipToken/common/getAdList - reject-dict | 命中敏感链路关键词 |
+| REJECT | high | 登录 / 账号 / 鉴权 | Rewrite/Sources/Apps/wechat-mini-programs.conf:108 | source-only-or-compiled | ^https://passenger\.t3go\.cn/passenger-activity-api/notoken/api/v1/resource/getSource - reject-dict | 命中敏感链路关键词 |
+| REJECT | high | 登录 / 账号 / 鉴权 | Rewrite/Sources/Apps/wechat-mini-programs.conf:130 | source-only-or-compiled | ^https://api\.szbgcx\.cn/account/adv/ - reject | 命中敏感链路关键词 |
 | REJECT | high | 登录 / 账号 / 鉴权 | Rewrite/Sources/Apps/xia-chu-fang.conf:10 | source-only-or-compiled | ^https://api\.xiachufang\.com/v2/account/feeds_v7\.json - reject-dict | 命中敏感链路关键词 |
 | REJECT | high | 登录 / 账号 / 鉴权 | Rewrite/Sources/Apps/xiao-hei-he.conf:9 | source-only-or-compiled | ^https://api\.xiaoheihe\.cn/account/get_ads_info_v2 - reject-dict | 命中敏感链路关键词 |
 | REJECT | high | 登录 / 账号 / 鉴权 | Rewrite/Sources/URL-Rewrite-qingrex-miniapp-app-ad.conf:55 | source-only-or-compiled | ^https:\/\/api\.szbgcx\.cn\/account\/adv\/ - reject | 命中敏感链路关键词 |
@@ -99,9 +99,9 @@
 | REJECT | high | 登录 / 账号 / 鉴权 / 图片 / 静态 CDN | Rewrite/Sources/URL-Rewrite.conf:1014 | source-only-or-compiled | ^https?:\/\/m\.client\.10010\.com\/mobileService\/(activity\|customer)\/(accountListData\|get_client_adv\|get_startadv) - reject-img | 命中敏感链路关键词 |
 | REJECT | high | 登录 / 账号 / 鉴权 / 图片 / 静态 CDN | Rewrite/Sources/URL-Rewrite.conf:1462 | source-only-or-compiled | ^https?:\/\/www\.dpfile\.com\/picasso\/picasso-qa\/src\/AnswerList\/AnswerList-bundle - reject | 命中敏感链路关键词 |
 | REJECT | high | 登录 / 账号 / 鉴权 / 图片 / 静态 CDN | Rewrite/Sources/URL-Rewrite.conf:958 | source-only-or-compiled | ^https?:\/\/jx3comm\.xoyocdn\.com\/jx3gc\/zhcn\/login_ad\/WebCareer\/WebCareerTab\.txt - reject | 命中敏感链路关键词 |
-| REJECT | high | 银行 / 支付 / 钱包 | Rewrite/Sources/Apps/wechat-mini-programs.conf:23 | source-only-or-compiled | ^https://creditcardapp\.bankcomm\.com/cnsvPmpaMdbcardWeb/page/getGuidePageAds - reject | 命中敏感链路关键词 |
-| REJECT | high | 银行 / 支付 / 钱包 | Rewrite/Sources/Apps/wechat-mini-programs.conf:24 | source-only-or-compiled | ^https://mbmodule-openapi\.paas\.cmbchina\.com/graphic/v2/module/graphic - reject | 命中敏感链路关键词 |
-| REJECT | high | 银行 / 支付 / 钱包 | Rewrite/Sources/Apps/wechat-mini-programs.conf:82 | source-only-or-compiled | ^https://ccmsupport-sz\.tenpay\.com/cgi-bin/common/ccm_page_element.cgi - reject | 命中敏感链路关键词 |
+| REJECT | high | 银行 / 支付 / 钱包 | Rewrite/Sources/Apps/wechat-mini-programs.conf:27 | source-only-or-compiled | ^https://creditcardapp\.bankcomm\.com/cnsvPmpaMdbcardWeb/page/getGuidePageAds - reject | 命中敏感链路关键词 |
+| REJECT | high | 银行 / 支付 / 钱包 | Rewrite/Sources/Apps/wechat-mini-programs.conf:28 | source-only-or-compiled | ^https://mbmodule-openapi\.paas\.cmbchina\.com/graphic/v2/module/graphic - reject | 命中敏感链路关键词 |
+| REJECT | high | 银行 / 支付 / 钱包 | Rewrite/Sources/Apps/wechat-mini-programs.conf:86 | source-only-or-compiled | ^https://ccmsupport-sz\.tenpay\.com/cgi-bin/common/ccm_page_element.cgi - reject | 命中敏感链路关键词 |
 | REJECT | high | 银行 / 支付 / 钱包 | Rewrite/Sources/Rule.conf:101 | source-only-or-compiled | DOMAIN,iisp-oidea.mbs.boc.cn,REJECT,pre-matching | 命中敏感链路关键词 |
 | REJECT | high | 银行 / 支付 / 钱包 | Rewrite/Sources/Rule.conf:102 | source-only-or-compiled | DOMAIN,iisp.mbs.boc.cn,REJECT,pre-matching | 命中敏感链路关键词 |
 | REJECT | high | 银行 / 支付 / 钱包 | Rewrite/Sources/URL-Rewrite-qingrex-miniapp-app-ad.conf:10 | source-only-or-compiled | ^https:\/\/creditcardapp\.bankcomm\.com\/cnsvPmpaMdbcardWeb\/page\/getGuidePageAds - reject | 命中敏感链路关键词 |
@@ -145,8 +145,8 @@
 | MITM | medium | 国内 App 核心 API | Rewrite/Sources/Apps/baidu.conf:12 | final-exact | www.baidu.com | 命中敏感链路关键词 |
 | MITM | medium | 国内 App 核心 API | Rewrite/Sources/Apps/baidupan.conf:27 | final-exact | pan.baidu.com | 命中敏感链路关键词 |
 | MITM | medium | 国内 App 核心 API | Rewrite/Sources/Apps/damai.conf:18 | final-exact | acs.m.taobao.com | 命中敏感链路关键词 |
-| MITM | medium | 国内 App 核心 API | Rewrite/Sources/Apps/i-mai-cai.conf:21 | final-exact | mall.meituan.com | 命中敏感链路关键词 |
-| MITM | medium | 国内 App 核心 API | Rewrite/Sources/Apps/i-mai-cai.conf:21 | final-exact | portal-portm.meituan.com | 命中敏感链路关键词 |
+| MITM | medium | 国内 App 核心 API | Rewrite/Sources/Apps/i-mai-cai.conf:22 | final-exact | mall.meituan.com | 命中敏感链路关键词 |
+| MITM | medium | 国内 App 核心 API | Rewrite/Sources/Apps/i-mai-cai.conf:22 | final-exact | portal-portm.meituan.com | 命中敏感链路关键词 |
 | MITM | medium | 国内 App 核心 API | Rewrite/Sources/Apps/jd.conf:23 | final-exact | api.m.jd.com | 命中敏感链路关键词 |
 | MITM | medium | 国内 App 核心 API | Rewrite/Sources/Apps/jdwaimai.conf:19 | final-exact | api.m.jd.com | 命中敏感链路关键词 |
 | MITM | medium | 国内 App 核心 API | Rewrite/Sources/Apps/meituan.conf:30 | final-exact | apimobile.meituan.com | 命中敏感链路关键词 |
@@ -162,8 +162,8 @@
 | MITM | medium | 国内 App 核心 API | Rewrite/Sources/Apps/taobao.conf:44 | final-exact | guide-acs.m.taobao.com | 命中敏感链路关键词 |
 | MITM | medium | 国内 App 核心 API | Rewrite/Sources/Apps/taopiaopiao.conf:19 | final-exact | acs.m.taobao.com | 命中敏感链路关键词 |
 | MITM | medium | 国内 App 核心 API | Rewrite/Sources/Apps/tieba.conf:18 | final-exact | tiebac.baidu.com | 命中敏感链路关键词 |
-| MITM | medium | 国内 App 核心 API | Rewrite/Sources/Apps/wechat-mini-programs.conf:167 | final-exact | api.pinduoduo.com | 命中敏感链路关键词 |
-| MITM | medium | 国内 App 核心 API | Rewrite/Sources/Apps/wechat-mini-programs.conf:167 | final-exact | rms.meituan.com | 命中敏感链路关键词 |
+| MITM | medium | 国内 App 核心 API | Rewrite/Sources/Apps/wechat-mini-programs.conf:183 | final-exact | api.pinduoduo.com | 命中敏感链路关键词 |
+| MITM | medium | 国内 App 核心 API | Rewrite/Sources/Apps/wechat-mini-programs.conf:183 | final-exact | rms.meituan.com | 命中敏感链路关键词 |
 | MITM | medium | 国内 App 核心 API | Rewrite/Sources/Apps/wechat-official-accounts.conf:16 | final-exact | mp.weixin.qq.com | 命中敏感链路关键词 |
 | MITM | medium | 国内 App 核心 API | Rewrite/Sources/Apps/wechat.conf:17 | final-exact | mp.weixin.qq.com | 命中敏感链路关键词 |
 | MITM | medium | 国内 App 核心 API / 通配 MITM | Rewrite/Sources/Apps/amap.conf:81 | final-exact | *.amap.com | 命中敏感链路关键词；包含通配 MITM 范围 |
@@ -175,31 +175,31 @@
 | MITM | medium | 图片 / 静态 CDN | Rewrite/Sources/Apps/di-duan-ying-shi.conf:15 | final-exact | img.ddrk.me | 命中敏感链路关键词 |
 | MITM | medium | 图片 / 静态 CDN | Rewrite/Sources/Apps/dian-shi-jia.conf:13 | final-exact | cdn.dianshihome.com | 命中敏感链路关键词 |
 | MITM | medium | 图片 / 静态 CDN | Rewrite/Sources/Apps/dlabel-cloud-tag.conf:13 | final-exact | imagepc.ctaiot.com | 命中敏感链路关键词 |
-| MITM | medium | 图片 / 静态 CDN | Rewrite/Sources/Apps/douyu.conf:27 | final-exact | apiv2.douyucdn.cn | 命中敏感链路关键词 |
-| MITM | medium | 图片 / 静态 CDN | Rewrite/Sources/Apps/douyu.conf:27 | final-exact | rtbapi.douyucdn.cn | 命中敏感链路关键词 |
-| MITM | medium | 图片 / 静态 CDN | Rewrite/Sources/Apps/douyu.conf:27 | final-exact | venus.douyucdn.cn | 命中敏感链路关键词 |
+| MITM | medium | 图片 / 静态 CDN | Rewrite/Sources/Apps/douyu.conf:32 | final-exact | apiv2.douyucdn.cn | 命中敏感链路关键词 |
+| MITM | medium | 图片 / 静态 CDN | Rewrite/Sources/Apps/douyu.conf:32 | final-exact | rtbapi.douyucdn.cn | 命中敏感链路关键词 |
+| MITM | medium | 图片 / 静态 CDN | Rewrite/Sources/Apps/douyu.conf:32 | final-exact | venus.douyucdn.cn | 命中敏感链路关键词 |
 | MITM | medium | 图片 / 静态 CDN | Rewrite/Sources/Apps/jie-mian-news.conf:12 | final-exact | img.jiemian.com | 命中敏感链路关键词 |
 | MITM | medium | 图片 / 静态 CDN | Rewrite/Sources/Apps/kingsoft-power-word.conf:26 | final-exact | mobile-pic.cache.iciba.com | 命中敏感链路关键词 |
-| MITM | medium | 图片 / 静态 CDN | Rewrite/Sources/Apps/kuai-kan-comic.conf:43 | final-exact | cdn-api.kkmh.com | 命中敏感链路关键词 |
-| MITM | medium | 图片 / 静态 CDN | Rewrite/Sources/Apps/kuai-kan-comic.conf:43 | final-exact | cdn-h5.kuaikanmanhua.com | 命中敏感链路关键词 |
-| MITM | medium | 图片 / 静态 CDN | Rewrite/Sources/Apps/kuai-kan-comic.conf:43 | final-exact | cdn-shop.kkmh.com | 命中敏感链路关键词 |
-| MITM | medium | 图片 / 静态 CDN | Rewrite/Sources/Apps/kuai-kan-comic.conf:43 | final-exact | cdn-social.kkmh.com | 命中敏感链路关键词 |
-| MITM | medium | 图片 / 静态 CDN | Rewrite/Sources/Apps/kuai-kan-comic.conf:43 | final-exact | cdn-topic.kkmh.com | 命中敏感链路关键词 |
-| MITM | medium | 图片 / 静态 CDN | Rewrite/Sources/Apps/kuai-kan-comic.conf:43 | final-exact | topic.kkmh.com | 命中敏感链路关键词 |
+| MITM | medium | 图片 / 静态 CDN | Rewrite/Sources/Apps/kuai-kan-comic.conf:47 | final-exact | cdn-api.kkmh.com | 命中敏感链路关键词 |
+| MITM | medium | 图片 / 静态 CDN | Rewrite/Sources/Apps/kuai-kan-comic.conf:47 | final-exact | cdn-h5.kuaikanmanhua.com | 命中敏感链路关键词 |
+| MITM | medium | 图片 / 静态 CDN | Rewrite/Sources/Apps/kuai-kan-comic.conf:47 | final-exact | cdn-shop.kkmh.com | 命中敏感链路关键词 |
+| MITM | medium | 图片 / 静态 CDN | Rewrite/Sources/Apps/kuai-kan-comic.conf:47 | final-exact | cdn-social.kkmh.com | 命中敏感链路关键词 |
+| MITM | medium | 图片 / 静态 CDN | Rewrite/Sources/Apps/kuai-kan-comic.conf:47 | final-exact | cdn-topic.kkmh.com | 命中敏感链路关键词 |
+| MITM | medium | 图片 / 静态 CDN | Rewrite/Sources/Apps/kuai-kan-comic.conf:47 | final-exact | topic.kkmh.com | 命中敏感链路关键词 |
 | MITM | medium | 图片 / 静态 CDN | Rewrite/Sources/Apps/lenovo-print.conf:12 | final-exact | abcapi.lenovoimage.com | 命中敏感链路关键词 |
-| MITM | medium | 图片 / 静态 CDN | Rewrite/Sources/Apps/line.conf:51 | final-exact | ad.line-scdn.net | 命中敏感链路关键词 |
-| MITM | medium | 图片 / 静态 CDN | Rewrite/Sources/Apps/line.conf:51 | final-exact | d.line-scdn.net | 命中敏感链路关键词 |
-| MITM | medium | 图片 / 静态 CDN | Rewrite/Sources/Apps/line.conf:51 | final-exact | ec-bot-obs.line-scdn.net | 命中敏感链路关键词 |
-| MITM | medium | 图片 / 静态 CDN | Rewrite/Sources/Apps/line.conf:51 | final-exact | obs.line-scdn.net | 命中敏感链路关键词 |
-| MITM | medium | 图片 / 静态 CDN | Rewrite/Sources/Apps/line.conf:51 | final-exact | scdn.line-apps.com | 命中敏感链路关键词 |
-| MITM | medium | 图片 / 静态 CDN | Rewrite/Sources/Apps/line.conf:51 | final-exact | static.line-scdn.net | 命中敏感链路关键词 |
+| MITM | medium | 图片 / 静态 CDN | Rewrite/Sources/Apps/line.conf:58 | final-exact | ad.line-scdn.net | 命中敏感链路关键词 |
+| MITM | medium | 图片 / 静态 CDN | Rewrite/Sources/Apps/line.conf:58 | final-exact | d.line-scdn.net | 命中敏感链路关键词 |
+| MITM | medium | 图片 / 静态 CDN | Rewrite/Sources/Apps/line.conf:58 | final-exact | ec-bot-obs.line-scdn.net | 命中敏感链路关键词 |
+| MITM | medium | 图片 / 静态 CDN | Rewrite/Sources/Apps/line.conf:58 | final-exact | obs.line-scdn.net | 命中敏感链路关键词 |
+| MITM | medium | 图片 / 静态 CDN | Rewrite/Sources/Apps/line.conf:58 | final-exact | scdn.line-apps.com | 命中敏感链路关键词 |
+| MITM | medium | 图片 / 静态 CDN | Rewrite/Sources/Apps/line.conf:58 | final-exact | static.line-scdn.net | 命中敏感链路关键词 |
 | MITM | medium | 图片 / 静态 CDN | Rewrite/Sources/Apps/lofter.conf:14 | final-exact | images.pinduoduo.com | 命中敏感链路关键词 |
 | MITM | medium | 图片 / 静态 CDN | Rewrite/Sources/Apps/ma-ka-long-wan-tu.conf:13 | final-exact | static01.versa-ai.com | 命中敏感链路关键词 |
 | MITM | medium | 图片 / 静态 CDN | Rewrite/Sources/Apps/ma-ma-wang-yun-yu.conf:12 | final-exact | qimg.cdnmama.com | 命中敏感链路关键词 |
 | MITM | medium | 图片 / 静态 CDN | Rewrite/Sources/Apps/mai-dui-dui.conf:19 | final-exact | conf-darwin.xycdn.com | 命中敏感链路关键词 |
 | MITM | medium | 图片 / 静态 CDN | Rewrite/Sources/Apps/mai-dui-dui.conf:19 | final-exact | mobads-pre-config.cdn.bcebos.com | 命中敏感链路关键词 |
-| MITM | medium | 图片 / 静态 CDN | Rewrite/Sources/Apps/mkz.conf:18 | final-exact | base.mkzcdn.com | 命中敏感链路关键词 |
-| MITM | medium | 图片 / 静态 CDN | Rewrite/Sources/Apps/picc-insurance.conf:19 | final-exact | zgrb.epicc.com.cn | 命中敏感链路关键词 |
+| MITM | medium | 图片 / 静态 CDN | Rewrite/Sources/Apps/mkz.conf:19 | final-exact | base.mkzcdn.com | 命中敏感链路关键词 |
+| MITM | medium | 图片 / 静态 CDN | Rewrite/Sources/Apps/picc-insurance.conf:21 | final-exact | zgrb.epicc.com.cn | 命中敏感链路关键词 |
 | MITM | medium | 图片 / 静态 CDN | Rewrite/Sources/Apps/qi-shui-music.conf:16 | final-exact | lf-cdn-tos.bytescm.com | 命中敏感链路关键词 |
 | MITM | medium | 图片 / 静态 CDN | Rewrite/Sources/Apps/qi-xin-bao.conf:21 | final-exact | qxb-minicode-pic-osscache.qixin.com | 命中敏感链路关键词 |
 | MITM | medium | 图片 / 静态 CDN | Rewrite/Sources/Apps/quan-min-ge-ge.conf:12 | final-exact | y.gtimg.cn | 命中敏感链路关键词 |
@@ -211,18 +211,18 @@
 | MITM | medium | 图片 / 静态 CDN | Rewrite/Sources/Apps/tencent-games-community.conf:12 | final-exact | static.gameplus.qq.com | 命中敏感链路关键词 |
 | MITM | medium | 图片 / 静态 CDN | Rewrite/Sources/Apps/tencent-sports.conf:13 | final-exact | sports3.gtimg.com | 命中敏感链路关键词 |
 | MITM | medium | 图片 / 静态 CDN | Rewrite/Sources/Apps/ttvoice.conf:12 | final-exact | ga-album-cdnqn.52tt.com | 命中敏感链路关键词 |
-| MITM | medium | 图片 / 静态 CDN | Rewrite/Sources/Apps/wechat-mini-programs.conf:167 | final-exact | appuser-static.huolala.cn | 命中敏感链路关键词 |
-| MITM | medium | 图片 / 静态 CDN | Rewrite/Sources/Apps/wechat-mini-programs.conf:167 | final-exact | fscdn.zto.com | 命中敏感链路关键词 |
-| MITM | medium | 图片 / 静态 CDN | Rewrite/Sources/Apps/wechat-mini-programs.conf:167 | final-exact | images.qmai.cn | 命中敏感链路关键词 |
+| MITM | medium | 图片 / 静态 CDN | Rewrite/Sources/Apps/wechat-mini-programs.conf:183 | final-exact | appuser-static.huolala.cn | 命中敏感链路关键词 |
+| MITM | medium | 图片 / 静态 CDN | Rewrite/Sources/Apps/wechat-mini-programs.conf:183 | final-exact | fscdn.zto.com | 命中敏感链路关键词 |
+| MITM | medium | 图片 / 静态 CDN | Rewrite/Sources/Apps/wechat-mini-programs.conf:183 | final-exact | images.qmai.cn | 命中敏感链路关键词 |
 | MITM | medium | 图片 / 静态 CDN | Rewrite/Sources/Apps/xfuse.conf:12 | final-exact | img.mofyi.com | 命中敏感链路关键词 |
 | MITM | medium | 图片 / 静态 CDN | Rewrite/Sources/Apps/xiaojukeji-charge.conf:20 | final-exact | am.didistatic.com | 命中敏感链路关键词 |
 | MITM | medium | 图片 / 静态 CDN | Rewrite/Sources/Apps/zdm.conf:57 | final-exact | haojia-cdn.smzdm.com | 命中敏感链路关键词 |
 | MITM | medium | 图片 / 静态 CDN / 通配 MITM | Rewrite/Sources/Apps/58-tong-cheng.conf:34 | final-exact | *.58cdn.com.cn | 命中敏感链路关键词；包含通配 MITM 范围 |
 | MITM | medium | 图片 / 静态 CDN / 通配 MITM | Rewrite/Sources/Apps/che-lai-le.conf:23 | final-exact | cdn.*.chelaileapp.cn | 命中敏感链路关键词；包含通配 MITM 范围 |
 | MITM | medium | 图片 / 静态 CDN / 通配 MITM | Rewrite/Sources/Apps/huya.conf:14 | final-exact | *.msstatic.com | 命中敏感链路关键词；包含通配 MITM 范围 |
-| MITM | medium | 图片 / 静态 CDN / 通配 MITM | Rewrite/Sources/Apps/qqksong.conf:52 | final-exact | amsweb-cdn-*-1258344696.file.myqcloud.com | 命中敏感链路关键词；包含通配 MITM 范围 |
-| MITM | medium | 视频 / 音乐播放链路 | Rewrite/Sources/Apps/bilibili.conf:87 | final-exact | grpc.biliapi.net | 命中敏感链路关键词 |
-| MITM | medium | 视频 / 音乐播放链路 | Rewrite/Sources/Apps/i-qi-yi-video.conf:44 | final-exact | -i.vip.iqiyi.com | 命中敏感链路关键词 |
+| MITM | medium | 图片 / 静态 CDN / 通配 MITM | Rewrite/Sources/Apps/qqksong.conf:54 | final-exact | amsweb-cdn-*-1258344696.file.myqcloud.com | 命中敏感链路关键词；包含通配 MITM 范围 |
+| MITM | medium | 视频 / 音乐播放链路 | Rewrite/Sources/Apps/bilibili.conf:91 | final-exact | grpc.biliapi.net | 命中敏感链路关键词 |
+| MITM | medium | 视频 / 音乐播放链路 | Rewrite/Sources/Apps/i-qi-yi-video.conf:47 | final-exact | -i.vip.iqiyi.com | 命中敏感链路关键词 |
 | MITM | medium | 视频 / 音乐播放链路 | Rewrite/Sources/Apps/mgtv.conf:64 | final-exact | damang.api.mgtv.com | 命中敏感链路关键词 |
 | MITM | medium | 视频 / 音乐播放链路 | Rewrite/Sources/Apps/mgtv.conf:64 | final-exact | dc?.bz.mgtv.com | 命中敏感链路关键词 |
 | MITM | medium | 视频 / 音乐播放链路 | Rewrite/Sources/Apps/mgtv.conf:64 | final-exact | hb-boom.api.mgtv.com | 命中敏感链路关键词 |
@@ -230,23 +230,23 @@
 | MITM | medium | 视频 / 音乐播放链路 | Rewrite/Sources/Apps/mgtv.conf:64 | final-exact | mobile-thor.api.mgtv.com | 命中敏感链路关键词 |
 | MITM | medium | 视频 / 音乐播放链路 | Rewrite/Sources/Apps/mgtv.conf:64 | final-exact | mobile.api.mgtv.com | 命中敏感链路关键词 |
 | MITM | medium | 视频 / 音乐播放链路 | Rewrite/Sources/Apps/mgtv.conf:64 | final-exact | mobileso.bz.mgtv.com | 命中敏感链路关键词 |
-| MITM | medium | 视频 / 音乐播放链路 | Rewrite/Sources/Apps/netease-music.conf:79 | final-exact | interface.music.163.com | 命中敏感链路关键词 |
-| MITM | medium | 视频 / 音乐播放链路 | Rewrite/Sources/Apps/netease-music.conf:79 | final-exact | interface3.music.163.com | 命中敏感链路关键词 |
-| MITM | medium | 视频 / 音乐播放链路 | Rewrite/Sources/Apps/netease-music.conf:79 | final-exact | interface9.music.163.com | 命中敏感链路关键词 |
-| MITM | medium | 视频 / 音乐播放链路 | Rewrite/Sources/Apps/netease-music.conf:79 | final-exact | ipv4.music.163.com | 命中敏感链路关键词 |
-| MITM | medium | 视频 / 音乐播放链路 | Rewrite/Sources/Apps/netease-news.conf:29 | final-exact | interface.music.163.com | 命中敏感链路关键词 |
-| MITM | medium | 视频 / 音乐播放链路 | Rewrite/Sources/Apps/netease-news.conf:29 | final-exact | interface3?.music.163.com | 命中敏感链路关键词 |
+| MITM | medium | 视频 / 音乐播放链路 | Rewrite/Sources/Apps/netease-music.conf:53 | final-exact | interface.music.163.com | 命中敏感链路关键词 |
+| MITM | medium | 视频 / 音乐播放链路 | Rewrite/Sources/Apps/netease-music.conf:53 | final-exact | interface3.music.163.com | 命中敏感链路关键词 |
+| MITM | medium | 视频 / 音乐播放链路 | Rewrite/Sources/Apps/netease-music.conf:53 | final-exact | interface9.music.163.com | 命中敏感链路关键词 |
+| MITM | medium | 视频 / 音乐播放链路 | Rewrite/Sources/Apps/netease-music.conf:53 | final-exact | ipv4.music.163.com | 命中敏感链路关键词 |
+| MITM | medium | 视频 / 音乐播放链路 | Rewrite/Sources/Apps/netease-news.conf:30 | final-exact | interface.music.163.com | 命中敏感链路关键词 |
+| MITM | medium | 视频 / 音乐播放链路 | Rewrite/Sources/Apps/netease-news.conf:30 | final-exact | interface3?.music.163.com | 命中敏感链路关键词 |
 | MITM | medium | 视频 / 音乐播放链路 | Rewrite/Sources/Apps/spotify.conf:17 | final-exact | spclient.wg.spotify.com | 命中敏感链路关键词 |
-| MITM | medium | 视频 / 音乐播放链路 | Rewrite/Sources/Apps/tencent-video.conf:33 | final-exact | vv.video.qq.com | 命中敏感链路关键词 |
+| MITM | medium | 视频 / 音乐播放链路 | Rewrite/Sources/Apps/tencent-video.conf:30 | final-exact | vv.video.qq.com | 命中敏感链路关键词 |
 | MITM | medium | 视频 / 音乐播放链路 | Rewrite/Sources/Apps/youku.conf:40 | final-exact | push.m.youku.com | 命中敏感链路关键词 |
 | MITM | medium | 视频 / 音乐播放链路 | Rewrite/Sources/Apps/youku.conf:40 | final-exact | un-acs.youku.com | 命中敏感链路关键词 |
 | MITM | medium | 视频 / 音乐播放链路 | Rewrite/Sources/Apps/youtube.conf:26 | final-exact | youtubei.googleapis.com | 命中敏感链路关键词 |
-| MITM | medium | 视频 / 音乐播放链路 / 通配 MITM | Rewrite/Sources/Apps/i-qi-yi-video.conf:44 | final-exact | *.iqiyi.com | 命中敏感链路关键词；包含通配 MITM 范围 |
+| MITM | medium | 视频 / 音乐播放链路 / 通配 MITM | Rewrite/Sources/Apps/i-qi-yi-video.conf:47 | final-exact | *.iqiyi.com | 命中敏感链路关键词；包含通配 MITM 范围 |
 | MITM | medium | 视频 / 音乐播放链路 / 通配 MITM | Rewrite/Sources/Apps/spotify.conf:17 | final-exact | *spclient.spotify.com | 命中敏感链路关键词；包含通配 MITM 范围 |
 | MITM | medium | 视频 / 音乐播放链路 / 通配 MITM | Rewrite/Sources/Apps/youtube.conf:26 | final-exact | *.googlevideo.com | 命中敏感链路关键词；包含通配 MITM 范围 |
-| MITM | medium | 通配 MITM | Rewrite/Sources/Apps/caixin-media.conf:28 | final-exact | e*.caixin.com | 包含通配 MITM 范围 |
-| MITM | medium | 通配 MITM | Rewrite/Sources/Apps/caixin-media.conf:28 | final-exact | g*.caixin.com | 包含通配 MITM 范围 |
-| MITM | medium | 通配 MITM | Rewrite/Sources/Apps/caixin-media.conf:28 | final-exact | m*.caixin.com | 包含通配 MITM 范围 |
+| MITM | medium | 通配 MITM | Rewrite/Sources/Apps/caixin-media.conf:33 | final-exact | e*.caixin.com | 包含通配 MITM 范围 |
+| MITM | medium | 通配 MITM | Rewrite/Sources/Apps/caixin-media.conf:33 | final-exact | g*.caixin.com | 包含通配 MITM 范围 |
+| MITM | medium | 通配 MITM | Rewrite/Sources/Apps/caixin-media.conf:33 | final-exact | m*.caixin.com | 包含通配 MITM 范围 |
 
 ## 建议处理流程
 

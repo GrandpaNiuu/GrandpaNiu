@@ -169,6 +169,7 @@ payload:
   - DOMAIN,dflow.bz.mgtv.com
   - DOMAIN,dig.bdurl.net
   - DOMAIN,dispatcher.360in.com
+  - DOMAIN,dns.google
   - DOMAIN,dpmtpush.dianping.com
   - DOMAIN,dsp-ad.yy.com
   - DOMAIN,dsp-x.jd.com

@@ -13,8 +13,8 @@
 
 ## Capability summary
 
-- deep: 171
-- rewrite: 153
+- deep: 170
+- rewrite: 154
 - rule: 72
 - mitm-only: 2
 - empty: 0
@@ -52,9 +52,9 @@
 - Discovery: manual
 - Capability: deep
 - Rule: 35
-- Body Rewrite: 18
+- Body Rewrite: 21
 - Map Local: 8
-- Script: 7
+- Script: 8
 - MITM: 1
 
 ## GrandpaNiu RedNote
@@ -127,6 +127,7 @@
 - Capability: deep
 - Rule: 3
 - Map Local: 6
+- Script: 7
 - MITM: 1
 
 ## GrandpaNiu MGTV
@@ -2518,10 +2519,9 @@
 ## GrandpaNiu 腾讯视频 Source
 - Source: `Rewrite/Sources/Apps/tencent-video.conf`
 - Discovery: auto
-- Capability: deep
+- Capability: rewrite
 - Rule: 16
 - URL Rewrite: 1
-- Script: 1
 - MITM: 1
 
 ## GrandpaNiu TeraBox Source

@@ -7,7 +7,7 @@
 ^https://m\.riskbird\.com/prod-qbb-api/searchHotEnt - reject-dict
 
 [Script]
-risk-bird.response.1 = type=http-response,pattern=^https://m\.riskbird\.com/prod-qbb-api/query/person/personRecommend,requires-body=1,script-path=https://kelee.one/Resource/JavaScript/RiskBird/RiskBird_remove_ads.js
+risk-bird.response.2 = type=http-response,pattern=^https://m\.riskbird\.com/prod-qbb-api/query/person/personRecommend,requires-body=1,script-path=https://kelee.one/Resource/JavaScript/RiskBird/RiskBird_remove_ads.js
 
 [MITM]
 hostname = %APPEND% m.riskbird.com

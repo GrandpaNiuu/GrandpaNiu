@@ -1,6 +1,6 @@
 # Script Aggregation Report
 
-- generated: 2026-12-31T14:58:49Z
+- generated: 2026-12-31T15:01:36Z
 - enabled: True
 - input script entries: 231
 - output script entries: 181
@@ -73,9 +73,9 @@
 - None
 
 ## Preserved Reasons
-- preserved: binary body: 1
+- preserved: binary body: 2
 - preserved: no response body: 4
-- preserved: not http-response: 5
+- preserved: not http-response: 4
 - preserved: protected app or account/payment token: 16
 - preserved: unparsable or protected: 148
 - preserved: upstream not in aggregator allowlist: 5

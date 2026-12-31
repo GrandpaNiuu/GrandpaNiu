@@ -1,14 +1,14 @@
 # MITM / REJECT 风险台账
 
-- 生成时间：2026-12-31 22:58:53 +0800
+- 生成时间：2026-12-31 23:01:41 +0800
 - 扫描 MITM hostname：801
 - 标记 MITM 风险项：166
-- 扫描 REJECT / rewrite reject 条目：4224
-- 标记 REJECT 风险项：2815
+- 扫描 REJECT / rewrite reject 条目：4225
+- 标记 REJECT 风险项：2816
 - 高风险项：73
-- 中风险项：2908
+- 中风险项：2909
 - 已映射到最终 MITM 合同的风险项：166
-- 最终成品中精确存在的 REJECT 风险项：812
+- 最终成品中精确存在的 REJECT 风险项：813
 
 ## 使用边界
 
@@ -24,11 +24,11 @@
 |---|---|---|---|---|---|---|
 | MITM | high | 登录 / 账号 / 鉴权 | `Rewrite/Sources/Apps/appso.conf:12` | `final-exact` | `sso.ifanr.com` | 命中敏感链路关键词 |
 | MITM | high | 登录 / 账号 / 鉴权 | `Rewrite/Sources/Apps/mobile-clouds.conf:14` | `final-exact` | `jzts.cmpassport.com` | 命中敏感链路关键词 |
-| MITM | high | 银行 / 支付 / 钱包 | `Rewrite/Sources/Apps/kuai-kan-comic.conf:43` | `final-exact` | `pay.kkmh.com` | 命中敏感链路关键词 |
-| MITM | high | 银行 / 支付 / 钱包 | `Rewrite/Sources/Apps/wechat-mini-programs.conf:167` | `final-exact` | `ccmsupport-sz.tenpay.com` | 命中敏感链路关键词 |
-| MITM | high | 银行 / 支付 / 钱包 | `Rewrite/Sources/Apps/wechat-mini-programs.conf:167` | `final-exact` | `creditcardapp.bankcomm.com` | 命中敏感链路关键词 |
-| MITM | high | 银行 / 支付 / 钱包 | `Rewrite/Sources/Apps/wechat-mini-programs.conf:167` | `final-exact` | `mbmodule-openapi.paas.cmbchina.com` | 命中敏感链路关键词 |
-| MITM | high | 银行 / 支付 / 钱包 / 图片 / 静态 CDN | `Rewrite/Sources/Apps/kuai-kan-comic.conf:43` | `final-exact` | `cdn-pay.kkmh.com` | 命中敏感链路关键词 |
+| MITM | high | 银行 / 支付 / 钱包 | `Rewrite/Sources/Apps/kuai-kan-comic.conf:47` | `final-exact` | `pay.kkmh.com` | 命中敏感链路关键词 |
+| MITM | high | 银行 / 支付 / 钱包 | `Rewrite/Sources/Apps/wechat-mini-programs.conf:183` | `final-exact` | `ccmsupport-sz.tenpay.com` | 命中敏感链路关键词 |
+| MITM | high | 银行 / 支付 / 钱包 | `Rewrite/Sources/Apps/wechat-mini-programs.conf:183` | `final-exact` | `creditcardapp.bankcomm.com` | 命中敏感链路关键词 |
+| MITM | high | 银行 / 支付 / 钱包 | `Rewrite/Sources/Apps/wechat-mini-programs.conf:183` | `final-exact` | `mbmodule-openapi.paas.cmbchina.com` | 命中敏感链路关键词 |
+| MITM | high | 银行 / 支付 / 钱包 / 图片 / 静态 CDN | `Rewrite/Sources/Apps/kuai-kan-comic.conf:47` | `final-exact` | `cdn-pay.kkmh.com` | 命中敏感链路关键词 |
 | MITM | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/aiinquiry.conf:22` | `final-exact` | `aiqicha.baidu.com` | 命中敏感链路关键词 |
 | MITM | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/baidu-input-method.conf:20` | `final-exact` | `imeres.baidu.com` | 命中敏感链路关键词 |
 | MITM | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/baidu-input-method.conf:20` | `final-exact` | `mbd.baidu.com` | 命中敏感链路关键词 |
@@ -47,8 +47,8 @@
 | MITM | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/baidu.conf:12` | `final-exact` | `www.baidu.com` | 命中敏感链路关键词 |
 | MITM | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/baidupan.conf:27` | `final-exact` | `pan.baidu.com` | 命中敏感链路关键词 |
 | MITM | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/damai.conf:18` | `final-exact` | `acs.m.taobao.com` | 命中敏感链路关键词 |
-| MITM | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/i-mai-cai.conf:21` | `final-exact` | `mall.meituan.com` | 命中敏感链路关键词 |
-| MITM | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/i-mai-cai.conf:21` | `final-exact` | `portal-portm.meituan.com` | 命中敏感链路关键词 |
+| MITM | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/i-mai-cai.conf:22` | `final-exact` | `mall.meituan.com` | 命中敏感链路关键词 |
+| MITM | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/i-mai-cai.conf:22` | `final-exact` | `portal-portm.meituan.com` | 命中敏感链路关键词 |
 | MITM | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/jd.conf:23` | `final-exact` | `api.m.jd.com` | 命中敏感链路关键词 |
 | MITM | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/jdwaimai.conf:19` | `final-exact` | `api.m.jd.com` | 命中敏感链路关键词 |
 | MITM | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/meituan.conf:30` | `final-exact` | `apimobile.meituan.com` | 命中敏感链路关键词 |
@@ -64,8 +64,8 @@
 | MITM | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/taobao.conf:44` | `final-exact` | `guide-acs.m.taobao.com` | 命中敏感链路关键词 |
 | MITM | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/taopiaopiao.conf:19` | `final-exact` | `acs.m.taobao.com` | 命中敏感链路关键词 |
 | MITM | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/tieba.conf:18` | `final-exact` | `tiebac.baidu.com` | 命中敏感链路关键词 |
-| MITM | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/wechat-mini-programs.conf:167` | `final-exact` | `api.pinduoduo.com` | 命中敏感链路关键词 |
-| MITM | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/wechat-mini-programs.conf:167` | `final-exact` | `rms.meituan.com` | 命中敏感链路关键词 |
+| MITM | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/wechat-mini-programs.conf:183` | `final-exact` | `api.pinduoduo.com` | 命中敏感链路关键词 |
+| MITM | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/wechat-mini-programs.conf:183` | `final-exact` | `rms.meituan.com` | 命中敏感链路关键词 |
 | MITM | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/wechat-official-accounts.conf:16` | `final-exact` | `mp.weixin.qq.com` | 命中敏感链路关键词 |
 | MITM | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/wechat.conf:17` | `final-exact` | `mp.weixin.qq.com` | 命中敏感链路关键词 |
 | MITM | medium | 国内 App 核心 API / 通配 MITM | `Rewrite/Sources/Apps/amap.conf:81` | `final-exact` | `*.amap.com` | 命中敏感链路关键词；包含通配 MITM 范围 |
@@ -77,31 +77,31 @@
 | MITM | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/di-duan-ying-shi.conf:15` | `final-exact` | `img.ddrk.me` | 命中敏感链路关键词 |
 | MITM | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/dian-shi-jia.conf:13` | `final-exact` | `cdn.dianshihome.com` | 命中敏感链路关键词 |
 | MITM | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/dlabel-cloud-tag.conf:13` | `final-exact` | `imagepc.ctaiot.com` | 命中敏感链路关键词 |
-| MITM | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/douyu.conf:27` | `final-exact` | `apiv2.douyucdn.cn` | 命中敏感链路关键词 |
-| MITM | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/douyu.conf:27` | `final-exact` | `rtbapi.douyucdn.cn` | 命中敏感链路关键词 |
-| MITM | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/douyu.conf:27` | `final-exact` | `venus.douyucdn.cn` | 命中敏感链路关键词 |
+| MITM | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/douyu.conf:32` | `final-exact` | `apiv2.douyucdn.cn` | 命中敏感链路关键词 |
+| MITM | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/douyu.conf:32` | `final-exact` | `rtbapi.douyucdn.cn` | 命中敏感链路关键词 |
+| MITM | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/douyu.conf:32` | `final-exact` | `venus.douyucdn.cn` | 命中敏感链路关键词 |
 | MITM | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/jie-mian-news.conf:12` | `final-exact` | `img.jiemian.com` | 命中敏感链路关键词 |
 | MITM | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/kingsoft-power-word.conf:26` | `final-exact` | `mobile-pic.cache.iciba.com` | 命中敏感链路关键词 |
-| MITM | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/kuai-kan-comic.conf:43` | `final-exact` | `cdn-api.kkmh.com` | 命中敏感链路关键词 |
-| MITM | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/kuai-kan-comic.conf:43` | `final-exact` | `cdn-h5.kuaikanmanhua.com` | 命中敏感链路关键词 |
-| MITM | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/kuai-kan-comic.conf:43` | `final-exact` | `cdn-shop.kkmh.com` | 命中敏感链路关键词 |
-| MITM | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/kuai-kan-comic.conf:43` | `final-exact` | `cdn-social.kkmh.com` | 命中敏感链路关键词 |
-| MITM | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/kuai-kan-comic.conf:43` | `final-exact` | `cdn-topic.kkmh.com` | 命中敏感链路关键词 |
-| MITM | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/kuai-kan-comic.conf:43` | `final-exact` | `topic.kkmh.com` | 命中敏感链路关键词 |
+| MITM | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/kuai-kan-comic.conf:47` | `final-exact` | `cdn-api.kkmh.com` | 命中敏感链路关键词 |
+| MITM | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/kuai-kan-comic.conf:47` | `final-exact` | `cdn-h5.kuaikanmanhua.com` | 命中敏感链路关键词 |
+| MITM | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/kuai-kan-comic.conf:47` | `final-exact` | `cdn-shop.kkmh.com` | 命中敏感链路关键词 |
+| MITM | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/kuai-kan-comic.conf:47` | `final-exact` | `cdn-social.kkmh.com` | 命中敏感链路关键词 |
+| MITM | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/kuai-kan-comic.conf:47` | `final-exact` | `cdn-topic.kkmh.com` | 命中敏感链路关键词 |
+| MITM | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/kuai-kan-comic.conf:47` | `final-exact` | `topic.kkmh.com` | 命中敏感链路关键词 |
 | MITM | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/lenovo-print.conf:12` | `final-exact` | `abcapi.lenovoimage.com` | 命中敏感链路关键词 |
-| MITM | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/line.conf:51` | `final-exact` | `ad.line-scdn.net` | 命中敏感链路关键词 |
-| MITM | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/line.conf:51` | `final-exact` | `d.line-scdn.net` | 命中敏感链路关键词 |
-| MITM | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/line.conf:51` | `final-exact` | `ec-bot-obs.line-scdn.net` | 命中敏感链路关键词 |
-| MITM | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/line.conf:51` | `final-exact` | `obs.line-scdn.net` | 命中敏感链路关键词 |
-| MITM | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/line.conf:51` | `final-exact` | `scdn.line-apps.com` | 命中敏感链路关键词 |
-| MITM | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/line.conf:51` | `final-exact` | `static.line-scdn.net` | 命中敏感链路关键词 |
+| MITM | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/line.conf:58` | `final-exact` | `ad.line-scdn.net` | 命中敏感链路关键词 |
+| MITM | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/line.conf:58` | `final-exact` | `d.line-scdn.net` | 命中敏感链路关键词 |
+| MITM | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/line.conf:58` | `final-exact` | `ec-bot-obs.line-scdn.net` | 命中敏感链路关键词 |
+| MITM | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/line.conf:58` | `final-exact` | `obs.line-scdn.net` | 命中敏感链路关键词 |
+| MITM | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/line.conf:58` | `final-exact` | `scdn.line-apps.com` | 命中敏感链路关键词 |
+| MITM | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/line.conf:58` | `final-exact` | `static.line-scdn.net` | 命中敏感链路关键词 |
 | MITM | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/lofter.conf:14` | `final-exact` | `images.pinduoduo.com` | 命中敏感链路关键词 |
 | MITM | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/ma-ka-long-wan-tu.conf:13` | `final-exact` | `static01.versa-ai.com` | 命中敏感链路关键词 |
 | MITM | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/ma-ma-wang-yun-yu.conf:12` | `final-exact` | `qimg.cdnmama.com` | 命中敏感链路关键词 |
 | MITM | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/mai-dui-dui.conf:19` | `final-exact` | `conf-darwin.xycdn.com` | 命中敏感链路关键词 |
 | MITM | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/mai-dui-dui.conf:19` | `final-exact` | `mobads-pre-config.cdn.bcebos.com` | 命中敏感链路关键词 |
-| MITM | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/mkz.conf:18` | `final-exact` | `base.mkzcdn.com` | 命中敏感链路关键词 |
-| MITM | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/picc-insurance.conf:19` | `final-exact` | `zgrb.epicc.com.cn` | 命中敏感链路关键词 |
+| MITM | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/mkz.conf:19` | `final-exact` | `base.mkzcdn.com` | 命中敏感链路关键词 |
+| MITM | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/picc-insurance.conf:21` | `final-exact` | `zgrb.epicc.com.cn` | 命中敏感链路关键词 |
 | MITM | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/qi-shui-music.conf:16` | `final-exact` | `lf-cdn-tos.bytescm.com` | 命中敏感链路关键词 |
 | MITM | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/qi-xin-bao.conf:21` | `final-exact` | `qxb-minicode-pic-osscache.qixin.com` | 命中敏感链路关键词 |
 | MITM | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/quan-min-ge-ge.conf:12` | `final-exact` | `y.gtimg.cn` | 命中敏感链路关键词 |
@@ -113,18 +113,18 @@
 | MITM | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/tencent-games-community.conf:12` | `final-exact` | `static.gameplus.qq.com` | 命中敏感链路关键词 |
 | MITM | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/tencent-sports.conf:13` | `final-exact` | `sports3.gtimg.com` | 命中敏感链路关键词 |
 | MITM | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/ttvoice.conf:12` | `final-exact` | `ga-album-cdnqn.52tt.com` | 命中敏感链路关键词 |
-| MITM | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/wechat-mini-programs.conf:167` | `final-exact` | `appuser-static.huolala.cn` | 命中敏感链路关键词 |
-| MITM | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/wechat-mini-programs.conf:167` | `final-exact` | `fscdn.zto.com` | 命中敏感链路关键词 |
-| MITM | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/wechat-mini-programs.conf:167` | `final-exact` | `images.qmai.cn` | 命中敏感链路关键词 |
+| MITM | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/wechat-mini-programs.conf:183` | `final-exact` | `appuser-static.huolala.cn` | 命中敏感链路关键词 |
+| MITM | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/wechat-mini-programs.conf:183` | `final-exact` | `fscdn.zto.com` | 命中敏感链路关键词 |
+| MITM | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/wechat-mini-programs.conf:183` | `final-exact` | `images.qmai.cn` | 命中敏感链路关键词 |
 | MITM | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/xfuse.conf:12` | `final-exact` | `img.mofyi.com` | 命中敏感链路关键词 |
 | MITM | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/xiaojukeji-charge.conf:20` | `final-exact` | `am.didistatic.com` | 命中敏感链路关键词 |
 | MITM | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/zdm.conf:57` | `final-exact` | `haojia-cdn.smzdm.com` | 命中敏感链路关键词 |
 | MITM | medium | 图片 / 静态 CDN / 通配 MITM | `Rewrite/Sources/Apps/58-tong-cheng.conf:34` | `final-exact` | `*.58cdn.com.cn` | 命中敏感链路关键词；包含通配 MITM 范围 |
 | MITM | medium | 图片 / 静态 CDN / 通配 MITM | `Rewrite/Sources/Apps/che-lai-le.conf:23` | `final-exact` | `cdn.*.chelaileapp.cn` | 命中敏感链路关键词；包含通配 MITM 范围 |
 | MITM | medium | 图片 / 静态 CDN / 通配 MITM | `Rewrite/Sources/Apps/huya.conf:14` | `final-exact` | `*.msstatic.com` | 命中敏感链路关键词；包含通配 MITM 范围 |
-| MITM | medium | 图片 / 静态 CDN / 通配 MITM | `Rewrite/Sources/Apps/qqksong.conf:52` | `final-exact` | `amsweb-cdn-*-1258344696.file.myqcloud.com` | 命中敏感链路关键词；包含通配 MITM 范围 |
-| MITM | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/bilibili.conf:87` | `final-exact` | `grpc.biliapi.net` | 命中敏感链路关键词 |
-| MITM | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/i-qi-yi-video.conf:44` | `final-exact` | `-i.vip.iqiyi.com` | 命中敏感链路关键词 |
+| MITM | medium | 图片 / 静态 CDN / 通配 MITM | `Rewrite/Sources/Apps/qqksong.conf:54` | `final-exact` | `amsweb-cdn-*-1258344696.file.myqcloud.com` | 命中敏感链路关键词；包含通配 MITM 范围 |
+| MITM | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/bilibili.conf:91` | `final-exact` | `grpc.biliapi.net` | 命中敏感链路关键词 |
+| MITM | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/i-qi-yi-video.conf:47` | `final-exact` | `-i.vip.iqiyi.com` | 命中敏感链路关键词 |
 | MITM | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/mgtv.conf:64` | `final-exact` | `damang.api.mgtv.com` | 命中敏感链路关键词 |
 | MITM | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/mgtv.conf:64` | `final-exact` | `dc?.bz.mgtv.com` | 命中敏感链路关键词 |
 | MITM | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/mgtv.conf:64` | `final-exact` | `hb-boom.api.mgtv.com` | 命中敏感链路关键词 |
@@ -132,23 +132,23 @@
 | MITM | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/mgtv.conf:64` | `final-exact` | `mobile-thor.api.mgtv.com` | 命中敏感链路关键词 |
 | MITM | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/mgtv.conf:64` | `final-exact` | `mobile.api.mgtv.com` | 命中敏感链路关键词 |
 | MITM | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/mgtv.conf:64` | `final-exact` | `mobileso.bz.mgtv.com` | 命中敏感链路关键词 |
-| MITM | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/netease-music.conf:79` | `final-exact` | `interface.music.163.com` | 命中敏感链路关键词 |
-| MITM | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/netease-music.conf:79` | `final-exact` | `interface3.music.163.com` | 命中敏感链路关键词 |
-| MITM | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/netease-music.conf:79` | `final-exact` | `interface9.music.163.com` | 命中敏感链路关键词 |
-| MITM | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/netease-music.conf:79` | `final-exact` | `ipv4.music.163.com` | 命中敏感链路关键词 |
-| MITM | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/netease-news.conf:29` | `final-exact` | `interface.music.163.com` | 命中敏感链路关键词 |
-| MITM | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/netease-news.conf:29` | `final-exact` | `interface3?.music.163.com` | 命中敏感链路关键词 |
+| MITM | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/netease-music.conf:53` | `final-exact` | `interface.music.163.com` | 命中敏感链路关键词 |
+| MITM | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/netease-music.conf:53` | `final-exact` | `interface3.music.163.com` | 命中敏感链路关键词 |
+| MITM | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/netease-music.conf:53` | `final-exact` | `interface9.music.163.com` | 命中敏感链路关键词 |
+| MITM | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/netease-music.conf:53` | `final-exact` | `ipv4.music.163.com` | 命中敏感链路关键词 |
+| MITM | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/netease-news.conf:30` | `final-exact` | `interface.music.163.com` | 命中敏感链路关键词 |
+| MITM | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/netease-news.conf:30` | `final-exact` | `interface3?.music.163.com` | 命中敏感链路关键词 |
 | MITM | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/spotify.conf:17` | `final-exact` | `spclient.wg.spotify.com` | 命中敏感链路关键词 |
-| MITM | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/tencent-video.conf:33` | `final-exact` | `vv.video.qq.com` | 命中敏感链路关键词 |
+| MITM | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/tencent-video.conf:30` | `final-exact` | `vv.video.qq.com` | 命中敏感链路关键词 |
 | MITM | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/youku.conf:40` | `final-exact` | `push.m.youku.com` | 命中敏感链路关键词 |
 | MITM | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/youku.conf:40` | `final-exact` | `un-acs.youku.com` | 命中敏感链路关键词 |
 | MITM | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/youtube.conf:26` | `final-exact` | `youtubei.googleapis.com` | 命中敏感链路关键词 |
-| MITM | medium | 视频 / 音乐播放链路 / 通配 MITM | `Rewrite/Sources/Apps/i-qi-yi-video.conf:44` | `final-exact` | `*.iqiyi.com` | 命中敏感链路关键词；包含通配 MITM 范围 |
+| MITM | medium | 视频 / 音乐播放链路 / 通配 MITM | `Rewrite/Sources/Apps/i-qi-yi-video.conf:47` | `final-exact` | `*.iqiyi.com` | 命中敏感链路关键词；包含通配 MITM 范围 |
 | MITM | medium | 视频 / 音乐播放链路 / 通配 MITM | `Rewrite/Sources/Apps/spotify.conf:17` | `final-exact` | `*spclient.spotify.com` | 命中敏感链路关键词；包含通配 MITM 范围 |
 | MITM | medium | 视频 / 音乐播放链路 / 通配 MITM | `Rewrite/Sources/Apps/youtube.conf:26` | `final-exact` | `*.googlevideo.com` | 命中敏感链路关键词；包含通配 MITM 范围 |
-| MITM | medium | 通配 MITM | `Rewrite/Sources/Apps/caixin-media.conf:28` | `final-exact` | `e*.caixin.com` | 包含通配 MITM 范围 |
-| MITM | medium | 通配 MITM | `Rewrite/Sources/Apps/caixin-media.conf:28` | `final-exact` | `g*.caixin.com` | 包含通配 MITM 范围 |
-| MITM | medium | 通配 MITM | `Rewrite/Sources/Apps/caixin-media.conf:28` | `final-exact` | `m*.caixin.com` | 包含通配 MITM 范围 |
+| MITM | medium | 通配 MITM | `Rewrite/Sources/Apps/caixin-media.conf:33` | `final-exact` | `e*.caixin.com` | 包含通配 MITM 范围 |
+| MITM | medium | 通配 MITM | `Rewrite/Sources/Apps/caixin-media.conf:33` | `final-exact` | `g*.caixin.com` | 包含通配 MITM 范围 |
+| MITM | medium | 通配 MITM | `Rewrite/Sources/Apps/caixin-media.conf:33` | `final-exact` | `m*.caixin.com` | 包含通配 MITM 范围 |
 | MITM | medium | 通配 MITM | `Rewrite/Sources/Apps/didi.conf:48` | `final-exact` | `113.46.225.*` | 包含通配 MITM 范围 |
 | MITM | medium | 通配 MITM | `Rewrite/Sources/Apps/didi.conf:48` | `final-exact` | `116.85.*` | 包含通配 MITM 范围 |
 | MITM | medium | 通配 MITM | `Rewrite/Sources/Apps/didi.conf:48` | `final-exact` | `120.241.142.*` | 包含通配 MITM 范围 |
@@ -172,16 +172,16 @@
 | MITM | medium | 通配 MITM | `Rewrite/Sources/Apps/kuai-shou.conf:23` | `final-exact` | `az*-api-js.gifshow.com` | 包含通配 MITM 范围 |
 | MITM | medium | 通配 MITM | `Rewrite/Sources/Apps/kuai-shou.conf:23` | `final-exact` | `az*-api.ksapisrv.com` | 包含通配 MITM 范围 |
 | MITM | medium | 通配 MITM | `Rewrite/Sources/Apps/kuai-shou.conf:23` | `final-exact` | `az*-live.ksapisrv.com` | 包含通配 MITM 范围 |
-| MITM | medium | 通配 MITM | `Rewrite/Sources/Apps/kuwo.conf:33` | `final-exact` | `vip*.kuwo.cn` | 包含通配 MITM 范围 |
+| MITM | medium | 通配 MITM | `Rewrite/Sources/Apps/kuwo.conf:38` | `final-exact` | `vip*.kuwo.cn` | 包含通配 MITM 范围 |
 | MITM | medium | 通配 MITM | `Rewrite/Sources/Apps/mai-dui-dui.conf:19` | `final-exact` | `*.ubixioe.com` | 包含通配 MITM 范围 |
 | MITM | medium | 通配 MITM | `Rewrite/Sources/Apps/man-hua-ren.conf:14` | `final-exact` | `*mangaapi.manhuaren.*` | 包含通配 MITM 范围 |
 | MITM | medium | 通配 MITM | `Rewrite/Sources/Apps/pcauto.conf:14` | `final-exact` | `*.pcauto.com.cn` | 包含通配 MITM 范围 |
 | MITM | medium | 通配 MITM | `Rewrite/Sources/Apps/pcauto.conf:14` | `final-exact` | `*.pconline.com.cn` | 包含通配 MITM 范围 |
 | MITM | medium | 通配 MITM | `Rewrite/Sources/Apps/qi-shui-music.conf:16` | `final-exact` | `sf*-fe-tos.pglstatp-toutiao.com` | 包含通配 MITM 范围 |
-| MITM | medium | 通配 MITM | `Rewrite/Sources/Apps/soda-music.conf:33` | `final-exact` | `tnc*-*.zijieapi.com` | 包含通配 MITM 范围 |
+| MITM | medium | 通配 MITM | `Rewrite/Sources/Apps/soda-music.conf:34` | `final-exact` | `tnc*-*.zijieapi.com` | 包含通配 MITM 范围 |
 | MITM | medium | 通配 MITM | `Rewrite/Sources/Apps/soul.conf:36` | `final-exact` | `api*.soulapp.cn` | 包含通配 MITM 范围 |
 | MITM | medium | 通配 MITM | `Rewrite/Sources/Apps/tube-max.conf:23` | `final-exact` | `*.i18n-pglstatp.com` | 包含通配 MITM 范围 |
-| MITM | medium | 通配 MITM | `Rewrite/Sources/Apps/wechat-mini-programs.conf:167` | `final-exact` | `capis*.didapinche.com` | 包含通配 MITM 范围 |
+| MITM | medium | 通配 MITM | `Rewrite/Sources/Apps/wechat-mini-programs.conf:183` | `final-exact` | `capis*.didapinche.com` | 包含通配 MITM 范围 |
 | MITM | medium | 通配 MITM | `Rewrite/Sources/Apps/weibo.conf:90` | `final-exact` | `*.weibo.cn` | 包含通配 MITM 范围 |
 | MITM | medium | 通配 MITM | `Rewrite/Sources/Apps/weibo.conf:90` | `final-exact` | `*.weibo.com` | 包含通配 MITM 范围 |
 | MITM | medium | 通配 MITM | `Rewrite/Sources/Apps/weimai.conf:13` | `final-exact` | `confssl*.iweimai.cn` | 包含通配 MITM 范围 |
@@ -203,9 +203,9 @@
 | REJECT | high | 登录 / 账号 / 鉴权 | `Rewrite/Sources/Apps/etouch-ecalendar.conf:12` | `source-only-or-compiled` | `^https://client-lz\.rili\.cn/lizhi/api/auth/voice_room_entrance/list\? - reject-dict` | 命中敏感链路关键词 |
 | REJECT | high | 登录 / 账号 / 鉴权 | `Rewrite/Sources/Apps/huo-mao.conf:9` | `source-only-or-compiled` | `^https?://api\.huomao\.com/channels/loginAd - reject` | 命中敏感链路关键词 |
 | REJECT | high | 登录 / 账号 / 鉴权 | `Rewrite/Sources/Apps/pu-pu-mall.conf:9` | `source-only-or-compiled` | `^https://j1\.pupuapi\.com/client/account/discount/order - reject` | 命中敏感链路关键词 |
-| REJECT | high | 登录 / 账号 / 鉴权 | `Rewrite/Sources/Apps/wechat-mini-programs.conf:101` | `source-only-or-compiled` | `^https://gw-passenger-wap\.01zhuanche\.com/gw-passenger-wap/zhuanche-passenger-token/commonSkipToken/common/getAdList - reject-dict` | 命中敏感链路关键词 |
-| REJECT | high | 登录 / 账号 / 鉴权 | `Rewrite/Sources/Apps/wechat-mini-programs.conf:104` | `source-only-or-compiled` | `^https://passenger\.t3go\.cn/passenger-activity-api/notoken/api/v1/resource/getSource - reject-dict` | 命中敏感链路关键词 |
-| REJECT | high | 登录 / 账号 / 鉴权 | `Rewrite/Sources/Apps/wechat-mini-programs.conf:126` | `source-only-or-compiled` | `^https://api\.szbgcx\.cn/account/adv/ - reject` | 命中敏感链路关键词 |
+| REJECT | high | 登录 / 账号 / 鉴权 | `Rewrite/Sources/Apps/wechat-mini-programs.conf:105` | `source-only-or-compiled` | `^https://gw-passenger-wap\.01zhuanche\.com/gw-passenger-wap/zhuanche-passenger-token/commonSkipToken/common/getAdList - reject-dict` | 命中敏感链路关键词 |
+| REJECT | high | 登录 / 账号 / 鉴权 | `Rewrite/Sources/Apps/wechat-mini-programs.conf:108` | `source-only-or-compiled` | `^https://passenger\.t3go\.cn/passenger-activity-api/notoken/api/v1/resource/getSource - reject-dict` | 命中敏感链路关键词 |
+| REJECT | high | 登录 / 账号 / 鉴权 | `Rewrite/Sources/Apps/wechat-mini-programs.conf:130` | `source-only-or-compiled` | `^https://api\.szbgcx\.cn/account/adv/ - reject` | 命中敏感链路关键词 |
 | REJECT | high | 登录 / 账号 / 鉴权 | `Rewrite/Sources/Apps/xia-chu-fang.conf:10` | `source-only-or-compiled` | `^https://api\.xiachufang\.com/v2/account/feeds_v7\.json - reject-dict` | 命中敏感链路关键词 |
 | REJECT | high | 登录 / 账号 / 鉴权 | `Rewrite/Sources/Apps/xiao-hei-he.conf:9` | `source-only-or-compiled` | `^https://api\.xiaoheihe\.cn/account/get_ads_info_v2 - reject-dict` | 命中敏感链路关键词 |
 | REJECT | high | 登录 / 账号 / 鉴权 | `Rewrite/Sources/URL-Rewrite-qingrex-miniapp-app-ad.conf:55` | `source-only-or-compiled` | `^https:\/\/api\.szbgcx\.cn\/account\/adv\/ - reject` | 命中敏感链路关键词 |
@@ -236,9 +236,9 @@
 | REJECT | high | 登录 / 账号 / 鉴权 / 图片 / 静态 CDN | `Rewrite/Sources/URL-Rewrite.conf:1014` | `source-only-or-compiled` | `^https?:\/\/m\.client\.10010\.com\/mobileService\/(activity\|customer)\/(accountListData\|get_client_adv\|get_startadv) - reject-img` | 命中敏感链路关键词 |
 | REJECT | high | 登录 / 账号 / 鉴权 / 图片 / 静态 CDN | `Rewrite/Sources/URL-Rewrite.conf:1462` | `source-only-or-compiled` | `^https?:\/\/www\.dpfile\.com\/picasso\/picasso-qa\/src\/AnswerList\/AnswerList-bundle - reject` | 命中敏感链路关键词 |
 | REJECT | high | 登录 / 账号 / 鉴权 / 图片 / 静态 CDN | `Rewrite/Sources/URL-Rewrite.conf:958` | `source-only-or-compiled` | `^https?:\/\/jx3comm\.xoyocdn\.com\/jx3gc\/zhcn\/login_ad\/WebCareer\/WebCareerTab\.txt - reject` | 命中敏感链路关键词 |
-| REJECT | high | 银行 / 支付 / 钱包 | `Rewrite/Sources/Apps/wechat-mini-programs.conf:23` | `source-only-or-compiled` | `^https://creditcardapp\.bankcomm\.com/cnsvPmpaMdbcardWeb/page/getGuidePageAds - reject` | 命中敏感链路关键词 |
-| REJECT | high | 银行 / 支付 / 钱包 | `Rewrite/Sources/Apps/wechat-mini-programs.conf:24` | `source-only-or-compiled` | `^https://mbmodule-openapi\.paas\.cmbchina\.com/graphic/v2/module/graphic - reject` | 命中敏感链路关键词 |
-| REJECT | high | 银行 / 支付 / 钱包 | `Rewrite/Sources/Apps/wechat-mini-programs.conf:82` | `source-only-or-compiled` | `^https://ccmsupport-sz\.tenpay\.com/cgi-bin/common/ccm_page_element.cgi - reject` | 命中敏感链路关键词 |
+| REJECT | high | 银行 / 支付 / 钱包 | `Rewrite/Sources/Apps/wechat-mini-programs.conf:27` | `source-only-or-compiled` | `^https://creditcardapp\.bankcomm\.com/cnsvPmpaMdbcardWeb/page/getGuidePageAds - reject` | 命中敏感链路关键词 |
+| REJECT | high | 银行 / 支付 / 钱包 | `Rewrite/Sources/Apps/wechat-mini-programs.conf:28` | `source-only-or-compiled` | `^https://mbmodule-openapi\.paas\.cmbchina\.com/graphic/v2/module/graphic - reject` | 命中敏感链路关键词 |
+| REJECT | high | 银行 / 支付 / 钱包 | `Rewrite/Sources/Apps/wechat-mini-programs.conf:86` | `source-only-or-compiled` | `^https://ccmsupport-sz\.tenpay\.com/cgi-bin/common/ccm_page_element.cgi - reject` | 命中敏感链路关键词 |
 | REJECT | high | 银行 / 支付 / 钱包 | `Rewrite/Sources/Rule.conf:101` | `source-only-or-compiled` | `DOMAIN,iisp-oidea.mbs.boc.cn,REJECT,pre-matching` | 命中敏感链路关键词 |
 | REJECT | high | 银行 / 支付 / 钱包 | `Rewrite/Sources/Rule.conf:102` | `source-only-or-compiled` | `DOMAIN,iisp.mbs.boc.cn,REJECT,pre-matching` | 命中敏感链路关键词 |
 | REJECT | high | 银行 / 支付 / 钱包 | `Rewrite/Sources/URL-Rewrite-qingrex-miniapp-app-ad.conf:10` | `source-only-or-compiled` | `^https:\/\/creditcardapp\.bankcomm\.com\/cnsvPmpaMdbcardWeb\/page\/getGuidePageAds - reject` | 命中敏感链路关键词 |
@@ -304,7 +304,7 @@
 | REJECT | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/i-mai-cai.conf:13` | `source-only-or-compiled` | `^https://mall\.meituan\.com/api/c/banner/ - reject-dict` | 命中敏感链路关键词 |
 | REJECT | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/i-mai-cai.conf:14` | `source-only-or-compiled` | `^https://mall\.meituan\.com/api/c/poi/\d+/personal/recommend - reject-dict` | 命中敏感链路关键词 |
 | REJECT | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/i-mai-cai.conf:9` | `source-only-or-compiled` | `^https://mall\.meituan\.com/api/c/homepage/splash - reject-dict` | 命中敏感链路关键词 |
-| REJECT | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/jump.conf:11` | `final-exact` | `DOMAIN,s3plus.meituan.net,REJECT` | 命中敏感链路关键词 |
+| REJECT | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/jump.conf:12` | `final-exact` | `DOMAIN,s3plus.meituan.net,REJECT` | 命中敏感链路关键词 |
 | REJECT | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/meituan.conf:10` | `final-exact` | `DOMAIN,lx0.meituan.com,REJECT,pre-matching` | 命中敏感链路关键词 |
 | REJECT | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/meituan.conf:11` | `final-exact` | `DOMAIN,r.dianping.com,REJECT,pre-matching` | 命中敏感链路关键词 |
 | REJECT | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/meituan.conf:12` | `final-exact` | `DOMAIN,tte.meituan.com,REJECT,pre-matching` | 命中敏感链路关键词 |
@@ -444,7 +444,7 @@
 | REJECT | medium | 国内 App 核心 API | `Rules/web-ads.list:85` | `final-exact` | `DOMAIN,mobads.baidu.com,REJECT,pre-matching` | 命中敏感链路关键词 |
 | REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/17173-game.conf:13` | `final-exact` | `DOMAIN-SUFFIX,s.17173cdn.com,REJECT` | 命中敏感链路关键词 |
 | REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/18183-game.conf:9` | `final-exact` | `DOMAIN-SUFFIX,img1.18183.com,REJECT` | 命中敏感链路关键词 |
-| REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/36-kr.conf:16` | `source-only-or-compiled` | `^https://gateway\.36kr\.com/api/mis/nav/search/topicListV2\? - reject-dict` | 命中敏感链路关键词 |
+| REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/36-kr.conf:17` | `source-only-or-compiled` | `^https://gateway\.36kr\.com/api/mis/nav/search/topicListV2\? - reject-dict` | 命中敏感链路关键词 |
 | REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/58-tong-cheng.conf:14` | `final-exact` | `DOMAIN-SUFFIX,t1.58cdn.com.cn,REJECT` | 命中敏感链路关键词 |
 | REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/58-tong-cheng.conf:15` | `final-exact` | `DOMAIN-SUFFIX,t2.58cdn.com.cn,REJECT` | 命中敏感链路关键词 |
 | REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/58-tong-cheng.conf:16` | `final-exact` | `DOMAIN-SUFFIX,t3.58cdn.com.cn,REJECT` | 命中敏感链路关键词 |
@@ -453,8 +453,8 @@
 | REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/amap.conf:11` | `final-exact` | `DOMAIN-SUFFIX,v.smtcdns.com,REJECT,extended-matching,pre-matching` | 命中敏感链路关键词 |
 | REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/aol.conf:13` | `final-exact` | `DOMAIN-SUFFIX,cdn.komentary.aol.com,REJECT` | 命中敏感链路关键词 |
 | REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/baby-tree-parenting.conf:9` | `source-only-or-compiled` | `^https?://aimg\.babytreeimg\.com/group1/M00/*/*/.*.jpg - reject-200` | 命中敏感链路关键词 |
-| REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/baby-tree.conf:11` | `final-exact` | `URL-REGEX,"^http:\/\/m\.meitun\.com\/newapi\/router\/topic\/hometptf\/feedRecommend",REJECT-DICT` | 命中敏感链路关键词 |
-| REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/baby-tree.conf:12` | `final-exact` | `URL-REGEX,"^http:\/\/pic08\.babytreeimg\.com\/knowledge\/2022\/0923\/\w+",REJECT` | 命中敏感链路关键词 |
+| REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/baby-tree.conf:14` | `final-exact` | `URL-REGEX,"^http:\/\/m\.meitun\.com\/newapi\/router\/topic\/hometptf\/feedRecommend",REJECT-DICT` | 命中敏感链路关键词 |
+| REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/baby-tree.conf:16` | `final-exact` | `URL-REGEX,"^http:\/\/pic08\.babytreeimg\.com\/knowledge\/2022\/0923\/\w+",REJECT` | 命中敏感链路关键词 |
 | REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/bilibili.conf:14` | `final-exact` | `DOMAIN,promotion.pddpic.com,REJECT,pre-matching` | 命中敏感链路关键词 |
 | REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/bilibili.conf:15` | `final-exact` | `DOMAIN,promotion-1.pddpic.com,REJECT,pre-matching` | 命中敏感链路关键词 |
 | REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/bilibili.conf:16` | `final-exact` | `DOMAIN,promotion-2.pddpic.com,REJECT,pre-matching` | 命中敏感链路关键词 |
@@ -478,9 +478,9 @@
 | REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/dian-shi-jia.conf:10` | `source-only-or-compiled` | `^https?://cdn\.dianshihome\.com/static/ad/ - reject` | 命中敏感链路关键词 |
 | REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/dingdong-maicai.conf:10` | `final-exact` | `DOMAIN,ddfs-public.ddimg.mobi,REJECT` | 命中敏感链路关键词 |
 | REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/dlabel-cloud-tag.conf:9` | `source-only-or-compiled` | `^https://imagepc\.ctaiot\.com/dlabel/0/startpage - reject` | 命中敏感链路关键词 |
-| REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/douyu.conf:12` | `final-exact` | `DOMAIN,stun1.douyucdn.cn,REJECT` | 命中敏感链路关键词 |
-| REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/douyu.conf:17` | `source-only-or-compiled` | `^https://rtbapi\.douyucdn\.cn/japi/sign/app/getinfo - reject-dict` | 命中敏感链路关键词 |
-| REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/douyu.conf:9` | `final-exact` | `URL-REGEX,"^http:\/\/linkmicschedule\.douyucdn\.cn\/im_schedule\/im_gate_list",REJECT` | 命中敏感链路关键词 |
+| REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/douyu.conf:10` | `final-exact` | `URL-REGEX,"^http:\/\/linkmicschedule\.douyucdn\.cn\/im_schedule\/im_gate_list",REJECT` | 命中敏感链路关键词 |
+| REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/douyu.conf:14` | `final-exact` | `DOMAIN,stun1.douyucdn.cn,REJECT` | 命中敏感链路关键词 |
+| REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/douyu.conf:21` | `source-only-or-compiled` | `^https://rtbapi\.douyucdn\.cn/japi/sign/app/getinfo - reject-dict` | 命中敏感链路关键词 |
 | REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/eastday.conf:14` | `final-exact` | `DOMAIN-SUFFIX,afpimages.eastday,REJECT` | 命中敏感链路关键词 |
 | REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/eastday.conf:9` | `final-exact` | `DOMAIN-SUFFIX,afpimages.eastday.com,REJECT` | 命中敏感链路关键词 |
 | REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/facebook.conf:11` | `final-exact` | `DOMAIN-SUFFIX,staticxx.facebook.com,REJECT` | 命中敏感链路关键词 |
@@ -502,7 +502,7 @@
 | REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/jia-xiao-yi-dian-tong.conf:18` | `source-only-or-compiled` | `^https?://richmanmain\.jxedt\.com/advertisement/fallback - reject-img` | 命中敏感链路关键词 |
 | REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/jian-xun.conf:9` | `source-only-or-compiled` | `^https?://api\.tipsoon\.com/api/v1/top/ad - reject-img` | 命中敏感链路关键词 |
 | REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/jie-mian-news.conf:9` | `source-only-or-compiled` | `^https?://img\.jiemian\.com/ads/ - reject` | 命中敏感链路关键词 |
-| REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/jump.conf:12` | `final-exact` | `DOMAIN,images.pinduoduo.com,REJECT` | 命中敏感链路关键词 |
+| REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/jump.conf:13` | `final-exact` | `DOMAIN,images.pinduoduo.com,REJECT` | 命中敏感链路关键词 |
 | REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/kingsoft-power-word.conf:10` | `final-exact` | `DOMAIN,img.auction-ads.wpscdn.cn,REJECT` | 命中敏感链路关键词 |
 | REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/kingsoft-power-word.conf:20` | `source-only-or-compiled` | `^https?://mobile-pic\.cache\.iciba\.com/feeds_ad/ - reject` | 命中敏感链路关键词 |
 | REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/ku-gou-music.conf:16` | `final-exact` | `DOMAIN,pgdt.gtimg.com,REJECT` | 命中敏感链路关键词 |
@@ -543,21 +543,21 @@
 | REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/le-eco.conf:20` | `final-exact` | `DOMAIN-SUFFIX,static.app.m.letv.com,REJECT` | 命中敏感链路关键词 |
 | REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/leju.conf:11` | `final-exact` | `DOMAIN-SUFFIX,staticadm.leju.com,REJECT` | 命中敏感链路关键词 |
 | REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/lenovo-print.conf:9` | `source-only-or-compiled` | `^https://abcapi\.lenovoimage\.com/v1/promote/startup - reject-dict` | 命中敏感链路关键词 |
-| REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/line.conf:10` | `final-exact` | `URL-REGEX,"^https:\/\/a\.line\.me\/er\/l.*\/v\d\/event\/image",REJECT-IMG` | 命中敏感链路关键词 |
-| REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/line.conf:21` | `final-exact` | `URL-REGEX,"^https:\/\/obs\.line-scdn\.net\/0h[a-zA-Z0-9_-]{50}[a-zA-Z0-9_-]*",REJECT-DROP` | 命中敏感链路关键词 |
-| REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/line.conf:22` | `final-exact` | `URL-REGEX,"^https:\/\/obs\.line-scdn\.net\/0h.+\/(o\|m)\d+x\d+$",REJECT-DROP` | 命中敏感链路关键词 |
-| REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/line.conf:23` | `final-exact` | `URL-REGEX,"^https:\/\/obs\.line-scdn\.net\/0hGH\d",REJECT-DROP` | 命中敏感链路关键词 |
-| REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/line.conf:24` | `final-exact` | `URL-REGEX,"^https:\/\/obs\.line-scdn\.net\/0h.+\/\d+p\.mp4$",REJECT-DROP` | 命中敏感链路关键词 |
-| REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/line.conf:25` | `final-exact` | `URL-REGEX,"^https:\/\/obs\.line-scdn\.net\/r\/linecrs\/.+\/m180x180$",REJECT-IMG` | 命中敏感链路关键词 |
-| REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/line.conf:27` | `final-exact` | `URL-REGEX,"^https:\/\/ec-bot-obs\.line-scdn\.net\/0h[0-9a-zA-Z_-]{50}[0-9a-zA-Z_-]*",REJECT-IMG` | 命中敏感链路关键词 |
-| REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/line.conf:28` | `final-exact` | `URL-REGEX,"^https:\/\/d\.line-scdn\.net\/lcp-prod-photo\/20.+\.(jpg\|jpeg\|png)",REJECT-IMG` | 命中敏感链路关键词 |
-| REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/line.conf:30` | `final-exact` | `URL-REGEX,"^https:\/\/web-mmap-pay\.line-apps\.com\/tw\/liff\/campaign\/v\d\/aggregate\/ad\/banner\/",REJECT-IMG` | 命中敏感链路关键词 |
-| REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/line.conf:31` | `final-exact` | `URL-REGEX,"^https:\/\/scdn\.line-apps\.com\/lan\/image\/line\/bannerImageEvent\/",REJECT-DROP` | 命中敏感链路关键词 |
-| REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/line.conf:32` | `final-exact` | `URL-REGEX,"^https:\/\/scdn\.line-apps\.com\/lan\/document\/pageEvent\/line\/ios\/",REJECT-DROP` | 命中敏感链路关键词 |
-| REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/line.conf:46` | `source-only-or-compiled` | `^https://ad\.line-scdn\.net/0h - reject` | 命中敏感链路关键词 |
-| REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/line.conf:47` | `source-only-or-compiled` | `^https://static\.line-scdn\.net/ad-sdk/ - reject` | 命中敏感链路关键词 |
-| REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/line.conf:48` | `source-only-or-compiled` | `^https://scdn\.line-apps\.com/appresources/moretab/list\.json - reject` | 命中敏感链路关键词 |
-| REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/line.conf:9` | `final-exact` | `URL-REGEX,"^https:\/\/a\.line\.me\/er\/lads\/v\d\/ei\?",REJECT-IMG` | 命中敏感链路关键词 |
+| REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/line.conf:10` | `final-exact` | `URL-REGEX,"^https:\/\/a\.line\.me\/er\/lads\/v\d\/ei\?",REJECT-IMG` | 命中敏感链路关键词 |
+| REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/line.conf:11` | `final-exact` | `URL-REGEX,"^https:\/\/a\.line\.me\/er\/l.*\/v\d\/event\/image",REJECT-IMG` | 命中敏感链路关键词 |
+| REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/line.conf:26` | `final-exact` | `URL-REGEX,"^https:\/\/obs\.line-scdn\.net\/0h[a-zA-Z0-9_-]{50}[a-zA-Z0-9_-]*",REJECT-DROP` | 命中敏感链路关键词 |
+| REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/line.conf:27` | `final-exact` | `URL-REGEX,"^https:\/\/obs\.line-scdn\.net\/0h.+\/(o\|m)\d+x\d+$",REJECT-DROP` | 命中敏感链路关键词 |
+| REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/line.conf:28` | `final-exact` | `URL-REGEX,"^https:\/\/obs\.line-scdn\.net\/0hGH\d",REJECT-DROP` | 命中敏感链路关键词 |
+| REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/line.conf:29` | `final-exact` | `URL-REGEX,"^https:\/\/obs\.line-scdn\.net\/0h.+\/\d+p\.mp4$",REJECT-DROP` | 命中敏感链路关键词 |
+| REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/line.conf:30` | `final-exact` | `URL-REGEX,"^https:\/\/obs\.line-scdn\.net\/r\/linecrs\/.+\/m180x180$",REJECT-IMG` | 命中敏感链路关键词 |
+| REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/line.conf:33` | `final-exact` | `URL-REGEX,"^https:\/\/ec-bot-obs\.line-scdn\.net\/0h[0-9a-zA-Z_-]{50}[0-9a-zA-Z_-]*",REJECT-IMG` | 命中敏感链路关键词 |
+| REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/line.conf:34` | `final-exact` | `URL-REGEX,"^https:\/\/d\.line-scdn\.net\/lcp-prod-photo\/20.+\.(jpg\|jpeg\|png)",REJECT-IMG` | 命中敏感链路关键词 |
+| REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/line.conf:37` | `final-exact` | `URL-REGEX,"^https:\/\/web-mmap-pay\.line-apps\.com\/tw\/liff\/campaign\/v\d\/aggregate\/ad\/banner\/",REJECT-IMG` | 命中敏感链路关键词 |
+| REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/line.conf:38` | `final-exact` | `URL-REGEX,"^https:\/\/scdn\.line-apps\.com\/lan\/image\/line\/bannerImageEvent\/",REJECT-DROP` | 命中敏感链路关键词 |
+| REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/line.conf:39` | `final-exact` | `URL-REGEX,"^https:\/\/scdn\.line-apps\.com\/lan\/document\/pageEvent\/line\/ios\/",REJECT-DROP` | 命中敏感链路关键词 |
+| REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/line.conf:53` | `source-only-or-compiled` | `^https://ad\.line-scdn\.net/0h - reject` | 命中敏感链路关键词 |
+| REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/line.conf:54` | `source-only-or-compiled` | `^https://static\.line-scdn\.net/ad-sdk/ - reject` | 命中敏感链路关键词 |
+| REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/line.conf:55` | `source-only-or-compiled` | `^https://scdn\.line-apps\.com/appresources/moretab/list\.json - reject` | 命中敏感链路关键词 |
 | REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/lofter.conf:10` | `source-only-or-compiled` | `^https?://images\.pinduoduo\.com/marketing\_api - reject-200` | 命中敏感链路关键词 |
 | REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/ma-ka-long-wan-tu.conf:10` | `source-only-or-compiled` | `^https?://static01\.versa-ai\.com/upload/ec0ba51d68f9/.*.jpg - reject-200` | 命中敏感链路关键词 |
 | REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/ma-ma-wang-yun-yu.conf:9` | `source-only-or-compiled` | `^https?://qimg\.cdnmama\.com/rd - reject-dict` | 命中敏感链路关键词 |
@@ -594,11 +594,11 @@
 | REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/qi-shui-music.conf:13` | `source-only-or-compiled` | `^https://lf-cdn-tos\.bytescm\.com/obj/static/ad/ - reject` | 命中敏感链路关键词 |
 | REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/qi-xin-bao.conf:18` | `source-only-or-compiled` | `^https://qxb-minicode-pic-osscache\.qixin\.com/web/ - reject` | 命中敏感链路关键词 |
 | REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/qqksong.conf:10` | `final-exact` | `DOMAIN,adsmind.ugdtimg.com,REJECT` | 命中敏感链路关键词 |
-| REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/qqksong.conf:19` | `final-exact` | `DOMAIN,pgdt.gtimg.cn,REJECT` | 命中敏感链路关键词 |
-| REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/qqksong.conf:20` | `final-exact` | `DOMAIN,pgdt.ugdtimg.com,REJECT` | 命中敏感链路关键词 |
-| REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/qqksong.conf:21` | `final-exact` | `DOMAIN,qzs.gdtimg.com,REJECT` | 命中敏感链路关键词 |
-| REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/qqksong.conf:40` | `final-exact` | `DOMAIN-SUFFIX,ugdtimg.com,REJECT` | 命中敏感链路关键词 |
-| REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/qqksong.conf:42` | `final-exact` | `URL-REGEX,"^http:\/\/y\.gtimg\.cn\/music\/common\/upload\/t_k_main_page_banner\/",REJECT` | 命中敏感链路关键词 |
+| REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/qqksong.conf:20` | `final-exact` | `DOMAIN,pgdt.gtimg.cn,REJECT` | 命中敏感链路关键词 |
+| REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/qqksong.conf:21` | `final-exact` | `DOMAIN,pgdt.ugdtimg.com,REJECT` | 命中敏感链路关键词 |
+| REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/qqksong.conf:23` | `final-exact` | `DOMAIN,qzs.gdtimg.com,REJECT` | 命中敏感链路关键词 |
+| REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/qqksong.conf:42` | `final-exact` | `DOMAIN-SUFFIX,ugdtimg.com,REJECT` | 命中敏感链路关键词 |
+| REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/qqksong.conf:44` | `final-exact` | `URL-REGEX,"^http:\/\/y\.gtimg\.cn\/music\/common\/upload\/t_k_main_page_banner\/",REJECT` | 命中敏感链路关键词 |
 | REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/qqksong.conf:9` | `final-exact` | `DOMAIN,adsmind.gdtimg.com,REJECT` | 命中敏感链路关键词 |
 | REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/qqmusic.conf:11` | `final-exact` | `DOMAIN,adcdn.tencentmusic.com,REJECT,extended-matching,pre-matching` | 命中敏感链路关键词 |
 | REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/qqmusic.conf:12` | `final-exact` | `DOMAIN,adcdn6.tencentmusic.com,REJECT,extended-matching,pre-matching` | 命中敏感链路关键词 |
@@ -620,12 +620,12 @@
 | REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/the-paper-news.conf:13` | `final-exact` | `DOMAIN-SUFFIX,imgad.thepaper.cn,REJECT` | 命中敏感链路关键词 |
 | REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/tian-shan-yun-tv.conf:9` | `source-only-or-compiled` | `^https?://www\.tsytv\.com\.cn/api/app/ios/ads - reject-img` | 命中敏感链路关键词 |
 | REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/ttvoice.conf:9` | `source-only-or-compiled` | `^https?://ga-album-cdnqn\.52tt\.com/prod-yunying/.+.jpg - reject-dict` | 命中敏感链路关键词 |
-| REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/wechat-mini-programs.conf:22` | `source-only-or-compiled` | `^https://images\.qmai\.cn/s214925/2023 - reject-dict` | 命中敏感链路关键词 |
-| REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/wechat-mini-programs.conf:61` | `source-only-or-compiled` | `^https://appuser-static\.huolala\.cn/imgs - reject-dict` | 命中敏感链路关键词 |
-| REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/wechat-mini-programs.conf:66` | `source-only-or-compiled` | `^https://sto-customer-app\.oss-cn-shanghai\.aliyuncs\.com/images - reject-dict` | 命中敏感链路关键词 |
-| REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/wechat-mini-programs.conf:72` | `source-only-or-compiled` | `^https://fscdn\.zto\.com/fs1 - reject` | 命中敏感链路关键词 |
-| REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/wechat-mini-programs.conf:98` | `source-only-or-compiled` | `^https://cbd-gateway-service-applets\.hualala\.com/arch/api/banner/QueryBannerImgList - reject-dict` | 命中敏感链路关键词 |
-| REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/wechat-mini-programs.conf:99` | `source-only-or-compiled` | `^https://alittle-tea\.oss-cn-shanghai\.aliyuncs\.com/images/platform/alittle - reject-dict` | 命中敏感链路关键词 |
+| REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/wechat-mini-programs.conf:102` | `source-only-or-compiled` | `^https://cbd-gateway-service-applets\.hualala\.com/arch/api/banner/QueryBannerImgList - reject-dict` | 命中敏感链路关键词 |
+| REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/wechat-mini-programs.conf:103` | `source-only-or-compiled` | `^https://alittle-tea\.oss-cn-shanghai\.aliyuncs\.com/images/platform/alittle - reject-dict` | 命中敏感链路关键词 |
+| REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/wechat-mini-programs.conf:26` | `source-only-or-compiled` | `^https://images\.qmai\.cn/s214925/2023 - reject-dict` | 命中敏感链路关键词 |
+| REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/wechat-mini-programs.conf:65` | `source-only-or-compiled` | `^https://appuser-static\.huolala\.cn/imgs - reject-dict` | 命中敏感链路关键词 |
+| REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/wechat-mini-programs.conf:70` | `source-only-or-compiled` | `^https://sto-customer-app\.oss-cn-shanghai\.aliyuncs\.com/images - reject-dict` | 命中敏感链路关键词 |
+| REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/wechat-mini-programs.conf:76` | `source-only-or-compiled` | `^https://fscdn\.zto\.com/fs1 - reject` | 命中敏感链路关键词 |
 | REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/youku.conf:19` | `source-only-or-compiled` | `DOMAIN,nbsdk-baichuan.alicdn.com,REJECT,extended-matching,pre-matching` | 命中敏感链路关键词 |
 | REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/youku.conf:28` | `final-exact` | `DOMAIN,adsmind.ugdtimg.com,REJECT,extended-matching,pre-matching` | 命中敏感链路关键词 |
 | REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/zdm.conf:9` | `final-exact` | `DOMAIN,adx-api.zdmimg.com,REJECT,extended-matching,pre-matching` | 命中敏感链路关键词 |
@@ -969,11 +969,11 @@
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/2bulu.conf:10` | `source-only-or-compiled` | `^https://helper\.2bulu\.com/promote/getAppUserModule\? - reject-dict` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/2bulu.conf:11` | `source-only-or-compiled` | `^https://helper\.2bulu\.com/proSpecial/allData\? - reject-dict` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/2bulu.conf:9` | `source-only-or-compiled` | `^https://helper\.2bulu\.com/search/searchHotKeyList\? - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/36-kr.conf:14` | `source-only-or-compiled` | `^https://gateway\.36kr\.com/api/mis/nav/me/recom\? - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/36-kr.conf:15` | `source-only-or-compiled` | `^https://gateway\.36kr\.com/api/mis/nav/search/hotword\? - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/36-kr.conf:18` | `source-only-or-compiled` | `^https://gateway\.36kr\.com/api/mis/page/article/recom\? - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/36-kr.conf:19` | `source-only-or-compiled` | `^https://gateway\.36kr\.com/api/mis/page/newsflash/recom\? - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/36-kr.conf:20` | `source-only-or-compiled` | `^https://gateway\.36kr\.com/api/mis/sys/skin/ - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/36-kr.conf:15` | `source-only-or-compiled` | `^https://gateway\.36kr\.com/api/mis/nav/me/recom\? - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/36-kr.conf:16` | `source-only-or-compiled` | `^https://gateway\.36kr\.com/api/mis/nav/search/hotword\? - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/36-kr.conf:19` | `source-only-or-compiled` | `^https://gateway\.36kr\.com/api/mis/page/article/recom\? - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/36-kr.conf:20` | `source-only-or-compiled` | `^https://gateway\.36kr\.com/api/mis/page/newsflash/recom\? - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/36-kr.conf:21` | `source-only-or-compiled` | `^https://gateway\.36kr\.com/api/mis/sys/skin/ - reject-dict` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/39-health.conf:10` | `final-exact` | `DOMAIN-SUFFIX,d.39.net,REJECT` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/39-health.conf:11` | `final-exact` | `DOMAIN-SUFFIX,dpvc.39.net,REJECT` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/39-health.conf:12` | `final-exact` | `DOMAIN-SUFFIX,thetestpage.39.net,REJECT` | 非明确广告关键词，需人工复核 |
@@ -1034,9 +1034,9 @@
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/baby-tree-parenting.conf:11` | `source-only-or-compiled` | `^https?://mapiweb\.babytree\.com/newapi/luban/behavior/receive - reject-200` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/baby-tree-parenting.conf:12` | `source-only-or-compiled` | `^https?://go\.babytree\.com/go_pregnancy/api/index_activity/get_app_index_activity - reject-200` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/baby-tree-parenting.conf:13` | `source-only-or-compiled` | `^https?://go\.babytree\.com/go_tool/api/feeding_record/get_home_banner_info - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/baby-tree.conf:10` | `final-exact` | `URL-REGEX,"^http:\/\/go\.babytree\.com\/go_search\/api\/mobile_search_new\/get_multi_search_default_keywords\?",REJECT-DICT` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/baby-tree.conf:13` | `final-exact` | `URL-REGEX,"^http:\/\/plough\.babytree\.com\/plough\.do",REJECT-DICT` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/baby-tree.conf:9` | `final-exact` | `URL-REGEX,"^http:\/\/go\.babytree\.com\/go_pregnancy\/api\/(index_activity\/get_app_index_activity\|sign\/sign_h_5)\?",REJECT-DICT` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/baby-tree.conf:10` | `final-exact` | `URL-REGEX,"^http:\/\/go\.babytree\.com\/go_pregnancy\/api\/(index_activity\/get_app_index_activity\|sign\/sign_h_5)\?",REJECT-DICT` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/baby-tree.conf:12` | `final-exact` | `URL-REGEX,"^http:\/\/go\.babytree\.com\/go_search\/api\/mobile_search_new\/get_multi_search_default_keywords\?",REJECT-DICT` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/baby-tree.conf:18` | `final-exact` | `URL-REGEX,"^http:\/\/plough\.babytree\.com\/plough\.do",REJECT-DICT` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/baixing.conf:10` | `final-exact` | `DOMAIN-SUFFIX,tu.baixing.com,REJECT` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/baixing.conf:12` | `final-exact` | `DOMAIN-SUFFIX,bd-js.baixing.net,REJECT` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/baixing.conf:13` | `final-exact` | `DOMAIN-SUFFIX,bd-s.baixing.net,REJECT` | 非明确广告关键词，需人工复核 |
@@ -1090,6 +1090,7 @@
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/bilibili.conf:34` | `final-exact` | `DOMAIN,cm.bilibili.com,REJECT,pre-matching` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/bilibili.conf:35` | `final-exact` | `DOMAIN,cm.bilibili.net,REJECT,pre-matching` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/bilibili.conf:38` | `final-exact` | `DOMAIN,impression.biligame.com,REJECT,pre-matching` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/bilibili.conf:44` | `final-exact` | `DOMAIN,dns.google,REJECT,pre-matching,extended-matching` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/bing.conf:10` | `final-exact` | `DOMAIN-SUFFIX,c.bing.com,REJECT` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/bing.conf:9` | `final-exact` | `DOMAIN-SUFFIX,bat.bing.com,REJECT` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/biquge.conf:10` | `final-exact` | `DOMAIN-SUFFIX,m.biquge5200.cc,REJECT` | 非明确广告关键词，需人工复核 |
@@ -1179,13 +1180,13 @@
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/dewu.conf:13` | `source-only-or-compiled` | `^https://app\.dewu\.com/sns-rec/v1/attention/feed\? - reject-dict` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/dewu.conf:14` | `source-only-or-compiled` | `^https://app\.dewu\.com/sns-rec/v1/search/word-skip/new-list\? - reject-dict` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/dewu.conf:15` | `source-only-or-compiled` | `^https://app\.dewu\.com/sns-rec/v1/search/hotword-list\? - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/di-di.conf:10` | `final-exact` | `DOMAIN,gwpgz.diditaxi.com.cn,REJECT` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/di-di.conf:15` | `source-only-or-compiled` | `^https://res\.xiaojukeji\.com/resapi/activity/mget\? - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/di-di.conf:16` | `source-only-or-compiled` | `^https://res\.xiaojukeji\.com/resapi/activity/mget$ - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/di-di.conf:21` | `source-only-or-compiled` | `^https://api\.udache\.com/gulfstream/porsche/v\d/pSFCHomePage\? - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/di-di.conf:22` | `source-only-or-compiled` | `^https://htwkop-st\.xiaojukeji\.com/gateway\?api=cms\.htw\.delivery\.batch - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/di-di.conf:23` | `source-only-or-compiled` | `^https://freight\.xiaojukeji\.com/gateway\?api=freight\.d\.core\.multiDisplayV\d - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/di-di.conf:9` | `final-exact` | `DOMAIN,gwp.xiaojukeji.com,REJECT` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/di-di.conf:10` | `final-exact` | `DOMAIN,gwp.xiaojukeji.com,REJECT` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/di-di.conf:11` | `final-exact` | `DOMAIN,gwpgz.diditaxi.com.cn,REJECT` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/di-di.conf:17` | `source-only-or-compiled` | `^https://res\.xiaojukeji\.com/resapi/activity/mget\? - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/di-di.conf:18` | `source-only-or-compiled` | `^https://res\.xiaojukeji\.com/resapi/activity/mget$ - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/di-di.conf:23` | `source-only-or-compiled` | `^https://api\.udache\.com/gulfstream/porsche/v\d/pSFCHomePage\? - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/di-di.conf:24` | `source-only-or-compiled` | `^https://htwkop-st\.xiaojukeji\.com/gateway\?api=cms\.htw\.delivery\.batch - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/di-di.conf:25` | `source-only-or-compiled` | `^https://freight\.xiaojukeji\.com/gateway\?api=freight\.d\.core\.multiDisplayV\d - reject-dict` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/didi.conf:10` | `final-exact` | `AND,((IP-ASN,45090,no-resolve),(DEST-PORT,25641),(PROTOCOL,TCP)),REJECT` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/didi.conf:11` | `final-exact` | `AND,((IP-ASN,55990,no-resolve),(DEST-PORT,25641),(PROTOCOL,TCP)),REJECT` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/didi.conf:12` | `final-exact` | `AND,((IP-ASN,63646,no-resolve),(DEST-PORT,25641),(PROTOCOL,TCP)),REJECT` | 非明确广告关键词，需人工复核 |
@@ -1209,8 +1210,8 @@
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/dou-ban.conf:13` | `source-only-or-compiled` | `^https://frodo\.douban\.com/api/v\d/home_banner - reject-dict` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/dou-ban.conf:14` | `source-only-or-compiled` | `^https://frodo\.douban\.com/api/v\d/search/found_words - reject-dict` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/douyin.conf:11` | `final-exact` | `DOMAIN,grandpaniu-douyin-disabled.invalid,REJECT` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/douyu.conf:11` | `final-exact` | `AND,((DEST-PORT,18000),(PROTOCOL,STUN)),REJECT` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/douyu.conf:13` | `final-exact` | `DOMAIN,stun1.qvb.qcloud.com,REJECT` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/douyu.conf:13` | `final-exact` | `AND,((DEST-PORT,18000),(PROTOCOL,STUN)),REJECT` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/douyu.conf:15` | `final-exact` | `DOMAIN,stun1.qvb.qcloud.com,REJECT` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/dragon-read.conf:10` | `final-exact` | `DOMAIN,zlink.ugsdk.cn,REJECT` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/dragon-read.conf:11` | `final-exact` | `DOMAIN,mon.toutiaocloud.net,REJECT` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/dragon-read.conf:14` | `final-exact` | `DOMAIN,mon11-misc-lq.fqnovel.com,REJECT` | 非明确广告关键词，需人工复核 |
@@ -1275,7 +1276,7 @@
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/flea-market.conf:15` | `source-only-or-compiled` | `^https://acs\.m\.goofish\.com/gw/mtop\.taobao\.idle\.playboy\.recommend/ - reject-dict` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/flyer-tea.conf:10` | `source-only-or-compiled` | `^https://www\.flyert\.com\.cn/api/mobile/index\.php\?module=vip_coupon - reject-dict` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/flyer-tea.conf:12` | `source-only-or-compiled` | `^https://www\.flyert\.com\.cn/api/mobile/index\.php\?module=getdata - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/foodie.conf:11` | `final-exact` | `DOMAIN,popup-api.b612kaji.com,REJECT` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/foodie.conf:13` | `final-exact` | `DOMAIN,popup-api.b612kaji.com,REJECT` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/funshion.conf:13` | `final-exact` | `DOMAIN-SUFFIX,conf.funshion.com,REJECT` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/funshion.conf:14` | `final-exact` | `DOMAIN-SUFFIX,pub.funshion.com,REJECT` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/funshion.conf:15` | `final-exact` | `DOMAIN-SUFFIX,vas.funshion.com,REJECT` | 非明确广告关键词，需人工复核 |
@@ -1330,10 +1331,10 @@
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/huxiu.conf:15` | `source-only-or-compiled` | `^https://api-article\.huxiu\.com/v2/article/getTextArticleRelated$ - reject-dict` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/huxiu.conf:16` | `source-only-or-compiled` | `^https://api-web-moment\.huxiu\.com/v3/moment/getDetailRecdArticle$ - reject-dict` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/i-mai-cai.conf:15` | `source-only-or-compiled` | `^https://businessapi\.ksedt\.com/signupindex/jxlist - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/i-qi-yi-video.conf:10` | `final-exact` | `IP-CIDR,111.63.147.158/32,REJECT` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/i-qi-yi-video.conf:11` | `final-exact` | `IP-CIDR,116.211.198.237/32,REJECT` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/i-qi-yi-video.conf:9` | `final-exact` | `IP-CIDR,103.44.59.54/32,REJECT` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/i-reader-dejian.conf:16` | `source-only-or-compiled` | `^https://dj\.palmestore\.com/zybk/api/bookshelf/index\? - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/i-qi-yi-video.conf:10` | `final-exact` | `IP-CIDR,103.44.59.54/32,REJECT` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/i-qi-yi-video.conf:11` | `final-exact` | `IP-CIDR,111.63.147.158/32,REJECT` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/i-qi-yi-video.conf:12` | `final-exact` | `IP-CIDR,116.211.198.237/32,REJECT` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/i-reader-dejian.conf:17` | `source-only-or-compiled` | `^https://dj\.palmestore\.com/zybk/api/bookshelf/index\? - reject-dict` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/ithome.conf:10` | `source-only-or-compiled` | `^https?:\/\/dat\.ruanmei\.com\/ithome\/money\/acd\.json$ - reject` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/jd.conf:9` | `final-exact` | `URL-REGEX,"^http:\/\/\w{32}\.jddebug\.com\/diagnose\?",REJECT,extended-matching` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/jdwaimai.conf:10` | `source-only-or-compiled` | `^https://color\.jddj\.com/client\.action\?functionId=search_recommendRanking$ - reject-dict` | 非明确广告关键词，需人工复核 |
@@ -1355,8 +1356,8 @@
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/jia-xiao-yi-dian-tong.conf:11` | `final-exact` | `DOMAIN,richmanrules.jxedt.com,REJECT` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/jia-xiao-yi-dian-tong.conf:14` | `source-only-or-compiled` | `^https?://richmanrules\.ksedt\.com/intellectWaterfall(Bidding)?/find - reject` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/jia-xiao-yi-dian-tong.conf:9` | `final-exact` | `DOMAIN,richmanapi.jxedt.com,REJECT` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/jump.conf:13` | `final-exact` | `DOMAIN,qh-material.taobao.com,REJECT` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/jump.conf:9` | `final-exact` | `DOMAIN,zlsdk.1rtb.net,REJECT` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/jump.conf:10` | `final-exact` | `DOMAIN,zlsdk.1rtb.net,REJECT` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/jump.conf:14` | `final-exact` | `DOMAIN,qh-material.taobao.com,REJECT` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/kan-tian-xia.conf:10` | `source-only-or-compiled` | `^https?://open3\.vistastory\.com/v\d/api.*get_popup - reject` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/kebida-dushu.conf:11` | `source-only-or-compiled` | `^https?://g[a-z0-9-]+\.dushu365\.com/fs-retain/trialVip/v\d+/requestTrialVipPopDoNotSendReward - reject` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/kebida-dushu.conf:12` | `source-only-or-compiled` | `^https?://g[a-z0-9-]+\.dushu365\.com/resource-orchestration-system/vipLandingPage/v\d+/getVipLandingPageApp - reject` | 非明确广告关键词，需人工复核 |
@@ -1420,10 +1421,10 @@
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/kua-ya-zip.conf:9` | `final-exact` | `DOMAIN-SUFFIX,kuaizip.com,REJECT` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/kuai-di100.conf:10` | `source-only-or-compiled` | `^https?://p\.kuaidi100\.com/e-commerce/act/actInfo\? - reject-dict` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/kuai-dong-baike.conf:9` | `final-exact` | `DOMAIN-SUFFIX,ehd.baike.com,REJECT` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/kuai-dui-zuo-ye.conf:13` | `source-only-or-compiled` | `^https://www\.kuaiduizuoye\.com/activity/init/checkappconfig$ - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/kuai-dui-zuo-ye.conf:14` | `source-only-or-compiled` | `^https://www\.kuaiduizuoye\.com/kdapi/conf/appbannersv3$ - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/kuai-dui-zuo-ye.conf:15` | `source-only-or-compiled` | `^https://www\.kuaiduizuoye\.com/kdapi/conf/initbanner$ - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/kuai-dui-zuo-ye.conf:16` | `source-only-or-compiled` | `^https://apivip\.kuaiduizuoye\.com/viponline/scancode/mycard$ - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/kuai-dui-zuo-ye.conf:14` | `source-only-or-compiled` | `^https://www\.kuaiduizuoye\.com/activity/init/checkappconfig$ - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/kuai-dui-zuo-ye.conf:15` | `source-only-or-compiled` | `^https://www\.kuaiduizuoye\.com/kdapi/conf/appbannersv3$ - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/kuai-dui-zuo-ye.conf:16` | `source-only-or-compiled` | `^https://www\.kuaiduizuoye\.com/kdapi/conf/initbanner$ - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/kuai-dui-zuo-ye.conf:17` | `source-only-or-compiled` | `^https://apivip\.kuaiduizuoye\.com/viponline/scancode/mycard$ - reject-dict` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/kuai-kan-comic.conf:10` | `final-exact` | `DOMAIN,ipv6.kkmh.com,REJECT` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/kuai-kan-comic.conf:11` | `final-exact` | `DOMAIN,ipv4.kkmh.com,REJECT` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/kuai-kan-comic.conf:26` | `source-only-or-compiled` | `^https://h5\.kuaikanmanhua\.com/v\d/kb/recharge_good/list_h5 - reject-dict` | 非明确广告关键词，需人工复核 |
@@ -1439,16 +1440,16 @@
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/kuro-bbs.conf:10` | `source-only-or-compiled` | `^https://api\.kurobbs\.com/config/index/windows$ - reject-dict` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/kuro-bbs.conf:11` | `source-only-or-compiled` | `^https://api\.kurobbs\.com/config/search/getSearchConfig\? - reject-dict` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/kuro-bbs.conf:9` | `source-only-or-compiled` | `^https://api\.kurobbs\.com/config/getOpenScreen$ - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/kuwo.conf:10` | `final-exact` | `URL-REGEX,"^http:\/\/wapi\.kuwo\.cn\/openapi\/v\d\/user\/freeMode\/",REJECT-DICT` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/kuwo.conf:12` | `final-exact` | `URL-REGEX,"^http:\/\/wapi\.kuwo\.cn\/openapi\/v\d\/app\/startup\/config",REJECT-DICT` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/kuwo.conf:13` | `final-exact` | `URL-REGEX,"^http:\/\/rich\.kuwo\.cn\/EcomResourceServer\/",REJECT-DICT` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/kuwo.conf:14` | `final-exact` | `IP-CIDR,111.206.98.63/32,REJECT` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/kuwo.conf:16` | `final-exact` | `URL-REGEX,"^http:\/\/searchrecterm\.kuwo\.cn\/recterm\.s",REJECT-DICT` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/kuwo.conf:18` | `final-exact` | `URL-REGEX,"^http:\/\/wapi\.kuwo\.cn\/openapi\/v\d\/app\/newMenuList\/menuListInfo",REJECT-DICT` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/kuwo.conf:20` | `final-exact` | `URL-REGEX,"^http:\/\/vip\d\.kuwo\.cn\/vip\/v\d\/sysinfo\?op=getRePayAndDoPayBox",REJECT-DICT` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/kuwo.conf:25` | `source-only-or-compiled` | `^https://vip\d\.kuwo\.cn/commercia/vipconf/projectPage/getPageContent - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/kuwo.conf:26` | `source-only-or-compiled` | `^https://tingshu\.kuwo\.cn/v2/api/pay/user/info - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/kuwo.conf:27` | `source-only-or-compiled` | `^https://appi\.kuwo\.cn/kuwopay/personal/cells - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/kuwo.conf:11` | `final-exact` | `URL-REGEX,"^http:\/\/wapi\.kuwo\.cn\/openapi\/v\d\/user\/freeMode\/",REJECT-DICT` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/kuwo.conf:13` | `final-exact` | `URL-REGEX,"^http:\/\/wapi\.kuwo\.cn\/openapi\/v\d\/app\/startup\/config",REJECT-DICT` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/kuwo.conf:14` | `final-exact` | `URL-REGEX,"^http:\/\/rich\.kuwo\.cn\/EcomResourceServer\/",REJECT-DICT` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/kuwo.conf:15` | `final-exact` | `IP-CIDR,111.206.98.63/32,REJECT` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/kuwo.conf:18` | `final-exact` | `URL-REGEX,"^http:\/\/searchrecterm\.kuwo\.cn\/recterm\.s",REJECT-DICT` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/kuwo.conf:21` | `final-exact` | `URL-REGEX,"^http:\/\/wapi\.kuwo\.cn\/openapi\/v\d\/app\/newMenuList\/menuListInfo",REJECT-DICT` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/kuwo.conf:24` | `final-exact` | `URL-REGEX,"^http:\/\/vip\d\.kuwo\.cn\/vip\/v\d\/sysinfo\?op=getRePayAndDoPayBox",REJECT-DICT` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/kuwo.conf:30` | `source-only-or-compiled` | `^https://vip\d\.kuwo\.cn/commercia/vipconf/projectPage/getPageContent - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/kuwo.conf:31` | `source-only-or-compiled` | `^https://tingshu\.kuwo\.cn/v2/api/pay/user/info - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/kuwo.conf:32` | `source-only-or-compiled` | `^https://appi\.kuwo\.cn/kuwopay/personal/cells - reject-dict` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/kwai-videoeditor.conf:10` | `source-only-or-compiled` | `^https://api\.kmovie\.gifshow\.com/rest/n/kmovie/app/banner/common/getBannerByType\? - reject-dict` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/kwai-videoeditor.conf:12` | `source-only-or-compiled` | `^https://api\.kmovie\.gifshow\.com/rest/n/kmovie/app/resource/activity/pendant\? - reject-dict` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/kwai-videoeditor.conf:9` | `source-only-or-compiled` | `^https://api\.kmovie\.gifshow\.com/rest/n/kmovie/app/resource/get\? - reject-dict` | 非明确广告关键词，需人工复核 |
@@ -1475,19 +1476,19 @@
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/le-eco.conf:9` | `final-exact` | `DOMAIN,emma-414870e223.huodonghezi.com,REJECT` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/leju.conf:10` | `final-exact` | `DOMAIN-SUFFIX,src.leju.com,REJECT` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/lie-pin.conf:10` | `source-only-or-compiled` | `^https?://api-wanda\.liepin\.com/api/com\.liepin\.cbp\.baizhong\.op\.v2-show-4app - reject-200` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/line.conf:12` | `final-exact` | `URL-REGEX,"^https:\/\/a\.line\.me\/oa\/v\d\/e$",REJECT-DROP` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/line.conf:13` | `final-exact` | `URL-REGEX,"^https:\/\/a\.line\.me\/cs\/v\d\/oa$",REJECT-DROP` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/line.conf:16` | `final-exact` | `URL-REGEX,"^https:\/\/crs-event\.line\.me\/v\d\/imp",REJECT-DROP` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/line.conf:18` | `final-exact` | `URL-REGEX,"^https:\/\/uts-front\.line-apps\.com\/event$",REJECT-DROP` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/line.conf:19` | `final-exact` | `URL-REGEX,"^https:\/\/uts-front\.line-apps\.com\/settings$",REJECT-DROP` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/line.conf:37` | `source-only-or-compiled` | `^https://gw\.line\.naver\.jp/tr/event$ - reject` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/line.conf:39` | `source-only-or-compiled` | `^https://legy\.line-apps\.com:443/ext/smartch/banner/sch/v\d$ - reject` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/line.conf:40` | `source-only-or-compiled` | `^https://legy\.line-apps\.com/line\.gcs\.GcsModuleService/GetModulesByModuleIds$ - reject` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/line.conf:41` | `source-only-or-compiled` | `^https://legy\.line-apps\.com:443/tr/event$ - reject` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/line.conf:42` | `source-only-or-compiled` | `^https://lan\.line\.me/v\d/line/ios - reject` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/line.conf:43` | `source-only-or-compiled` | `^https://buy\.line\.me/api/graphql\?variables - reject` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/line.conf:44` | `source-only-or-compiled` | `^https://nelo2-col\.linecorp\.com/_store$ - reject` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/line.conf:45` | `source-only-or-compiled` | `^https://cix\.line-apps\.com/R\d\? - reject` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/line.conf:13` | `final-exact` | `URL-REGEX,"^https:\/\/a\.line\.me\/oa\/v\d\/e$",REJECT-DROP` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/line.conf:14` | `final-exact` | `URL-REGEX,"^https:\/\/a\.line\.me\/cs\/v\d\/oa$",REJECT-DROP` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/line.conf:18` | `final-exact` | `URL-REGEX,"^https:\/\/crs-event\.line\.me\/v\d\/imp",REJECT-DROP` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/line.conf:20` | `final-exact` | `URL-REGEX,"^https:\/\/uts-front\.line-apps\.com\/event$",REJECT-DROP` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/line.conf:21` | `final-exact` | `URL-REGEX,"^https:\/\/uts-front\.line-apps\.com\/settings$",REJECT-DROP` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/line.conf:44` | `source-only-or-compiled` | `^https://gw\.line\.naver\.jp/tr/event$ - reject` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/line.conf:46` | `source-only-or-compiled` | `^https://legy\.line-apps\.com:443/ext/smartch/banner/sch/v\d$ - reject` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/line.conf:47` | `source-only-or-compiled` | `^https://legy\.line-apps\.com/line\.gcs\.GcsModuleService/GetModulesByModuleIds$ - reject` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/line.conf:48` | `source-only-or-compiled` | `^https://legy\.line-apps\.com:443/tr/event$ - reject` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/line.conf:49` | `source-only-or-compiled` | `^https://lan\.line\.me/v\d/line/ios - reject` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/line.conf:50` | `source-only-or-compiled` | `^https://buy\.line\.me/api/graphql\?variables - reject` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/line.conf:51` | `source-only-or-compiled` | `^https://nelo2-col\.linecorp\.com/_store$ - reject` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/line.conf:52` | `source-only-or-compiled` | `^https://cix\.line-apps\.com/R\d\? - reject` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/live-lab.conf:10` | `source-only-or-compiled` | `^https://api\.livelab\.com\.cn/search/appHotWords/app/queryHotWords$ - reject-dict` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/live-lab.conf:11` | `source-only-or-compiled` | `^https://api\.livelab\.com\.cn/appShow/hotSearch/app/rankList$ - reject-dict` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/live-lab.conf:12` | `source-only-or-compiled` | `^https://api\.livelab\.com\.cn/appShow/app/homepage/banners\?bannerModuleId=(82\|84\|53) - reject-dict` | 非明确广告关键词，需人工复核 |
@@ -1514,7 +1515,7 @@
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/lycos.conf:16` | `final-exact` | `DOMAIN-SUFFIX,titan.guestworld.tripod.lycos.com,REJECT` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/lycos.conf:17` | `final-exact` | `DOMAIN-SUFFIX,fe.lea.lycos.co.uk,REJECT` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/lycos.conf:18` | `final-exact` | `DOMAIN-SUFFIX,hit.webcentre.lycos.co.uk,REJECT` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/ma-feng-wo.conf:12` | `source-only-or-compiled` | `^https://mapi\.mafengwo\.cn/user/growth/get_growth_tip/v1\? - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/ma-feng-wo.conf:13` | `source-only-or-compiled` | `^https://mapi\.mafengwo\.cn/user/growth/get_growth_tip/v1\? - reject-dict` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/mac-keeper.conf:11` | `final-exact` | `DOMAIN-SUFFIX,event.mackeeper.com,REJECT` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/mac-keeper.conf:12` | `final-exact` | `DOMAIN-SUFFIX,mackeeperapp.mackeeper.com,REJECT` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/mac-keeper.conf:13` | `final-exact` | `DOMAIN-SUFFIX,zryydi.com,REJECT` | 非明确广告关键词，需人工复核 |
@@ -1528,10 +1529,10 @@
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/mail-master.conf:10` | `source-only-or-compiled` | `^https://dashi\.163\.com/task-center-api/fapi/task/list$ - reject-dict` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/mail-master.conf:11` | `source-only-or-compiled` | `^https://appconf\.mail\.163\.com/mailoperating/mailmaster/api/operator/get$ - reject-dict` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/mail-master.conf:9` | `source-only-or-compiled` | `^https://appconf\.mail\.163\.com/mailmaster/api/http/urlConfig\.do$ - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/meet-you.conf:10` | `final-exact` | `DOMAIN,axxd.xmseeyouyima.com,REJECT` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/meet-you.conf:13` | `source-only-or-compiled` | `^https://circle\.(xm)?seeyouyima\.com/v\d/article_recommend\? - reject` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/meitu-myxj.conf:12` | `source-only-or-compiled` | `^https://api\.meiyan\.com/operation/home_banner\.json\? - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/meitu-myxj.conf:13` | `source-only-or-compiled` | `^https://api\.meiyan\.com/vip/permission_update_popup\.json\? - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/meet-you.conf:11` | `final-exact` | `DOMAIN,axxd.xmseeyouyima.com,REJECT` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/meet-you.conf:14` | `source-only-or-compiled` | `^https://circle\.(xm)?seeyouyima\.com/v\d/article_recommend\? - reject` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/meitu-myxj.conf:13` | `source-only-or-compiled` | `^https://api\.meiyan\.com/operation/home_banner\.json\? - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/meitu-myxj.conf:14` | `source-only-or-compiled` | `^https://api\.meiyan\.com/vip/permission_update_popup\.json\? - reject-dict` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/meituan.conf:7` | `final-exact` | `DOMAIN,dynamicf.sankuai.com,REJECT,pre-matching` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/meituan.conf:9` | `final-exact` | `DOMAIN,live-monitor-broker.sankuai.com,REJECT,pre-matching` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/meizhixiuxing.conf:10` | `source-only-or-compiled` | `^https://api\.bevol\.com/appmain/app/home/popup$ - reject-dict` | 非明确广告关键词，需人工复核 |
@@ -1553,8 +1554,8 @@
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/mr-hema.conf:9` | `source-only-or-compiled` | `^https://acs-m\.freshippo\.com/gw/mtop\.wdk\.render\.querysinglepage/ - reject-dict` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/narwel-robots.conf:10` | `source-only-or-compiled` | `^https://cn-app\.narwaltech\.com/operate/cactivity/listByResourceIds\?resourceIds=(user_center_banner\|index_banner) - reject-dict` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/narwel-robots.conf:11` | `source-only-or-compiled` | `^https://store\.narwal\.com/mall/customPage/getByPageKeyword\? - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/netease-news.conf:14` | `source-only-or-compiled` | `^https?://c\.m\.163\.com/nc/gl/ - reject` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/netease-news.conf:18` | `source-only-or-compiled` | `^https?://support\.you\.163\.com/xhr/boot/getBootMedia\.json - reject` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/netease-news.conf:15` | `source-only-or-compiled` | `^https?://c\.m\.163\.com/nc/gl/ - reject` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/netease-news.conf:19` | `source-only-or-compiled` | `^https?://support\.you\.163\.com/xhr/boot/getBootMedia\.json - reject` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/new-relic.conf:10` | `final-exact` | `DOMAIN-SUFFIX,js-agent.newrelic.com,REJECT` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/new-relic.conf:11` | `final-exact` | `DOMAIN-SUFFIX,bam.nr-data.net,REJECT` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/new-relic.conf:9` | `final-exact` | `DOMAIN-SUFFIX,newrelic.com,REJECT` | 非明确广告关键词，需人工复核 |
@@ -1638,18 +1639,18 @@
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/qqbrowser.conf:9` | `source-only-or-compiled` | `^https?://us\.l\.qq\.com/exapp\?spsa=\d - reject` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/qqksong.conf:12` | `final-exact` | `DOMAIN,huatuocode.huatuo.qq.com,REJECT` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/qqksong.conf:15` | `final-exact` | `DOMAIN,ios.bugly.qq.com,REJECT` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/qqksong.conf:22` | `final-exact` | `DOMAIN,qzs.qq.com,REJECT` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/qqksong.conf:23` | `final-exact` | `DOMAIN,rmonitor.qq.com,REJECT` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/qqksong.conf:24` | `final-exact` | `DOMAIN,sdk.e.qq.com,REJECT` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/qqksong.conf:30` | `final-exact` | `DOMAIN,tpns.qq.com,REJECT` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/qqksong.conf:34` | `final-exact` | `DOMAIN,wup.imtt.qq.com,REJECT` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/qqksong.conf:35` | `final-exact` | `DOMAIN,tpstelemetry.tencent.com,REJECT` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/qqksong.conf:36` | `final-exact` | `DOMAIN-KEYWORD,trace.qq.com,REJECT` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/qqksong.conf:39` | `final-exact` | `DOMAIN-SUFFIX,l.qq.com,REJECT` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/qqksong.conf:41` | `final-exact` | `IP-CIDR,47.110.187.87/32,REJECT` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/qqksong.conf:45` | `source-only-or-compiled` | `^https://wallpaper-\d+\.file\.myqcloud\.com/dsl/ - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/qqksong.conf:46` | `source-only-or-compiled` | `^https?://wallpaper-\d+\.file\.myqcloud\.com/hikari/ - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/qqksong.conf:49` | `source-only-or-compiled` | `^https://wnsaviator\.kg\.qq\.com/wnsaviator/api/v1/transMerge\?_webcgikey=get_activity_entry$ - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/qqksong.conf:24` | `final-exact` | `DOMAIN,qzs.qq.com,REJECT` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/qqksong.conf:25` | `final-exact` | `DOMAIN,rmonitor.qq.com,REJECT` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/qqksong.conf:26` | `final-exact` | `DOMAIN,sdk.e.qq.com,REJECT` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/qqksong.conf:32` | `final-exact` | `DOMAIN,tpns.qq.com,REJECT` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/qqksong.conf:36` | `final-exact` | `DOMAIN,wup.imtt.qq.com,REJECT` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/qqksong.conf:37` | `final-exact` | `DOMAIN,tpstelemetry.tencent.com,REJECT` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/qqksong.conf:38` | `final-exact` | `DOMAIN-KEYWORD,trace.qq.com,REJECT` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/qqksong.conf:41` | `final-exact` | `DOMAIN-SUFFIX,l.qq.com,REJECT` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/qqksong.conf:43` | `final-exact` | `IP-CIDR,47.110.187.87/32,REJECT` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/qqksong.conf:47` | `source-only-or-compiled` | `^https://wallpaper-\d+\.file\.myqcloud\.com/dsl/ - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/qqksong.conf:48` | `source-only-or-compiled` | `^https?://wallpaper-\d+\.file\.myqcloud\.com/hikari/ - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/qqksong.conf:51` | `source-only-or-compiled` | `^https://wnsaviator\.kg\.qq\.com/wnsaviator/api/v1/transMerge\?_webcgikey=get_activity_entry$ - reject-dict` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/qqmusic.conf:15` | `final-exact` | `DOMAIN,mc.tencentmusic.com,REJECT,extended-matching,pre-matching` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/qqmusic.conf:16` | `final-exact` | `DOMAIN,monitor.music.qq.com,REJECT,extended-matching,pre-matching` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/qting-fm.conf:13` | `source-only-or-compiled` | `^https://app\.qtfm\.cn/recommendapi/v8/ai_assistant_point$ - reject-dict` | 非明确广告关键词，需人工复核 |
@@ -1686,11 +1687,11 @@
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/shou-yin-tong-merchant.conf:10` | `source-only-or-compiled` | `^https://m\.fqfin\.cn/cls/leshuapay/preCredit\.json$ - reject-dict` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/shou-yin-tong-merchant.conf:12` | `source-only-or-compiled` | `^https://syt\.leshuazf\.com/merchant/merchant/getBannerConfig$ - reject-dict` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/shou-yin-tong-merchant.conf:13` | `source-only-or-compiled` | `^https://syt\.leshuazf\.com/merchant/popup/getPopupInfo$ - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/shu-qi-center-reader.conf:9` | `final-exact` | `DOMAIN,render-web.11222.cn,REJECT` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/shu-qi-center-reader.conf:10` | `final-exact` | `DOMAIN,render-web.11222.cn,REJECT` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/skyworth.conf:10` | `final-exact` | `DOMAIN-SUFFIX,hoisin.coocaatv.com,REJECT` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/skyworth.conf:11` | `final-exact` | `DOMAIN,data-hoisin.coocaa.com,REJECT` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/skyworth.conf:9` | `final-exact` | `DOMAIN-SUFFIX,hoisin.coocaa.com,REJECT` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/snow-camera.conf:11` | `final-exact` | `DOMAIN,popup-api.b612kaji.com,REJECT` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/snow-camera.conf:14` | `final-exact` | `DOMAIN,popup-api.b612kaji.com,REJECT` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/snowball.conf:10` | `source-only-or-compiled` | `^https://open\.xueqiu\.com/mpaas/config/content\?.+home_visitor_relation_config - reject-dict` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/snowball.conf:11` | `source-only-or-compiled` | `^https://api\.xueqiu\.com/ucprofile/api/user/batchGetUserBasicInfo\.json - reject-dict` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/snowball.conf:12` | `source-only-or-compiled` | `^https://api\.xueqiu\.com/lightsnow/launch/plan/bee/query\.json\? - reject-dict` | 非明确广告关键词，需人工复核 |
@@ -1787,73 +1788,73 @@
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wasu-tv.conf:13` | `final-exact` | `DOMAIN-SUFFIX,delivery.wasu.cn,REJECT` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wasu-tv.conf:14` | `final-exact` | `DOMAIN-SUFFIX,delivery-pc.wasu.cn,REJECT` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wasu-tv.conf:9` | `final-exact` | `DOMAIN-SUFFIX,acsystem.wasu.cn,REJECT` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:106` | `source-only-or-compiled` | `^https://m\.ctrip\.com/restapi/soa2/12673/queryWeChatHotEvent - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:108` | `source-only-or-compiled` | `^https://wx\.maoyan\.com/maoyansh/api/mobile/(hotMatchList\|eSportsIps) - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:11` | `final-exact` | `DOMAIN,wxsnsdythumb.wxs.qq.com,REJECT` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:110` | `source-only-or-compiled` | `^https://wx\.maoyan\.com/maoyansh/myshow/ajax/movie/wonderShow - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:111` | `source-only-or-compiled` | `^https://wx\.maoyan\.com/maoyansh/myshow/ajax/performances/calendar/0 - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:112` | `source-only-or-compiled` | `^https://wx\.maoyan\.com/maoyansh/myshow/ajax/performances/rob/main - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:113` | `source-only-or-compiled` | `^https://wx\.maoyan\.com/maoyansh/myshow/ajax/celebrityBasicList/query - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:114` | `source-only-or-compiled` | `^https://wx\.maoyan\.com/maoyansh/myshow/ajax/recommend/performances - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:115` | `source-only-or-compiled` | `^https://api\.maoyan\.com/sns/common/feed/channel/v2/list\.json - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:117` | `source-only-or-compiled` | `^https://mkt-gateway\.tuhu\.cn/mkt-scene-marketing-service/api/scene/queryScheme - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:118` | `source-only-or-compiled` | `^https://api\.hengdianfilm\.com//cinema/queryAvailableBannerInfo/2\?cid= - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:119` | `source-only-or-compiled` | `^https://api\.hengdianfilm\.com//cinema/queryAvailableBannerInfo/4\?cid= - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:121` | `source-only-or-compiled` | `^https://api\.pinduoduo\.com/api/ktt_gateway/activity/feeds/personal_home_page/ - reject` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:123` | `source-only-or-compiled` | `^https://ucmp\.sf-express\.com/proxy/esgcempcore/memberGoods/pointMallService/goodsList - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:124` | `source-only-or-compiled` | `^https://as\.xiaojukeji\.com/ep/as/conf\?ns=daijia-front&name= - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:128` | `source-only-or-compiled` | `^https://mobile\.12306\.cn/wxxcx/openplatform-inner/miniprogram/wifiapps/tourism/tourismBase/api/scenic/getThemeProduct? - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:130` | `source-only-or-compiled` | `^https://wx\.online-cmcc\.cn/contactpoint/customer/api/list\? - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:131` | `source-only-or-compiled` | `^https://wx\.10086\.cn/qwhdhub/activity/info - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:17` | `final-exact` | `DOMAIN,e.jparking.cn,REJECT` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:25` | `source-only-or-compiled` | `^https://webchatapp\.fcbox\.com/fcboxactivityweb/api/v2/clientPage/modulesAggregated\? - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:26` | `source-only-or-compiled` | `^https://webchatapp\.fcbox\.com/fcboxactivityweb/api/v2/clientPage/getHomeLiveInfo$ - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:28` | `source-only-or-compiled` | `^https://webchatapp\.fcbox\.com/post/suggestion/query$ - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:29` | `source-only-or-compiled` | `^https://webchatapp\.fcbox\.com/fcboxactivityweb/marketingEntrance/v2/infoWithItems$ - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:30` | `source-only-or-compiled` | `^https://webchatapp\.fcbox\.com/fcboxactivityweb/marketingEntrance/info$ - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:34` | `source-only-or-compiled` | `^https://flow\.dmall\.com/app/home/pops - reject` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:35` | `source-only-or-compiled` | `^https://api\.yonghuivip\.com/api/fp/homepage/pop - reject` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:36` | `source-only-or-compiled` | `^https://activity\.yonghuivip\.com/api/app/fp/homepage/pop - reject` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:38` | `source-only-or-compiled` | `^https://sauron-report\.yonghuivip\.com/collect - reject` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:39` | `source-only-or-compiled` | `^https://res\.pizzahut\.com\.cn/CRM - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:40` | `source-only-or-compiled` | `^https://api\.mcd\.cn/bff/portal/home/hotActivity - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:41` | `source-only-or-compiled` | `^https://3pp\.starbucks\.com\.cn/wxmem/popup - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:42` | `source-only-or-compiled` | `^https://3pp\.starbucks\.com\.cn/wxmem/index/banner - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:43` | `source-only-or-compiled` | `^https://3pp\.starbucks\.com\.cn/wxmem/index/global - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:44` | `source-only-or-compiled` | `^https://wechat-api\.i-xiaoma\.com\.cn/app/v1/bus/wechat/content - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:45` | `source-only-or-compiled` | `^https://apiproxy\.zuche\.com/resource/carrctapi/home/marketing - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:47` | `source-only-or-compiled` | `^https://miniprogram\.ishansong\.com/cms/faq/query - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:52` | `source-only-or-compiled` | `^https://applets\.jtexpress\.com\.cn - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:54` | `source-only-or-compiled` | `^https://api\.kuaidihelp\.com/g_order_core/v2/mina/User/getBannerList - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:55` | `source-only-or-compiled` | `^https://wxproj\.seeyouyima\.com/data/today_tips - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:56` | `source-only-or-compiled` | `^https://suyun-guest\.daojia\.com/api/kuaigou/banjia/review - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:59` | `source-only-or-compiled` | `^https://qapi\.huolala\.cn/home_new_user - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:60` | `source-only-or-compiled` | `^https://qapi\.huolala\.cn/get_service_list - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:62` | `source-only-or-compiled` | `^https://apis\.alenable\.com/mall/v1/api/mall/skin/user/get - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:64` | `source-only-or-compiled` | `^https://dock\.tenchii\.com/DockCard/api/mini/card/list - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:65` | `source-only-or-compiled` | `^https://customer-app\.sto\.cn/api/app/banner/banner - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:68` | `source-only-or-compiled` | `^https://hdgateway\.zto\.com/getApolloConfig - reject` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:71` | `source-only-or-compiled` | `^https://hdgateway\.zto\.com/listJumperShow - reject` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:73` | `source-only-or-compiled` | `^https://mobile-api\.imlaidian\.com/api/args - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:76` | `source-only-or-compiled` | `^https://smarket\.dian\.so - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:77` | `source-only-or-compiled` | `^https://file\.dian\.so/c/leto - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:80` | `source-only-or-compiled` | `^https://api-marketing\.zhinengxiyifang\.cn/api/v2/cloudcode/wechat/bid - reject` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:81` | `source-only-or-compiled` | `^https://api\.songguo7\.com/(\w{3})?mp/v2/misc/(toast\|user_operate_info\|unlock_without_order\|unlock_operate_info) - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:83` | `source-only-or-compiled` | `^https://tm-api\.pin-dao\.cn/home/api/index/activeConfig/v2 - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:84` | `source-only-or-compiled` | `^https://tm-api\.pin-dao\.cn/home/api/resource/config/homeBannerNodes - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:85` | `source-only-or-compiled` | `^https://api-fouth-mem\.huazhu\.com/api/rights/bannerList - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:86` | `source-only-or-compiled` | `^https://wxapp\.bestwehotel\.com/gw3/app-mini/trip-hotel-banner/activity/getActivityInfo - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:87` | `source-only-or-compiled` | `^https://wx\.bthhotels\.com/miniapp/weixin/v1/home/index_banner - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:88` | `source-only-or-compiled` | `^https://app\.homeinns\.com/api/v6/indexs - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:89` | `source-only-or-compiled` | `^https://app\.homeinns\.com/api/v5/local - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:9` | `final-exact` | `DOMAIN,wxsnsdy.wxs.qq.com,REJECT` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:90` | `source-only-or-compiled` | `^https://app\.homeinns\.com/api/v5/index - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:92` | `source-only-or-compiled` | `^https://htwkop\.xiaojukeji\.com/gateway\?api=cms\.htw\.delivery - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:93` | `source-only-or-compiled` | `^https://htwkop\.xiaojukeji\.com/gateway\?api=hm\.fa\.combineHomepageInfo - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:94` | `source-only-or-compiled` | `^https://htwkop\.xiaojukeji\.com/gateway\?api=hm\.fa\.mallRecommend - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:95` | `source-only-or-compiled` | `^https://lawsonapi\.yorentown\.com/area/sh-lawson/app/v1/mina/systemSetting - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:96` | `source-only-or-compiled` | `^https://plt\.yorentown\.com/pltapp/v1/banner - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:97` | `source-only-or-compiled` | `^https://member\.lxjchina\.com\.cn/mini-server/home/page/banner - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:10` | `final-exact` | `DOMAIN,wxsnsdy.wxs.qq.com,REJECT` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:100` | `source-only-or-compiled` | `^https://plt\.yorentown\.com/pltapp/v1/banner - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:101` | `source-only-or-compiled` | `^https://member\.lxjchina\.com\.cn/mini-server/home/page/banner - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:110` | `source-only-or-compiled` | `^https://m\.ctrip\.com/restapi/soa2/12673/queryWeChatHotEvent - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:112` | `source-only-or-compiled` | `^https://wx\.maoyan\.com/maoyansh/api/mobile/(hotMatchList\|eSportsIps) - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:114` | `source-only-or-compiled` | `^https://wx\.maoyan\.com/maoyansh/myshow/ajax/movie/wonderShow - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:115` | `source-only-or-compiled` | `^https://wx\.maoyan\.com/maoyansh/myshow/ajax/performances/calendar/0 - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:116` | `source-only-or-compiled` | `^https://wx\.maoyan\.com/maoyansh/myshow/ajax/performances/rob/main - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:117` | `source-only-or-compiled` | `^https://wx\.maoyan\.com/maoyansh/myshow/ajax/celebrityBasicList/query - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:118` | `source-only-or-compiled` | `^https://wx\.maoyan\.com/maoyansh/myshow/ajax/recommend/performances - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:119` | `source-only-or-compiled` | `^https://api\.maoyan\.com/sns/common/feed/channel/v2/list\.json - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:12` | `final-exact` | `DOMAIN,wxsnsdythumb.wxs.qq.com,REJECT` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:121` | `source-only-or-compiled` | `^https://mkt-gateway\.tuhu\.cn/mkt-scene-marketing-service/api/scene/queryScheme - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:122` | `source-only-or-compiled` | `^https://api\.hengdianfilm\.com//cinema/queryAvailableBannerInfo/2\?cid= - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:123` | `source-only-or-compiled` | `^https://api\.hengdianfilm\.com//cinema/queryAvailableBannerInfo/4\?cid= - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:125` | `source-only-or-compiled` | `^https://api\.pinduoduo\.com/api/ktt_gateway/activity/feeds/personal_home_page/ - reject` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:127` | `source-only-or-compiled` | `^https://ucmp\.sf-express\.com/proxy/esgcempcore/memberGoods/pointMallService/goodsList - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:128` | `source-only-or-compiled` | `^https://as\.xiaojukeji\.com/ep/as/conf\?ns=daijia-front&name= - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:132` | `source-only-or-compiled` | `^https://mobile\.12306\.cn/wxxcx/openplatform-inner/miniprogram/wifiapps/tourism/tourismBase/api/scenic/getThemeProduct? - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:134` | `source-only-or-compiled` | `^https://wx\.online-cmcc\.cn/contactpoint/customer/api/list\? - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:135` | `source-only-or-compiled` | `^https://wx\.10086\.cn/qwhdhub/activity/info - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:21` | `final-exact` | `DOMAIN,e.jparking.cn,REJECT` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:29` | `source-only-or-compiled` | `^https://webchatapp\.fcbox\.com/fcboxactivityweb/api/v2/clientPage/modulesAggregated\? - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:30` | `source-only-or-compiled` | `^https://webchatapp\.fcbox\.com/fcboxactivityweb/api/v2/clientPage/getHomeLiveInfo$ - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:32` | `source-only-or-compiled` | `^https://webchatapp\.fcbox\.com/post/suggestion/query$ - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:33` | `source-only-or-compiled` | `^https://webchatapp\.fcbox\.com/fcboxactivityweb/marketingEntrance/v2/infoWithItems$ - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:34` | `source-only-or-compiled` | `^https://webchatapp\.fcbox\.com/fcboxactivityweb/marketingEntrance/info$ - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:38` | `source-only-or-compiled` | `^https://flow\.dmall\.com/app/home/pops - reject` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:39` | `source-only-or-compiled` | `^https://api\.yonghuivip\.com/api/fp/homepage/pop - reject` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:40` | `source-only-or-compiled` | `^https://activity\.yonghuivip\.com/api/app/fp/homepage/pop - reject` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:42` | `source-only-or-compiled` | `^https://sauron-report\.yonghuivip\.com/collect - reject` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:43` | `source-only-or-compiled` | `^https://res\.pizzahut\.com\.cn/CRM - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:44` | `source-only-or-compiled` | `^https://api\.mcd\.cn/bff/portal/home/hotActivity - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:45` | `source-only-or-compiled` | `^https://3pp\.starbucks\.com\.cn/wxmem/popup - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:46` | `source-only-or-compiled` | `^https://3pp\.starbucks\.com\.cn/wxmem/index/banner - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:47` | `source-only-or-compiled` | `^https://3pp\.starbucks\.com\.cn/wxmem/index/global - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:48` | `source-only-or-compiled` | `^https://wechat-api\.i-xiaoma\.com\.cn/app/v1/bus/wechat/content - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:49` | `source-only-or-compiled` | `^https://apiproxy\.zuche\.com/resource/carrctapi/home/marketing - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:51` | `source-only-or-compiled` | `^https://miniprogram\.ishansong\.com/cms/faq/query - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:56` | `source-only-or-compiled` | `^https://applets\.jtexpress\.com\.cn - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:58` | `source-only-or-compiled` | `^https://api\.kuaidihelp\.com/g_order_core/v2/mina/User/getBannerList - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:59` | `source-only-or-compiled` | `^https://wxproj\.seeyouyima\.com/data/today_tips - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:60` | `source-only-or-compiled` | `^https://suyun-guest\.daojia\.com/api/kuaigou/banjia/review - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:63` | `source-only-or-compiled` | `^https://qapi\.huolala\.cn/home_new_user - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:64` | `source-only-or-compiled` | `^https://qapi\.huolala\.cn/get_service_list - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:66` | `source-only-or-compiled` | `^https://apis\.alenable\.com/mall/v1/api/mall/skin/user/get - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:68` | `source-only-or-compiled` | `^https://dock\.tenchii\.com/DockCard/api/mini/card/list - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:69` | `source-only-or-compiled` | `^https://customer-app\.sto\.cn/api/app/banner/banner - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:72` | `source-only-or-compiled` | `^https://hdgateway\.zto\.com/getApolloConfig - reject` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:75` | `source-only-or-compiled` | `^https://hdgateway\.zto\.com/listJumperShow - reject` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:77` | `source-only-or-compiled` | `^https://mobile-api\.imlaidian\.com/api/args - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:80` | `source-only-or-compiled` | `^https://smarket\.dian\.so - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:81` | `source-only-or-compiled` | `^https://file\.dian\.so/c/leto - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:84` | `source-only-or-compiled` | `^https://api-marketing\.zhinengxiyifang\.cn/api/v2/cloudcode/wechat/bid - reject` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:85` | `source-only-or-compiled` | `^https://api\.songguo7\.com/(\w{3})?mp/v2/misc/(toast\|user_operate_info\|unlock_without_order\|unlock_operate_info) - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:87` | `source-only-or-compiled` | `^https://tm-api\.pin-dao\.cn/home/api/index/activeConfig/v2 - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:88` | `source-only-or-compiled` | `^https://tm-api\.pin-dao\.cn/home/api/resource/config/homeBannerNodes - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:89` | `source-only-or-compiled` | `^https://api-fouth-mem\.huazhu\.com/api/rights/bannerList - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:90` | `source-only-or-compiled` | `^https://wxapp\.bestwehotel\.com/gw3/app-mini/trip-hotel-banner/activity/getActivityInfo - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:91` | `source-only-or-compiled` | `^https://wx\.bthhotels\.com/miniapp/weixin/v1/home/index_banner - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:92` | `source-only-or-compiled` | `^https://app\.homeinns\.com/api/v6/indexs - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:93` | `source-only-or-compiled` | `^https://app\.homeinns\.com/api/v5/local - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:94` | `source-only-or-compiled` | `^https://app\.homeinns\.com/api/v5/index - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:96` | `source-only-or-compiled` | `^https://htwkop\.xiaojukeji\.com/gateway\?api=cms\.htw\.delivery - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:97` | `source-only-or-compiled` | `^https://htwkop\.xiaojukeji\.com/gateway\?api=hm\.fa\.combineHomepageInfo - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:98` | `source-only-or-compiled` | `^https://htwkop\.xiaojukeji\.com/gateway\?api=hm\.fa\.mallRecommend - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-mini-programs.conf:99` | `source-only-or-compiled` | `^https://lawsonapi\.yorentown\.com/area/sh-lawson/app/v1/mina/systemSetting - reject-dict` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-official-accounts.conf:13` | `source-only-or-compiled` | `^https://mp\.weixin\.qq\.com/mp/relatedsearchword - reject-dict` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat-official-accounts.conf:9` | `source-only-or-compiled` | `DOMAIN-SUFFIX,wxs.qq.com,REJECT` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/wechat.conf:9` | `source-only-or-compiled` | `DOMAIN-SUFFIX,wxs.qq.com,REJECT,extended-matching,pre-matching` | 非明确广告关键词，需人工复核 |
@@ -1922,17 +1923,17 @@
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/yue-dan-ba.conf:10` | `source-only-or-compiled` | `^https://api\.17gwx\.com/v2/growth/popup/remind$ - reject-dict` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/yue-dan-ba.conf:11` | `source-only-or-compiled` | `^https://api\.17gwx\.com/v2/recommend/feed/list\? - reject-dict` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/yue-dan-ba.conf:12` | `source-only-or-compiled` | `^https://api\.17gwx\.com/v2/homepage/feed/similarList\? - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/yy-voice.conf:15` | `source-only-or-compiled` | `^https://yyapp-fastnet\.yy\.com/dispatch\? - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/yy-voice.conf:16` | `source-only-or-compiled` | `^https://data\.3g\.yy\.com/popup/topLiveCardPopup\? - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/yy-voice.conf:17` | `source-only-or-compiled` | `^https://yyapp-act-entrance\.yy\.com/entrance/list\? - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/yy-voice.conf:17` | `source-only-or-compiled` | `^https://yyapp-fastnet\.yy\.com/dispatch\? - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/yy-voice.conf:18` | `source-only-or-compiled` | `^https://data\.3g\.yy\.com/popup/topLiveCardPopup\? - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/yy-voice.conf:19` | `source-only-or-compiled` | `^https://yyapp-act-entrance\.yy\.com/entrance/list\? - reject-dict` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/yyvoice-tool.conf:10` | `source-only-or-compiled` | `^https://yuyin-api\.baizhanlive\.com/homepage/homepage/banner\? - reject-dict` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/yyvoice-tool.conf:11` | `source-only-or-compiled` | `^https://web\.yy\.com/yyvoice_task_sys/bar\.html\? - reject` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/yyvoice-tool.conf:12` | `source-only-or-compiled` | `^https://yuyin-api\.baizhanlive\.com/search/search/hotword\? - reject-dict` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/yyvoice-tool.conf:9` | `source-only-or-compiled` | `^https://yuyin-api\.baizhanlive\.com/homepage/flashscreen/get\? - reject-dict` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/zaker.conf:9` | `source-only-or-compiled` | `^https://iphone\.myzaker\.com/zaker/cover\.php\? - reject-dict` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/zdm.conf:12` | `source-only-or-compiled` | `^https:\/\/h5\.smzdm\.com\/user\/coupon\/coupon_list\? - reject` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/zhi-lian-zhao-pin.conf:12` | `source-only-or-compiled` | `^https://cgate\.zhaopin\.com/resumeapi/resumeCheck/positionDetailBottomTipCheck$ - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/zhi-lian-zhao-pin.conf:13` | `source-only-or-compiled` | `^https://cgate\.zhaopin\.com/bdp/commercial/queryLinkData$ - reject` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/zhi-lian-zhao-pin.conf:13` | `source-only-or-compiled` | `^https://cgate\.zhaopin\.com/resumeapi/resumeCheck/positionDetailBottomTipCheck$ - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/zhi-lian-zhao-pin.conf:14` | `source-only-or-compiled` | `^https://cgate\.zhaopin\.com/bdp/commercial/queryLinkData$ - reject` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/zhihu.conf:10` | `final-exact` | `DOMAIN,appcloud2.in.zhihu.com,REJECT,extended-matching,pre-matching` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/zhihu.conf:11` | `final-exact` | `DOMAIN,crash2.zhihu.com,REJECT,extended-matching,pre-matching` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/zhihu.conf:12` | `final-exact` | `DOMAIN,mqtt.zhihu.com,REJECT,extended-matching,pre-matching` | 非明确广告关键词，需人工复核 |
@@ -1951,9 +1952,9 @@
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/zhuan-zhuan.conf:15` | `source-only-or-compiled` | `^https://app\.zhuanzhuan\.com/zz/v2/zzusercenter/myprofilevariouscards$ - reject-dict` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/zong-heng.conf:10` | `source-only-or-compiled` | `^https://api2\.zongheng\.com/api/giftBag/bindingBag$ - reject-dict` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/zong-heng.conf:9` | `source-only-or-compiled` | `^https://api1\.zongheng\.com/iosapi/system/startup$ - reject` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/zui-you.conf:11` | `final-exact` | `URL-REGEX,"^http:\/\/file-share\.izuiyou\.com\/octopus\/media\/templates\/search_home_page_(nv\|nv_v2)\/search_home_page_nv",REJECT` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/zui-you.conf:14` | `source-only-or-compiled` | `^https?://api\.izuiyou\.com/config/get_banner - reject-dict` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/zui-you.conf:16` | `source-only-or-compiled` | `^https://zyfile\.izuiyou\.com/zyfile/c2/a0/[a-z0-9-]+\.json - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/zui-you.conf:14` | `final-exact` | `URL-REGEX,"^http:\/\/file-share\.izuiyou\.com\/octopus\/media\/templates\/search_home_page_(nv\|nv_v2)\/search_home_page_nv",REJECT` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/zui-you.conf:17` | `source-only-or-compiled` | `^https?://api\.izuiyou\.com/config/get_banner - reject-dict` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/zui-you.conf:19` | `source-only-or-compiled` | `^https://zyfile\.izuiyou\.com/zyfile/c2/a0/[a-z0-9-]+\.json - reject-dict` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/zuoyebang.conf:11` | `source-only-or-compiled` | `^https?:\/\/www\.kuaiduizuoye\.com\/kdapi\/conf\/appbannersv3$ - reject-dict` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/zuoyebang.conf:12` | `source-only-or-compiled` | `^https?:\/\/www\.kuaiduizuoye\.com\/kdapi\/conf\/initbanner$ - reject-dict` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Misc/analytics.conf:9` | `final-exact` | `DOMAIN-KEYWORD,crashlytics,REJECT,pre-matching` | 非明确广告关键词，需人工复核 |
@@ -2842,12 +2843,12 @@
 | REJECT | medium | 未分类 REJECT | `Rules/youtube-direct.list:12` | `final-exact` | `DOMAIN-SUFFIX,googletagservices.com,REJECT` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rules/youtube-direct.list:9` | `final-exact` | `DOMAIN-SUFFIX,doubleclick.net,REJECT` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/fan-qie-novel.conf:34` | `source-only-or-compiled` | `^https?://.+\.snssdk\.com/video/play/1/toutiao/.+/mp4 - reject` | 命中敏感链路关键词 |
-| REJECT | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/i-qi-yi-video.conf:15` | `final-exact` | `DOMAIN,access.if.iqiyi.com,REJECT` | 命中敏感链路关键词 |
-| REJECT | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/i-qi-yi-video.conf:18` | `source-only-or-compiled` | `^https?://iface2\.iqiyi\.com/control/3\.0/init_proxy\? - reject-dict` | 命中敏感链路关键词 |
-| REJECT | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/i-qi-yi-video.conf:19` | `source-only-or-compiled` | `^https?://act\.vip\.iqiyi\.com/interact/api/v2/show\? - reject-dict` | 命中敏感链路关键词 |
-| REJECT | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/i-qi-yi-video.conf:20` | `source-only-or-compiled` | `^https?://iface2\.iqiyi\.com/ivos/interact/video/data\? - reject-dict` | 命中敏感链路关键词 |
-| REJECT | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/i-qi-yi-video.conf:21` | `source-only-or-compiled` | `^https?://iface2\.iqiyi\.com/video/3\.0/v_interface_proxy\? - reject-dict` | 命中敏感链路关键词 |
-| REJECT | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/i-qi-yi-video.conf:22` | `source-only-or-compiled` | `^https?://iface2\.iqiyi\.com/views_pop/3\.0/pop_control\? - reject-dict` | 命中敏感链路关键词 |
+| REJECT | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/i-qi-yi-video.conf:18` | `final-exact` | `DOMAIN,access.if.iqiyi.com,REJECT` | 命中敏感链路关键词 |
+| REJECT | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/i-qi-yi-video.conf:21` | `source-only-or-compiled` | `^https?://iface2\.iqiyi\.com/control/3\.0/init_proxy\? - reject-dict` | 命中敏感链路关键词 |
+| REJECT | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/i-qi-yi-video.conf:22` | `source-only-or-compiled` | `^https?://act\.vip\.iqiyi\.com/interact/api/v2/show\? - reject-dict` | 命中敏感链路关键词 |
+| REJECT | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/i-qi-yi-video.conf:23` | `source-only-or-compiled` | `^https?://iface2\.iqiyi\.com/ivos/interact/video/data\? - reject-dict` | 命中敏感链路关键词 |
+| REJECT | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/i-qi-yi-video.conf:24` | `source-only-or-compiled` | `^https?://iface2\.iqiyi\.com/video/3\.0/v_interface_proxy\? - reject-dict` | 命中敏感链路关键词 |
+| REJECT | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/i-qi-yi-video.conf:25` | `source-only-or-compiled` | `^https?://iface2\.iqiyi\.com/views_pop/3\.0/pop_control\? - reject-dict` | 命中敏感链路关键词 |
 | REJECT | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/mgtv.conf:10` | `final-exact` | `DOMAIN,credits2.bz.mgtv.com,REJECT,extended-matching,pre-matching` | 命中敏感链路关键词 |
 | REJECT | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/mgtv.conf:11` | `final-exact` | `DOMAIN,credits3.bz.mgtv.com,REJECT,extended-matching,pre-matching` | 命中敏感链路关键词 |
 | REJECT | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/mgtv.conf:12` | `final-exact` | `DOMAIN,dflow.bz.mgtv.com,REJECT,extended-matching,pre-matching` | 命中敏感链路关键词 |
@@ -2863,8 +2864,8 @@
 | REJECT | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/qqksong.conf:13` | `final-exact` | `DOMAIN,info4.video.qq.com,REJECT` | 命中敏感链路关键词 |
 | REJECT | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/qqksong.conf:14` | `final-exact` | `DOMAIN,info6.video.qq.com,REJECT` | 命中敏感链路关键词 |
 | REJECT | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/qqksong.conf:16` | `final-exact` | `DOMAIN,ios.video.mpush.qq.com,REJECT` | 命中敏感链路关键词 |
-| REJECT | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/qqksong.conf:25` | `final-exact` | `DOMAIN,sdkconfig.video.qq.com,REJECT` | 命中敏感链路关键词 |
-| REJECT | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/qqksong.conf:37` | `final-exact` | `DOMAIN-KEYWORD,trace.video.qq.com,REJECT` | 命中敏感链路关键词 |
+| REJECT | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/qqksong.conf:27` | `final-exact` | `DOMAIN,sdkconfig.video.qq.com,REJECT` | 命中敏感链路关键词 |
+| REJECT | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/qqksong.conf:39` | `final-exact` | `DOMAIN-KEYWORD,trace.video.qq.com,REJECT` | 命中敏感链路关键词 |
 | REJECT | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/reel-short.conf:10` | `source-only-or-compiled` | `^https://(v-api\.crazymaplestudios\.com\|d1k8g7qaebqd28\.cloudfront\.net)/api/video/hall/landingPage$ - reject-dict` | 命中敏感链路关键词 |
 | REJECT | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/reel-short.conf:11` | `source-only-or-compiled` | `^https://(v-api\.crazymaplestudios\.com\|d1k8g7qaebqd28\.cloudfront\.net)/api/video/book/getPayModeV2$ - reject-dict` | 命中敏感链路关键词 |
 | REJECT | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/reel-short.conf:9` | `source-only-or-compiled` | `^https://(v-api\.crazymaplestudios\.com\|d1k8g7qaebqd28\.cloudfront\.net)/api/video/app/getSplashScreenConfig$ - reject-dict` | 命中敏感链路关键词 |
@@ -2878,8 +2879,8 @@
 | REJECT | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/tencent-video.conf:22` | `final-exact` | `URL-REGEX,"^http:\/\/[\d\.:]*\/?(defaultts\.tc\|vmind\.qqvideo\.tc\|finderpdd\.video)\.qq\.com\/\w+",REJECT` | 命中敏感链路关键词 |
 | REJECT | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/tencent-video.conf:27` | `source-only-or-compiled` | `^https?://vv\.video\.qq\.com/(diff\|get)vmind - reject-dict` | 命中敏感链路关键词 |
 | REJECT | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/video-go.conf:14` | `source-only-or-compiled` | `^https://api\.ys7\.com/v3/videoclips/square/video/query - reject-dict` | 命中敏感链路关键词 |
-| REJECT | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/wechat-mini-programs.conf:10` | `final-exact` | `DOMAIN,wxsmsdy.video.qq.com,REJECT` | 命中敏感链路关键词 |
-| REJECT | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/wechat-mini-programs.conf:109` | `source-only-or-compiled` | `^https://vod-movie\.maoyan\.com/vod/video/onlineMovies\.json - reject-dict` | 命中敏感链路关键词 |
+| REJECT | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/wechat-mini-programs.conf:11` | `final-exact` | `DOMAIN,wxsmsdy.video.qq.com,REJECT` | 命中敏感链路关键词 |
+| REJECT | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/wechat-mini-programs.conf:113` | `source-only-or-compiled` | `^https://vod-movie\.maoyan\.com/vod/video/onlineMovies\.json - reject-dict` | 命中敏感链路关键词 |
 | REJECT | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/youku.conf:13` | `final-exact` | `DOMAIN,adx-core.youku.com,REJECT,extended-matching,pre-matching` | 命中敏感链路关键词 |
 | REJECT | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/youku.conf:14` | `final-exact` | `DOMAIN,adx-open-service.youku.com,REJECT,extended-matching,pre-matching` | 命中敏感链路关键词 |
 | REJECT | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/youku.conf:15` | `final-exact` | `DOMAIN,yk-ssp.ad.youku.com,REJECT,extended-matching,pre-matching` | 命中敏感链路关键词 |
@@ -2993,7 +2994,7 @@
 | REJECT | medium | 视频 / 音乐播放链路 / 图片 / 静态 CDN | `Rewrite/Sources/Apps/bilibili.conf:13` | `final-exact` | `DOMAIN,video-dsp.pddpic.com,REJECT,pre-matching` | 命中敏感链路关键词 |
 | REJECT | medium | 视频 / 音乐播放链路 / 图片 / 静态 CDN | `Rewrite/Sources/Apps/bilibili.conf:31` | `final-exact` | `URL-REGEX,"^http:\/\/upos-sz-static\.bilivideo\.com\/ssaxcode\/\w{2}\/\w{2}\/\w{32}-1-SPLASH",REJECT-TINYGIF,extended-matching` | 命中敏感链路关键词 |
 | REJECT | medium | 视频 / 音乐播放链路 / 图片 / 静态 CDN | `Rewrite/Sources/Apps/mgtv.conf:17` | `final-exact` | `DOMAIN,rc-topic-api.bz.mgtv.com,REJECT,extended-matching,pre-matching` | 命中敏感链路关键词 |
-| REJECT | medium | 视频 / 音乐播放链路 / 图片 / 静态 CDN | `Rewrite/Sources/Apps/qqksong.conf:47` | `source-only-or-compiled` | `^https://amsweb-cdn-\S+-\d+\.file\.myqcloud\.com/video/ad_profile/ - reject-dict` | 命中敏感链路关键词 |
+| REJECT | medium | 视频 / 音乐播放链路 / 图片 / 静态 CDN | `Rewrite/Sources/Apps/qqksong.conf:49` | `source-only-or-compiled` | `^https://amsweb-cdn-\S+-\d+\.file\.myqcloud\.com/video/ad_profile/ - reject-dict` | 命中敏感链路关键词 |
 | REJECT | medium | 视频 / 音乐播放链路 / 图片 / 静态 CDN | `Rewrite/Sources/Apps/tencent-video.conf:23` | `final-exact` | `URL-REGEX,"^http:\/\/apd-vlive\.apdcdn\.tc\.qq\.com\/vmind\.qqvideo\.tc\.qq\.com\/\w+",REJECT` | 命中敏感链路关键词 |
 | REJECT | medium | 视频 / 音乐播放链路 / 图片 / 静态 CDN | `Rewrite/Sources/Apps/tencent-video.conf:24` | `final-exact` | `URL-REGEX,"^http:\/\/apd-\w+\.v\.smtcdns\.com\/(defaultts\|omts\|vmind\.qqvideo)\.tc\.qq\.com\/\w+",REJECT` | 命中敏感链路关键词 |
 | REJECT | medium | 视频 / 音乐播放链路 / 图片 / 静态 CDN | `Rewrite/Sources/Rule.conf:25` | `final-exact` | `DOMAIN,ads-img-qc.xhscdn.com,REJECT,pre-matching` | 命中敏感链路关键词 |

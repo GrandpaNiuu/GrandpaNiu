@@ -14,10 +14,10 @@ DOMAIN,stun1.qvb.qcloud.com,REJECT
 
 [Body Rewrite]
 http-response-jq ^https://apiv2\.douyucdn\.cn/japi/entrance/roomRes/nc/m/list 'del(.data.pendant_a,.data.entrance_d)'
-http-response-jq ^https://venus\.douyucdn\.cn/venus/config/static/update.+keyCodeSet=flow_config '.greatGodGameSitterSwitch = 0 followMoreAnchorEntrance 0 sdklivebanner 0 homeActFloatSwitch 0 bringGoodsSwitch 0 qqGameSwitch 0'
+http-response-jq ^https://venus\.douyucdn\.cn/venus/config/static/update.+keyCodeSet=flow_config '.greatGodGameSitterSwitch = [0,0,0,0,0,0] | .followMoreAnchorEntrance = [0,0,0,0,0,0] | .sdklivebanner = [0,0,0,0,0,0] | .homeActFloatSwitch = [0,0,0,0,0,0] | .bringGoodsSwitch = [0,0,0,0,0,0] | .qqGameSwitch = [0,0,0,0,0,0]'
 
 [Script]
-douyu.response.1 = type=http-response,pattern=^https://apiv2\.douyucdn\.cn/mgapi/livenc/home/getRecV3,requires-body=1,script-path=https://kelee.one/Resource/JavaScript/Douyu/Douyu_remove_ads.js
+douyu.response.2 = type=http-response,pattern=^https://apiv2\.douyucdn\.cn/mgapi/livenc/home/getRecV3,requires-body=1,script-path=https://kelee.one/Resource/JavaScript/Douyu/Douyu_remove_ads.js
 
 [MITM]
 hostname = %APPEND% rtbapi.douyucdn.cn,apiv2.douyucdn.cn,venus.douyucdn.cn

@@ -12,7 +12,7 @@ DOMAIN,render-web.11222.cn,REJECT
 ^https://ocean\.shuqireader\.com/api/render/load/resource - reject
 
 [Script]
-shu-qi-center-reader.response.1 = type=http-response,pattern=^https://ocean\.shuqireader\.com/sqios/render/render/page/bookstore$,requires-body=1,script-path=https://kelee.one/Resource/JavaScript/ShuQiCenterReader/ShuQiCenterReader_remove_ads.js
+shu-qi-center-reader.response.2 = type=http-response,pattern=^https://ocean\.shuqireader\.com/sqios/render/render/page/bookstore$,requires-body=1,script-path=https://kelee.one/Resource/JavaScript/ShuQiCenterReader/ShuQiCenterReader_remove_ads.js
 
 [MITM]
 hostname = %APPEND% ocean.shuqireader.com,huichuan.sm.cn

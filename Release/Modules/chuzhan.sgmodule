@@ -9,7 +9,7 @@
 ^https://app\.huashi6\.com/app/index/csyxh/icon$ - reject-dict
 
 [Body Rewrite]
-http-response-jq ^https://app\.huashi6\.com/app/common/config$ '.data.disableAd = true data.showTopFloatAdvanceTips false'
+http-response-jq ^https://app\.huashi6\.com/app/common/config$ '.data.disableAd = [true,false] | .data.showTopFloatAdvanceTips = [true,false]'
 http-response-jq ^https://app\.huashi6\.com/app/common/config$ 'del(.data.adsConfigIOS,.data.adsConfigAndroid,.data.url.tabMarket)'
 http-response-jq ^https://app\.huashi6\.com/app/common/layouts$ '.data |= {CZ_MINE_MENUS: .CZ_MINE_MENUS}'
 http-response-jq ^https://app\.huashi6\.com/app/common/themeConfig$ '.data.tabbars |= map(select(.title != "商城"))'
