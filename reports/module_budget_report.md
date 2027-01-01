@@ -1,9 +1,9 @@
 # Fusion Module Complexity Budget
 
-- Generated at: `2026-12-31T22:43:24.281934Z`
+- Generated at: `2027-01-01T02:15:17.564880Z`
 - Status: `passed`
 - Scope: generated Fusion complexity only; this validator does not rewrite module content.
-- Module bytes: `2784757` / `3500000`
+- Module bytes: `2784669` / `3500000`
 - Module lines: `1992` / `3300`
 - Active lines: `1984`
 - MITM tokens: `1188` / `1500`

@@ -15910,7 +15910,7 @@
     },
     {
       "action": "https://raw.githubusercontent.com/GrandpaNiuu/GrandpaNiu/main/Scripts/app-cleaner.js",
-      "expression": "^https?:\\/\\/[^\\/]*(news\\.ssp\\.qq\\.com|r\\.inews\\.qq\\.com|vgtime\\.com|17gwx\\.com|gw\\.m\\.163\\.com|api\\.xiaoheihe\\.cn|triangle\\.wearemanner\\.com|chaogejiaoyu\\.com|haojia\\.m\\.smzdm\\.com|poplayer\\.template\\.alibaba\\.com|juneyaoair\\.com|ddxq\\.mobi|mygolbs\\.com|kkmh\\.com|goofish\\.com|xima.*\\.com|diditaxi\\.com\\.cn|douyucdn\\.cn|sptcc\\.com|dict\\.youdao\\.com|open\\.taou\\.com|h3\\.open\\.taou\\.com|api\\.coolapk\\.com|ddplus\\.meituan\\.net|p\\.meituan\\.net|web\\.meituan\\.com|m\\.amap\\.com|go\\.babytree\\.com|mapi\\.mafengwo\\.cn|gaoding\\.com|api\\.pinduoduo\\.com|qidian\\.com|kuaishou\\.com|shyhhema\\.com|xunlei\\.com|cainiao\\.com|zhuanzhuan\\.com|map\\.baidu\\.com|haier\\.net|xiaoyuzhoufm\\.com|peiyinxiu\\.com|reddit\\.com|boohee\\.com|jia\\.360\\.cn|acs\\.m\\.taobao\\.com|1314zhilv\\.com|pipix\\.com|8quan\\.com|folidaymall\\.com|tuhu\\.cn|ys7\\.com|flyert|guiderank-app\\.com|mi\\.com|qbb6\\.com|51cto\\.com|ele\\.me|duitang\\.com|51job|myusmile|caixin\\.com|lawsonapi\\.yorentown\\.com|seeyouyima\\.com|miguvideo\\.com|pupuapi\\.com|qmai\\.cn)[^\\/]*(\\/|$)",
+      "expression": "^https?:\\/\\/[^\\/]*(news\\.ssp\\.qq\\.com|r\\.inews\\.qq\\.com|vgtime\\.com|17gwx\\.com|gw\\.m\\.163\\.com|api\\.xiaoheihe\\.cn|triangle\\.wearemanner\\.com|chaogejiaoyu\\.com|haojia\\.m\\.smzdm\\.com|poplayer\\.template\\.alibaba\\.com|juneyaoair\\.com|ddxq\\.mobi|mygolbs\\.com|kkmh\\.com|goofish\\.com|xima.*\\.com|diditaxi\\.com\\.cn|douyucdn\\.cn|sptcc\\.com|dict\\.youdao\\.com|open\\.taou\\.com|h3\\.open\\.taou\\.com|go\\.babytree\\.com|mapi\\.mafengwo\\.cn|gaoding\\.com|qidian\\.com|kuaishou\\.com|shyhhema\\.com|xunlei\\.com|cainiao\\.com|zhuanzhuan\\.com|map\\.baidu\\.com|haier\\.net|xiaoyuzhoufm\\.com|peiyinxiu\\.com|reddit\\.com|boohee\\.com|jia\\.360\\.cn|1314zhilv\\.com|pipix\\.com|8quan\\.com|folidaymall\\.com|tuhu\\.cn|ys7\\.com|flyert|guiderank-app\\.com|mi\\.com|qbb6\\.com|51cto\\.com|duitang\\.com|51job|myusmile|caixin\\.com|lawsonapi\\.yorentown\\.com|seeyouyima\\.com|miguvideo\\.com|pupuapi\\.com|qmai\\.cn)[^\\/]*(\\/|$)",
       "host_constraints": [],
       "name": "app-cleaner-active-json-clean",
       "opaque": true,
@@ -15922,7 +15922,7 @@
     },
     {
       "action": "https://raw.githubusercontent.com/GrandpaNiuu/GrandpaNiu/main/Scripts/zhihu-enhance.js",
-      "expression": "^https?:\\/\\/api\\.zhihu\\.com\\/(topstory|moments|feed|notifications|v\\d+\\/questions\\/\\d+\\/(feeds|answers)|questions\\/\\d+\\/(feeds|answers)|search\\/top_search|search\\/recommend_query|commercial|market|ad|recommend).*?",
+      "expression": "^https?:\\/\\/api\\.zhihu\\.com\\/(topstory(?!\\/recommend|\\/hot-lists)|moments(?!_v3)|feed(?!\\/render)|notifications|v\\d+\\/questions\\/\\d+\\/(feeds|answers)|questions\\/\\d+\\/(feeds|answers)|search\\/top_search|search\\/recommend_query|commercial|market|ad|recommend).*?",
       "host_constraints": [
         "api.zhihu.com"
       ],
@@ -22124,7 +22124,7 @@
     "grpc.biliapi.net",
     "youtubei.googleapis.com"
   ],
-  "generated_at": "2027-01-01T06:43:31.197445+08:00",
+  "generated_at": "2027-01-01T10:15:15.193623+08:00",
   "host_entries": [
     {
       "normalized": "api.zhihu.com",
@@ -30773,7 +30773,7 @@
   "mode": "equivalent",
   "non_mitm_fingerprint": {
     "line_count": 1976,
-    "sha256": "7e58e1e1b0c11cfa2d983e2f5fca081e71e69f0454472f6484bc6650a30e0c2c"
+    "sha256": "9eca3a5b587499d9b5d3f1cde212782375a0552f52df423fdf1831704c433063"
   },
   "normalized_hostname_token_count": 1188,
   "opaque_retained_count": 166,

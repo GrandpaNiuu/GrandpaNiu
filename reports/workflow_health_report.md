@@ -1,22 +1,22 @@
 # Workflow Health Report
 
-- Generated at: 2027-01-01 06:08:58 +0800
+- Generated at: 2027-01-01 10:15:22 +0800
 - Repository: `GrandpaNiuu/GrandpaNiu`
 - Workflows checked: 11
 
 | Workflow | File | Purpose | Triggers | Latest run | Status | Conclusion | Run URL | Advice |
 |---|---|---|---|---|---|---|---|---|
-| Module Factory Build | `.github/workflows/module-factory-build.yml` | Build Release and sync Root | manual / push | 2026-12-31T19:07:59Z | completed | success | [open](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/53022621412) | passed |
-| Daily Module Update | `.github/workflows/daily-module-update.yml` | Daily module date, build, report and validation | manual / schedule | 2026-12-31T22:07:57Z | in_progress | pending | [open](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/53046037189) | Run is not completed; check again after it finishes |
-| Daily invalid rule audit and safe repair | `.github/workflows/daily-audit-and-repair.yml` | Report-only generated module integrity audit | manual / schedule | 2026-12-30T22:27:30Z | completed | success | [open](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/52852987710) | passed |
-| Daily invalid source audit and repair | `.github/workflows/daily-invalid-source-repair.yml` | Daily invalid source audit and repair | manual / schedule | 2026-12-30T22:31:35Z | completed | success | [open](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/52853630208) | passed |
-| Scheduled Module Factory Update | `.github/workflows/scheduled-module-update.yml` | Scheduled module factory build and publish | manual / schedule | 2026-12-30T22:43:24Z | completed | success | [open](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/52855414231) | passed |
-| Upstream app module sync | `.github/workflows/upstream-app-module-sync.yml` | Sync upstream app modules and validate build | manual / schedule | 2026-12-31T15:00:10Z | completed | success | [open](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/52986439836) | passed |
-| Upstream candidate collect | `.github/workflows/upstream-collect.yml` | Collect trusted upstream candidates | manual / schedule | 2026-12-30T22:32:08Z | completed | success | [open](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/52853714668) | passed |
-| Daily schedule watchdog | `.github/workflows/daily-schedule-watchdog.yml` | Recover the daily module refresh if GitHub drops a scheduled run | manual / schedule | 2026-12-31T15:03:03Z | completed | success | [open](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/52986890062) | passed |
+| Module Factory Build | `.github/workflows/module-factory-build.yml` | Build Release and sync Root | manual / push | 2027-01-01T02:14:18Z | in_progress | pending | [open](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/53074385040) | Run is not completed; check again after it finishes |
+| Daily Module Update | `.github/workflows/daily-module-update.yml` | Daily module date, build, report and validation | manual / schedule | 2026-12-31T22:07:57Z | completed | success | [open](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/53046037189) | passed |
+| Daily invalid rule audit and safe repair | `.github/workflows/daily-audit-and-repair.yml` | Report-only generated module integrity audit | manual / schedule | 2026-12-31T22:10:55Z | completed | success | [open](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/53046404027) | passed |
+| Daily invalid source audit and repair | `.github/workflows/daily-invalid-source-repair.yml` | Daily invalid source audit and repair | manual / schedule | 2026-12-31T22:17:38Z | completed | success | [open](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/53047241556) | passed |
+| Scheduled Module Factory Update | `.github/workflows/scheduled-module-update.yml` | Scheduled module factory build and publish | manual / schedule | 2026-12-31T22:34:54Z | completed | success | [open](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/53049314690) | passed |
+| Upstream app module sync | `.github/workflows/upstream-app-module-sync.yml` | Sync upstream app modules and validate build | manual / schedule | 2026-12-31T22:42:13Z | completed | success | [open](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/53050178162) | passed |
+| Upstream candidate collect | `.github/workflows/upstream-collect.yml` | Collect trusted upstream candidates | manual / schedule | 2026-12-31T22:19:08Z | completed | success | [open](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/53047422037) | passed |
+| Daily schedule watchdog | `.github/workflows/daily-schedule-watchdog.yml` | Recover the daily module refresh if GitHub drops a scheduled run | manual / schedule | 2027-01-01T01:29:20Z | completed | success | [open](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/53069364445) | passed |
 | Repository Health Check | `.github/workflows/repository-health.yml` | Repository governance health check | manual / schedule | 2026-12-27T21:33:26Z | completed | success | [open](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/52174761086) | passed |
-| Deploy GitHub Pages | `.github/workflows/pages-deploy.yml` | Publish the static Pages artifact with serialized deploy retries | manual / workflow_run | 2026-12-31T19:09:54Z | completed | success | [open](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/53022884820) | passed |
-| Workflow failure issue | `.github/workflows/workflow-failure-issue.yml` | Create or update issues for failed Actions | workflow_run | 2026-12-31T19:10:31Z | completed | success | [open](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/53022976153) | passed |
+| Deploy GitHub Pages | `.github/workflows/pages-deploy.yml` | Publish the static Pages artifact with serialized deploy retries | manual / workflow_run | 2027-01-01T01:30:11Z | completed | success | [open](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/53069459470) | passed |
+| Workflow failure issue | `.github/workflows/workflow-failure-issue.yml` | Create or update issues for failed Actions | workflow_run | 2027-01-01T01:30:46Z | completed | success | [open](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/53069533552) | passed |
 
 ## Notes
 
