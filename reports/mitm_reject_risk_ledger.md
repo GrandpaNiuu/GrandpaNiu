@@ -1,6 +1,6 @@
 # MITM / REJECT 风险台账
 
-- 生成时间：2027-01-01 10:15:17 +0800
+- 生成时间：2027-01-01 10:34:58 +0800
 - 扫描 MITM hostname：798
 - 标记 MITM 风险项：164
 - 扫描 REJECT / rewrite reject 条目：4230
@@ -49,7 +49,7 @@
 | MITM | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/damai.conf:18` | `final-exact` | `acs.m.taobao.com` | 命中敏感链路关键词 |
 | MITM | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/i-mai-cai.conf:22` | `final-exact` | `mall.meituan.com` | 命中敏感链路关键词 |
 | MITM | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/i-mai-cai.conf:22` | `final-exact` | `portal-portm.meituan.com` | 命中敏感链路关键词 |
-| MITM | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/jd.conf:23` | `final-exact` | `api.m.jd.com` | 命中敏感链路关键词 |
+| MITM | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/jd.conf:22` | `final-exact` | `api.m.jd.com` | 命中敏感链路关键词 |
 | MITM | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/jdwaimai.conf:19` | `final-exact` | `api.m.jd.com` | 命中敏感链路关键词 |
 | MITM | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/meituan.conf:38` | `final-exact` | `apimobile.meituan.com` | 命中敏感链路关键词 |
 | MITM | medium | 国内 App 核心 API | `Rewrite/Sources/Apps/meituan.conf:38` | `final-exact` | `cdb.meituan.com` | 命中敏感链路关键词 |

@@ -3,7 +3,7 @@
 #!update-url=https://grandpaniuu.github.io/GrandpaNiu/Release/Modules/si-ji-xian-shang-ying-shi.sgmodule
 
 [URL Rewrite]
-^https?://service\.4gtv\.tv/4gtv/Data/(?>GetAD|ADLog) - reject-200
+^https?://service\.4gtv\.tv/4gtv/Data/(?:GetAD|ADLog) - reject-200
 
 [MITM]
 hostname = %APPEND% service.4gtv.tv

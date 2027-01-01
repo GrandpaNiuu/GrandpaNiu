@@ -99,7 +99,7 @@
 - Discovery: manual
 - Capability: deep
 - Rule: 1
-- Body Rewrite: 3
+- Body Rewrite: 2
 - Map Local: 1
 - Script: 1
 - MITM: 1

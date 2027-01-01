@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T02:15:07.946751Z",
+  "generated_at": "2027-01-01T02:34:46.950886Z",
   "algorithm": "sha256",
   "count": 416,
   "files": [
@@ -15,8 +15,8 @@
     },
     {
       "path": "Release/Module.sgmodule",
-      "size": 2784669,
-      "sha256": "0d06f845fa9ce6cac544c90e4c4b7c115a796dd4b0d6e27423366db1375d1d74"
+      "size": 2783629,
+      "sha256": "2c34ab3aa3aedb09bee23253e98bfd728d0e7ad05987f7562f019d34c683801a"
     },
     {
       "path": "Release/Modules/123-net-work-disk.sgmodule",
@@ -805,8 +805,8 @@
     },
     {
       "path": "Release/Modules/jd.sgmodule",
-      "size": 1565,
-      "sha256": "0d120fb29979862111ddc4f09508da43198986a336ccfbacbdb03cb098cec740"
+      "size": 1338,
+      "sha256": "e7269748c54bf726fb83a4169feded88ba0af4ca3b91ffa3c9b827c3a8146ebe"
     },
     {
       "path": "Release/Modules/jdreading.sgmodule",
@@ -1566,7 +1566,7 @@
     {
       "path": "Release/Modules/si-ji-xian-shang-ying-shi.sgmodule",
       "size": 351,
-      "sha256": "2ca6dd55eace8f75eeb64e61024c06e0cb83600b620fcd4855b752e9ce1ec40a"
+      "sha256": "8c2f68313bcbf4a3dc377639e9c685973348a3c98341b6884ab234840ec49c2a"
     },
     {
       "path": "Release/Modules/skyworth.sgmodule",
@@ -2000,8 +2000,8 @@
     },
     {
       "path": "Release/Ronghemokuai.sgmodule",
-      "size": 2784669,
-      "sha256": "0d06f845fa9ce6cac544c90e4c4b7c115a796dd4b0d6e27423366db1375d1d74"
+      "size": 2783629,
+      "sha256": "2c34ab3aa3aedb09bee23253e98bfd728d0e7ad05987f7562f019d34c683801a"
     },
     {
       "path": "Release/Rules.conf",
@@ -2015,8 +2015,8 @@
     },
     {
       "path": "Release/Stable/Module.sgmodule",
-      "size": 2784669,
-      "sha256": "0d06f845fa9ce6cac544c90e4c4b7c115a796dd4b0d6e27423366db1375d1d74"
+      "size": 2783629,
+      "sha256": "2c34ab3aa3aedb09bee23253e98bfd728d0e7ad05987f7562f019d34c683801a"
     },
     {
       "path": "Release/Stable/README.md",
@@ -2025,8 +2025,8 @@
     },
     {
       "path": "Release/Stable/Ronghemokuai.sgmodule",
-      "size": 2784669,
-      "sha256": "0d06f845fa9ce6cac544c90e4c4b7c115a796dd4b0d6e27423366db1375d1d74"
+      "size": 2783629,
+      "sha256": "2c34ab3aa3aedb09bee23253e98bfd728d0e7ad05987f7562f019d34c683801a"
     },
     {
       "path": "Release/Stable/Rules.conf",
@@ -2046,7 +2046,7 @@
     {
       "path": "Web/catalog.md",
       "size": 102512,
-      "sha256": "930999fd0b76083da59cae8976767a040d3fdb446aaca73db800db3af92234f8"
+      "sha256": "15a0b3808355b4511f0619458846854deb45153d51cc960d8380249ad1e1fd0d"
     },
     {
       "path": "Web/index.html",
@@ -2056,7 +2056,7 @@
     {
       "path": "Web/modules.html",
       "size": 399513,
-      "sha256": "7afa4b10afc871a781d7b70e71e3619728ae0e313681a8d7aa89cb5a2ce1da7a"
+      "sha256": "7e5cf37cf41ba8f05a9161f523d1a9ac837d27520eaea20f5c9880ee5dfa43db"
     },
     {
       "path": "Web/registry.md",
@@ -2066,7 +2066,7 @@
     {
       "path": "Web/release-links.json",
       "size": 146559,
-      "sha256": "7de040a9cb2953ad2bdd58d1226cb3674b169fc4400dec85e2cad80c6375f133"
+      "sha256": "48958d87d48888e0ebb16e1e7dedfdd3e8a9777cbe83cb9d763a72851f03dbd8"
     },
     {
       "path": "Web/remotes.md",

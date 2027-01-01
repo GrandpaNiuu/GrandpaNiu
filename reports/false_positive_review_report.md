@@ -1,6 +1,6 @@
 # 误伤复核队列报告
 
-- 生成时间：2027-01-01 10:15:21 +0800
+- 生成时间：2027-01-01 10:35:01 +0800
 - 风险台账条目：2985
 - high：73
 - medium：2912
@@ -147,7 +147,7 @@
 | MITM | medium | 国内 App 核心 API | Rewrite/Sources/Apps/damai.conf:18 | final-exact | acs.m.taobao.com | 命中敏感链路关键词 |
 | MITM | medium | 国内 App 核心 API | Rewrite/Sources/Apps/i-mai-cai.conf:22 | final-exact | mall.meituan.com | 命中敏感链路关键词 |
 | MITM | medium | 国内 App 核心 API | Rewrite/Sources/Apps/i-mai-cai.conf:22 | final-exact | portal-portm.meituan.com | 命中敏感链路关键词 |
-| MITM | medium | 国内 App 核心 API | Rewrite/Sources/Apps/jd.conf:23 | final-exact | api.m.jd.com | 命中敏感链路关键词 |
+| MITM | medium | 国内 App 核心 API | Rewrite/Sources/Apps/jd.conf:22 | final-exact | api.m.jd.com | 命中敏感链路关键词 |
 | MITM | medium | 国内 App 核心 API | Rewrite/Sources/Apps/jdwaimai.conf:19 | final-exact | api.m.jd.com | 命中敏感链路关键词 |
 | MITM | medium | 国内 App 核心 API | Rewrite/Sources/Apps/meituan.conf:38 | final-exact | apimobile.meituan.com | 命中敏感链路关键词 |
 | MITM | medium | 国内 App 核心 API | Rewrite/Sources/Apps/meituan.conf:38 | final-exact | cdb.meituan.com | 命中敏感链路关键词 |
