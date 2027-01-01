@@ -1,8 +1,8 @@
 # Invalid Sources Audit and Repair Report
 
-- 日期：2027-01-01
+- 日期：2027-01-02
 - 维护模式：source-first
-- 扫描源文件链接总数：763
+- 扫描源文件链接总数：747
 - 正常链接数量：439
 - 本次是否修改源头文件：no
 
@@ -78,7 +78,6 @@
 - `https://kelee.one/Tool/Loon/Lpx/QiXinBao_remove_ads.lpx (HTTP 403 HTTP 403)`
 - `https://kelee.one/Tool/Loon/Lpx/JiaKaoBaoDian_remove_ads.lpx (HTTP 403 HTTP 403)`
 - `https://kelee.one/Tool/Loon/Lpx/mobileClouds_remove_ads.lpx (HTTP 403 HTTP 403)`
-- `https://kelee.one/Resource/JavaScript/mobileClouds/mobileClouds_remove_ads.js (HTTP 403 HTTP 403)`
 - `https://kelee.one/Tool/Loon/Lpx/51Job_remove_ads.lpx (HTTP 403 HTTP 403)`
 - `https://kelee.one/Tool/Loon/Lpx/ChengFenMiao_remove_ads.lpx (HTTP 403 HTTP 403)`
 - `https://kelee.one/Tool/Loon/Lpx/2bulu_remove_ads.lpx (HTTP 403 HTTP 403)`
@@ -178,18 +177,6 @@
 - `https://kelee.one/Tool/Loon/Lpx/WaCaiJiZhang_remove_ads.lpx (HTTP 403 HTTP 403)`
 - `https://kelee.one/Resource/JavaScript/ColorfulClouds/ColorfulClouds_remove_ads.js (HTTP 403 HTTP 403)`
 - `https://kelee.one/Tool/Loon/Lpx/WexinMiniPrograms_Remove_ads.lpx (HTTP 403 HTTP 403)`
-- `https://kelee.one/Resource/JavaScript/WexinMiniPrograms/kff/kff.js (HTTP 403 HTTP 403)`
-- `https://kelee.one/Resource/JavaScript/WexinMiniPrograms/ems/ems.js (HTTP 403 HTTP 403)`
-- `https://kelee.one/Resource/JavaScript/WexinMiniPrograms/xiaotucc/xiaotucc.js (HTTP 403 HTTP 403)`
-- `https://kelee.one/Resource/JavaScript/WexinMiniPrograms/FamilyMart/FamilyMart.js (HTTP 403 HTTP 403)`
-- `https://kelee.one/Resource/JavaScript/WexinMiniPrograms/lawson/lawson.js (HTTP 403 HTTP 403)`
-- `https://kelee.one/Resource/JavaScript/WexinMiniPrograms/chayanyuese/chayanyuese_remove_ads.js (HTTP 403 HTTP 403)`
-- `https://kelee.one/Resource/JavaScript/WexinMiniPrograms/coco/coco.js (HTTP 403 HTTP 403)`
-- `https://kelee.one/Resource/JavaScript/WexinMiniPrograms/qingju/qingju.js (HTTP 403 HTTP 403)`
-- `https://kelee.one/Resource/JavaScript/WexinMiniPrograms/alittle-tea/alittle-tea.js (HTTP 403 HTTP 403)`
-- `https://kelee.one/Resource/JavaScript/WexinMiniPrograms/M_Stand/M_Stand.js (HTTP 403 HTTP 403)`
-- `https://kelee.one/Resource/JavaScript/WexinMiniPrograms/T3/T3.js (HTTP 403 HTTP 403)`
-- `https://kelee.one/Resource/JavaScript/WexinMiniPrograms/ming/ming.js (HTTP 403 HTTP 403)`
 - `https://kelee.one/Resource/JavaScript/12306/12306_remove_splashscreen_ads.js (HTTP 403 HTTP 403)`
 - `https://kelee.one/Resource/JavaScript/12306/12306_remove_ads.js (HTTP 403 HTTP 403)`
 - `https://kelee.one/Tool/Loon/Lpx/BaiduMap_remove_ads.lpx (HTTP 403 HTTP 403)`
@@ -217,7 +204,6 @@
 - `https://kelee.one/Tool/Loon/Lpx/CSG_remove_ads.lpx (HTTP 403 HTTP 403)`
 - `https://kelee.one/Tool/Loon/Lpx/XiaomiSpeaker_remove_ads.lpx (HTTP 403 HTTP 403)`
 - `https://kelee.one/Tool/Loon/Lpx/PICC_Insurance_remove_ads.lpx (HTTP 403 HTTP 403)`
-- `https://kelee.one/Resource/JavaScript/PICC_Insurance/PICC_Insurance_remove_ads.js (HTTP 403 HTTP 403)`
 - `https://kelee.one/Tool/Loon/Lpx/XiaoCan_remove_ads.lpx (HTTP 403 HTTP 403)`
 - `https://kelee.one/Tool/Loon/Lpx/KuroBBS_remove_ads.lpx (HTTP 403 HTTP 403)`
 - `https://kelee.one/Tool/Loon/Lpx/ZongHeng_remove_ads.lpx (HTTP 403 HTTP 403)`
