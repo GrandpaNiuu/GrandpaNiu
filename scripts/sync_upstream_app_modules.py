@@ -1552,6 +1552,15 @@ def inline_remote_jq_file(text: str) -> str:
 
 
 def postprocess_converted_source(record: dict[str, Any], text: str) -> str:
+    # Shadowrocket/JS regex has no atomic groups; upstream (?>...) breaks
+    # the whole aggregated pattern, so normalize to a non-capturing group.
+    text = text.replace("(?>", "(?:")
+    if str(record.get("id")) == "jd":
+        # Do not disable JD HTTPDNS: forcing system DNS was a slowness /
+        # white-screen suspect (#255); socket-monitor rewrites are kept.
+        text = "\n".join(
+            line for line in text.splitlines() if "JDHttpToolKit" not in line
+        ) + "\n"
     text = inline_remote_jq_file(text)
     text = inline_remote_map_local_data(text)
     if str(record.get("id")) == "bilibili":

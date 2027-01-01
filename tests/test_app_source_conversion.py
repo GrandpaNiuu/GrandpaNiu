@@ -327,6 +327,22 @@ class ModuleAuditCleanupTests(unittest.TestCase):
         self.assertNotIn("spotify-", script)
         self.assertIn("Spotify_remove_ads.lpx", sync.KELEE_EXCLUDED_BASES)
 
+    def test_atomic_groups_normalized_and_jd_httpdns_kept(self) -> None:
+        converted = sync.postprocess_converted_source(
+            {"id": "si-ji-xian-shang-ying-shi"},
+            r"^https?://service\.4gtv\.tv/4gtv/Data/(?>GetAD|ADLog) - reject-200")
+        self.assertNotIn("(?>", converted)
+        self.assertIn("(?:GetAD|ADLog)", converted)
+        jd = sync.postprocess_converted_source(
+            {"id": "jd"},
+            "http-response-jq x 'setpath([\"data\",\"JDHttpToolKit\",\"httpdns\"]; 0)'\n"
+            "http-response-jq y 'socketmonitor'")
+        self.assertNotIn("JDHttpToolKit", jd)
+        self.assertIn("socketmonitor", jd)
+        cleaner = (ROOT / "Scripts/app-cleaner.js").read_text(encoding="utf-8")
+        for token in ('"mi.com"', '"kuaishou.com"', '"map.baidu.com"', '"cainiao.com"'):
+            self.assertNotIn(token, cleaner)
+
 
 if __name__ == "__main__":
     unittest.main()

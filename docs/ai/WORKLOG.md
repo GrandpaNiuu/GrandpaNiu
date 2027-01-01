@@ -1,5 +1,20 @@
 # AI Maintenance Worklog
 
+## 2027-01-01 Module Error-Code + White-Screen Audit
+
+- Perf batch 2 pushed first (42531eb): app-cleaner core-API exclusions + Zhihu dedupe, re-validated 113 tests / Builder / quality gate.
+- Audit: local JS node --check clean, JSON.parse guarded in both local scripts; Fusion regex/jq/Map Local scanned (jq escaped-quote dialect accepted by validators; bundle pattern comma is extraction artifact).
+- Real error found: atomic group `(?>GetAD|ADLog)` in si-ji-xian-shang-ying-shi source is invalid JS/Shadowrocket regex and poisoned the aggregated Body Rewrite pattern. Fixed source and converter now normalizes `(?>` to `(?:` for all synced sources.
+- JD white-screen second suspect resolved: removed httpdns-off rewrite from jd.conf (converter postprocess drops JDHttpToolKit line on sync) and removed 3 duplicate basicConfig rewrites from Body-Rewrite.conf (jd.conf authoritative); socket-monitor rewrites kept.
+- app-cleaner generic tokens further narrowed: mi.com, kuaishou.com, map.baidu.com, cainiao.com removed (dedicated modules / core map & logistics APIs).
+- Regression test added; 114 tests OK.
+
+### Self-Review
+
+- What was not good enough: aggregated-pattern validity was not checked with a JS regex engine before; Python compile gave false positives/negatives.
+- What I changed to reduce that risk: converter-level normalization plus regression test, not just source fix.
+- What I would check first next time: run node RegExp over aggregated patterns in quality gate.
+
 ## 2027-01-01 Performance Batch 2 (Core-API Cleaner Exclusions + Zhihu Dedupe)
 
 - app-cleaner generic batch no longer body-processes commerce/food-order/map core APIs: api.pinduoduo.com, acs.m.taobao.com, ele.me, web/p/ddplus.meituan, m.amap.com removed from GENERIC_HOST_TOKENS and active pattern (JD #255 precedent; dedicated modules exist or order-adjacent traffic). api.coolapk.com removed because dedicated coolapk scripts already process the same feed/main/page endpoints (double processing).
