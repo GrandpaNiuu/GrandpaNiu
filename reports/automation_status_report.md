@@ -1,17 +1,17 @@
 # Automation Status Report
 
-- Generated at: 2027-01-01 12:12:22 +0800
+- Generated at: 2027-01-01 12:13:54 +0800
 - Repository: `GrandpaNiuu/GrandpaNiu`
-- Current commit: `7a9bdf90`
-- Overall status: `ok`
+- Current commit: `2c2c47b4`
+- Overall status: `warn`
 - Blocking findings: 0
-- Warnings: 0
+- Warnings: 1
 
 ## Workflow Status
 
 | Workflow | Cadence | Required | State | Latest run | Latest completed | Last success | Success age | Notes |
 |---|---|---:|---|---|---|---|---:|---|
-| `daily-module-update.yml` | daily, Beijing 00:37 | yes | ok | [53046037189](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/53046037189) / completed | [53046037189](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/53046037189) / success | [53046037189](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/53046037189) / 2027-01-01 06:09:25 +0800 | 6.0h | ok |
+| `daily-module-update.yml` | daily, Beijing 00:37 | yes | ok | [53046037189](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/53046037189) / completed | [53046037189](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/53046037189) / success | [53046037189](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/53046037189) / 2027-01-01 06:09:25 +0800 | 6.1h | ok |
 | `daily-audit-and-repair.yml` | daily, Beijing 00:43 | yes | ok | [53046404027](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/53046404027) / completed | [53046404027](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/53046404027) / success | [53046404027](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/53046404027) / 2027-01-01 06:11:30 +0800 | 6.0h | ok |
 | `daily-invalid-source-repair.yml` | daily, Beijing 00:49 | yes | ok | [53047241556](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/53047241556) / completed | [53047241556](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/53047241556) / success | [53047241556](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/53047241556) / 2027-01-01 06:18:15 +0800 | 5.9h | ok |
 | `upstream-collect.yml` | daily, Beijing 00:55 | yes | ok | [53047422037](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/53047422037) / completed | [53047422037](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/53047422037) / success | [53047422037](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/53047422037) / 2027-01-01 06:19:35 +0800 | 5.9h | ok |
@@ -19,9 +19,9 @@
 | `upstream-app-module-sync.yml` | daily, Beijing 01:19 | yes | ok | [53050178162](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/53050178162) / completed | [53050178162](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/53050178162) / success | [53050178162](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/53050178162) / 2027-01-01 06:43:42 +0800 | 5.5h | ok |
 | `daily-schedule-watchdog.yml` | daily, Beijing 04:30 | yes | ok | [53069364445](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/53069364445) / completed | [53069364445](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/53069364445) / success | [53069364445](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/53069364445) / 2027-01-01 09:30:09 +0800 | 2.7h | ok |
 | `repository-health.yml` | weekly, Sunday Beijing 01:37 | yes | ok | [52174761086](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/52174761086) / completed | [52174761086](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/52174761086) / success | [52174761086](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/52174761086) / 2026-12-28 05:34:55 +0800 | 102.6h | ok |
-| `module-factory-build.yml` | push/manual | observe | ok | [53086799712](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/53086799712) / pending | [53086015962](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/53086015962) / success | [53086015962](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/53086015962) / 2027-01-01 12:06:37 +0800 | 6m | ok |
-| `pages-deploy.yml` | Module Factory / watchdog / manual | observe | ok | [53086230230](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/53086230230) / completed | [53086230230](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/53086230230) / success | [53086230230](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/53086230230) / 2027-01-01 12:07:10 +0800 | 5m | ok |
-| `workflow-failure-issue.yml` | workflow_run | observe | ok | [53086288064](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/53086288064) / completed | [53086288064](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/53086288064) / success | [53086288064](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/53086288064) / 2027-01-01 12:07:19 +0800 | 5m | ok |
+| `module-factory-build.yml` | push/manual | observe | warn | [53086947220](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/53086947220) / pending | [53086799712](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/53086799712) / cancelled | [53086714630](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/53086714630) / 2027-01-01 12:12:43 +0800 | 1m | latest completed run is cancelled |
+| `pages-deploy.yml` | Module Factory / watchdog / manual | observe | ok | [53086868679](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/53086868679) / completed | [53086868679](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/53086868679) / success | [53086868679](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/53086868679) / 2027-01-01 12:13:35 +0800 | 0m | ok |
+| `workflow-failure-issue.yml` | workflow_run | observe | ok | [53086957602](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/53086957602) / completed | [53086957602](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/53086957602) / success | [53086957602](https://github.com/GrandpaNiuu/GrandpaNiu/actions/runs/53086957602) / 2027-01-01 12:13:45 +0800 | 0m | ok |
 
 ## Policy
 
