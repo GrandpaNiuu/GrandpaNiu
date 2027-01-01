@@ -1,14 +1,14 @@
 # MITM / REJECT 风险台账
 
-- 生成时间：2027-01-01 11:17:10 +0800
-- 扫描 MITM hostname：798
-- 标记 MITM 风险项：164
-- 扫描 REJECT / rewrite reject 条目：4230
-- 标记 REJECT 风险项：2821
+- 生成时间：2027-01-01 11:48:55 +0800
+- 扫描 MITM hostname：803
+- 标记 MITM 风险项：167
+- 扫描 REJECT / rewrite reject 条目：4284
+- 标记 REJECT 风险项：2859
 - 高风险项：73
-- 中风险项：2912
-- 已映射到最终 MITM 合同的风险项：164
-- 最终成品中精确存在的 REJECT 风险项：818
+- 中风险项：2953
+- 已映射到最终 MITM 合同的风险项：167
+- 最终成品中精确存在的 REJECT 风险项：858
 
 ## 使用边界
 
@@ -73,6 +73,7 @@
 | MITM | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/baby-tree-parenting.conf:16` | `final-exact` | `aimg.babytreeimg.com` | 命中敏感链路关键词 |
 | MITM | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/caiyun-weather.conf:22` | `final-exact` | `cdn-w.caiyunapp.com` | 命中敏感链路关键词 |
 | MITM | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/che-lai-le.conf:23` | `final-exact` | `pic1.chelaile.net.cn` | 命中敏感链路关键词 |
+| MITM | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/cleaner.conf:109` | `final-exact` | `static-tw.baozimh.com` | 命中敏感链路关键词 |
 | MITM | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/clicli.conf:12` | `final-exact` | `js-ad.ayximgs.com` | 命中敏感链路关键词 |
 | MITM | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/di-duan-ying-shi.conf:15` | `final-exact` | `img.ddrk.me` | 命中敏感链路关键词 |
 | MITM | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/dian-shi-jia.conf:13` | `final-exact` | `cdn.dianshihome.com` | 命中敏感链路关键词 |
@@ -147,6 +148,8 @@
 | MITM | medium | 通配 MITM | `Rewrite/Sources/Apps/caixin-media.conf:33` | `final-exact` | `e*.caixin.com` | 包含通配 MITM 范围 |
 | MITM | medium | 通配 MITM | `Rewrite/Sources/Apps/caixin-media.conf:33` | `final-exact` | `g*.caixin.com` | 包含通配 MITM 范围 |
 | MITM | medium | 通配 MITM | `Rewrite/Sources/Apps/caixin-media.conf:33` | `final-exact` | `m*.caixin.com` | 包含通配 MITM 范围 |
+| MITM | medium | 通配 MITM | `Rewrite/Sources/Apps/cleaner.conf:109` | `final-exact` | `*.baozimhcn.com` | 包含通配 MITM 范围 |
+| MITM | medium | 通配 MITM | `Rewrite/Sources/Apps/cleaner.conf:109` | `final-exact` | `*.dzmanga.com` | 包含通配 MITM 范围 |
 | MITM | medium | 通配 MITM | `Rewrite/Sources/Apps/didi.conf:48` | `final-exact` | `113.46.225.*` | 包含通配 MITM 范围 |
 | MITM | medium | 通配 MITM | `Rewrite/Sources/Apps/didi.conf:48` | `final-exact` | `116.85.*` | 包含通配 MITM 范围 |
 | MITM | medium | 通配 MITM | `Rewrite/Sources/Apps/didi.conf:48` | `final-exact` | `120.241.142.*` | 包含通配 MITM 范围 |
@@ -471,6 +474,9 @@
 | REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/che-lai-le.conf:17` | `source-only-or-compiled` | `^https?://atrace\.chelaile\.net\.cn/adpub/ - reject-img` | 命中敏感链路关键词 |
 | REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/che-lai-le.conf:18` | `source-only-or-compiled` | `^https?://atrace\.chelaile\.net\.cn/exhibit\?&adv_image - reject-img` | 命中敏感链路关键词 |
 | REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/che-lai-le.conf:20` | `source-only-or-compiled` | `^https?://cdn\.\w{3}\.chelaileapp\.cn/(api/)?adpub - reject` | 命中敏感链路关键词 |
+| REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/cleaner.conf:15` | `final-exact` | `DOMAIN-WILDCARD,*-ad-sign.byteimg.com,REJECT` | 命中敏感链路关键词 |
+| REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/cleaner.conf:57` | `final-exact` | `DOMAIN-SUFFIX,outbrainimg.com,REJECT` | 命中敏感链路关键词 |
+| REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/cleaner.conf:99` | `source-only-or-compiled` | `^https?:\/\/static-tw\.baozimh\.com\/bzmhapp-data\/pics\/install_app_bar_baozimhappx\.jpg$ - reject` | 命中敏感链路关键词 |
 | REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/clicli.conf:9` | `source-only-or-compiled` | `^https?://js-ad\.ayximgs\.com\.ad-universe-cdn\.hzhcbkj\.cn/xgapp\.php/v2/top_notice - reject` | 命中敏感链路关键词 |
 | REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/dao-meng-kong-jian.conf:9` | `source-only-or-compiled` | `^https?://appdmkj\.5idream\.net/appPic/homepage - reject-dict` | 命中敏感链路关键词 |
 | REJECT | medium | 图片 / 静态 CDN | `Rewrite/Sources/Apps/di-duan-ying-shi.conf:10` | `source-only-or-compiled` | `^https?://img\.ddrk\.me/cover\.png - reject-img` | 命中敏感链路关键词 |
@@ -1154,6 +1160,39 @@
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/chuzhan.conf:11` | `source-only-or-compiled` | `^https://app\.huashi6\.com/app/index/follow/all_random/list$ - reject-dict` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/chuzhan.conf:12` | `source-only-or-compiled` | `^https://app\.huashi6\.com/app/index/csyxh/icon$ - reject-dict` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/ci-wei-mao-yue-du.conf:9` | `source-only-or-compiled` | `^https?://app\.hbooker\.com/setting/get_startpage_url_list - reject` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/cleaner.conf:13` | `final-exact` | `DOMAIN-WILDCARD,*-misc-l*.fqnovel.com,REJECT` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/cleaner.conf:19` | `final-exact` | `DOMAIN-SUFFIX,v11-cold1.douyinvod.com,REJECT` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/cleaner.conf:23` | `final-exact` | `DOMAIN-SUFFIX,domop.com,REJECT` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/cleaner.conf:36` | `final-exact` | `DOMAIN-SUFFIX,shujupie.com,REJECT` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/cleaner.conf:40` | `final-exact` | `DOMAIN,yumao.puata.info,REJECT` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/cleaner.conf:56` | `final-exact` | `DOMAIN-SUFFIX,outbrain.com,REJECT` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/cleaner.conf:60` | `final-exact` | `DOMAIN-SUFFIX,pubmatic.com,REJECT` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/cleaner.conf:61` | `final-exact` | `DOMAIN-SUFFIX,openx.net,REJECT` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/cleaner.conf:62` | `final-exact` | `DOMAIN-SUFFIX,bidswitch.net,REJECT` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/cleaner.conf:63` | `final-exact` | `DOMAIN-SUFFIX,casalemedia.com,REJECT` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/cleaner.conf:65` | `final-exact` | `DOMAIN-SUFFIX,media.net,REJECT` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/cleaner.conf:67` | `final-exact` | `DOMAIN-SUFFIX,seedtag.com,REJECT` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/cleaner.conf:68` | `final-exact` | `DOMAIN-SUFFIX,tremorhub.com,REJECT` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/cleaner.conf:70` | `final-exact` | `DOMAIN-SUFFIX,nexx360.io,REJECT` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/cleaner.conf:71` | `final-exact` | `DOMAIN-SUFFIX,servenobid.com,REJECT` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/cleaner.conf:73` | `final-exact` | `DOMAIN-SUFFIX,kueezrtb.com,REJECT` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/cleaner.conf:76` | `final-exact` | `DOMAIN-SUFFIX,omni-dex.io,REJECT` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/cleaner.conf:77` | `final-exact` | `DOMAIN-SUFFIX,4dex.io,REJECT` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/cleaner.conf:78` | `final-exact` | `DOMAIN-SUFFIX,rfihub.com,REJECT` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/cleaner.conf:79` | `final-exact` | `DOMAIN-SUFFIX,rfihub.net,REJECT` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/cleaner.conf:81` | `final-exact` | `DOMAIN-SUFFIX,scorecardresearch.com,REJECT` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/cleaner.conf:82` | `final-exact` | `DOMAIN-SUFFIX,eyeota.net,REJECT` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/cleaner.conf:83` | `final-exact` | `DOMAIN-SUFFIX,demdex.net,REJECT` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/cleaner.conf:84` | `final-exact` | `DOMAIN-SUFFIX,imrworldwide.com,REJECT` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/cleaner.conf:86` | `final-exact` | `DOMAIN-SUFFIX,everesttech.net,REJECT` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/cleaner.conf:87` | `final-exact` | `DOMAIN-SUFFIX,rezync.com,REJECT` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/cleaner.conf:89` | `final-exact` | `DOMAIN-SUFFIX,holmesmind.com,REJECT` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/cleaner.conf:90` | `final-exact` | `DOMAIN-SUFFIX,rbstsystems.live,REJECT` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/cleaner.conf:91` | `final-exact` | `DOMAIN-SUFFIX,rtmark.net,REJECT` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/cleaner.conf:92` | `final-exact` | `DOMAIN-SUFFIX,sootoarathus.net,REJECT` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/cleaner.conf:93` | `final-exact` | `DOMAIN-SUFFIX,chagnougoalry.net,REJECT` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/cleaner.conf:94` | `final-exact` | `DOMAIN-SUFFIX,brilliantchap.com,REJECT` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/cleaner.conf:95` | `final-exact` | `DOMAIN-SUFFIX,aqle3.com,REJECT` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/cnn.conf:10` | `final-exact` | `DOMAIN-SUFFIX,gdyn.cnn.com,REJECT` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/cnn.conf:11` | `final-exact` | `DOMAIN-SUFFIX,metrics.cnn.com,REJECT` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rewrite/Sources/Apps/cnn.conf:12` | `final-exact` | `DOMAIN-SUFFIX,cnn.dyn.cnn.com,REJECT` | 非明确广告关键词，需人工复核 |
@@ -2720,7 +2759,7 @@
 | REJECT | medium | 未分类 REJECT | `Rules/aggressive-ads.list:117` | `source-only-or-compiled` | `DOMAIN-SUFFIX,chartbeat.com,REJECT` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rules/aggressive-ads.list:118` | `source-only-or-compiled` | `DOMAIN-SUFFIX,quantserve.com,REJECT` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rules/aggressive-ads.list:119` | `source-only-or-compiled` | `DOMAIN-SUFFIX,taboola.com,REJECT` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rules/aggressive-ads.list:120` | `source-only-or-compiled` | `DOMAIN-SUFFIX,outbrain.com,REJECT` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rules/aggressive-ads.list:120` | `final-exact` | `DOMAIN-SUFFIX,outbrain.com,REJECT` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rules/aggressive-ads.list:121` | `source-only-or-compiled` | `DOMAIN-SUFFIX,criteo.com,REJECT` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rules/aggressive-ads.list:122` | `source-only-or-compiled` | `DOMAIN-SUFFIX,criteo.net,REJECT` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rules/aggressive-ads.list:126` | `source-only-or-compiled` | `DOMAIN-SUFFIX,branch.io,REJECT` | 非明确广告关键词，需人工复核 |
@@ -2751,10 +2790,10 @@
 | REJECT | medium | 未分类 REJECT | `Rules/aggressive-ads.list:64` | `source-only-or-compiled` | `DOMAIN-SUFFIX,irs01.com,REJECT` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rules/aggressive-ads.list:65` | `source-only-or-compiled` | `DOMAIN-SUFFIX,miaozhen.com,REJECT` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rules/aggressive-ads.list:66` | `final-exact` | `DOMAIN-SUFFIX,mob.com,REJECT` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rules/aggressive-ads.list:68` | `source-only-or-compiled` | `DOMAIN-SUFFIX,openx.net,REJECT` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rules/aggressive-ads.list:68` | `final-exact` | `DOMAIN-SUFFIX,openx.net,REJECT` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rules/aggressive-ads.list:69` | `final-exact` | `DOMAIN-SUFFIX,pangle.io,REJECT` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rules/aggressive-ads.list:70` | `source-only-or-compiled` | `DOMAIN-SUFFIX,pangolin-sdk-toutiao.com,REJECT` | 非明确广告关键词，需人工复核 |
-| REJECT | medium | 未分类 REJECT | `Rules/aggressive-ads.list:71` | `source-only-or-compiled` | `DOMAIN-SUFFIX,scorecardresearch.com,REJECT` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 未分类 REJECT | `Rules/aggressive-ads.list:71` | `final-exact` | `DOMAIN-SUFFIX,scorecardresearch.com,REJECT` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rules/aggressive-ads.list:72` | `source-only-or-compiled` | `DOMAIN-SUFFIX,sigmob.cn,REJECT` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rules/aggressive-ads.list:73` | `source-only-or-compiled` | `DOMAIN-SUFFIX,sigmob.com,REJECT` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rules/aggressive-ads.list:74` | `source-only-or-compiled` | `DOMAIN-SUFFIX,talkingdata.com,REJECT` | 非明确广告关键词，需人工复核 |
@@ -2845,6 +2884,8 @@
 | REJECT | medium | 未分类 REJECT | `Rules/youtube-direct.list:11` | `final-exact` | `DOMAIN-SUFFIX,googlesyndication.com,REJECT` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rules/youtube-direct.list:12` | `final-exact` | `DOMAIN-SUFFIX,googletagservices.com,REJECT` | 非明确广告关键词，需人工复核 |
 | REJECT | medium | 未分类 REJECT | `Rules/youtube-direct.list:9` | `final-exact` | `DOMAIN-SUFFIX,doubleclick.net,REJECT` | 非明确广告关键词，需人工复核 |
+| REJECT | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/cleaner.conf:16` | `final-exact` | `DOMAIN-WILDCARD,*-iosreadingvideo.qznovelvod.com,REJECT` | 命中敏感链路关键词 |
+| REJECT | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/cleaner.conf:18` | `final-exact` | `DOMAIN-SUFFIX,v11-reading-video.qznovelvod.com,REJECT` | 命中敏感链路关键词 |
 | REJECT | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/fan-qie-novel.conf:34` | `source-only-or-compiled` | `^https?://.+\.snssdk\.com/video/play/1/toutiao/.+/mp4 - reject` | 命中敏感链路关键词 |
 | REJECT | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/i-qi-yi-video.conf:18` | `final-exact` | `DOMAIN,access.if.iqiyi.com,REJECT` | 命中敏感链路关键词 |
 | REJECT | medium | 视频 / 音乐播放链路 | `Rewrite/Sources/Apps/i-qi-yi-video.conf:21` | `source-only-or-compiled` | `^https?://iface2\.iqiyi\.com/control/3\.0/init_proxy\? - reject-dict` | 命中敏感链路关键词 |

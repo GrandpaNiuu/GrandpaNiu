@@ -149,11 +149,13 @@ payload:
   - DOMAIN,live-monitor-broker.sankuai.com
   - DOMAIN,livewebbs2.msstatic.com
   - DOMAIN,livewebbs2pcdn.msstatic.com
+  - DOMAIN,loadstart.logg.aerogx.com
   - DOMAIN,log.ycapp.yiche.com
   - DOMAIN,log3-applog.fqnovel.com
   - DOMAIN,log5-applog.fqnovel.com
   - DOMAIN,logs.chelaile.net.cn
   - DOMAIN,lx0.meituan.com
+  - DOMAIN,m-stat.m.shopee.tw
   - DOMAIN,m.atm.youku.com
   - DOMAIN,mc.atm.youku.com
   - DOMAIN,mc.tencentmusic.com
@@ -197,6 +199,7 @@ payload:
   - DOMAIN,rttrack.ddxq.mobi
   - DOMAIN,s3plus.meituan.net
   - DOMAIN,saad.ms.zhangyue.net
+  - DOMAIN,sdk-open-ad.talk-plus.com
   - DOMAIN,sdk.ad.sfys365.com
   - DOMAIN,sdk.e.qq.com
   - DOMAIN,sdkconfig.ad.xiaomi.com
@@ -247,6 +250,7 @@ payload:
   - DOMAIN,ymg-api.terabox.com
   - DOMAIN,youku-crm-product.youku.com
   - DOMAIN,ysad.yy.com
+  - DOMAIN,yumao.puata.info
   - DOMAIN,zjres-ad.kajicam.com
   - DOMAIN,zlink.ugsdk.cn
   - DOMAIN,zlsdk.1rtb.net
@@ -278,6 +282,7 @@ payload:
   - DOMAIN-SUFFIX,1.hao123.com
   - DOMAIN-SUFFIX,1.letvlive.com
   - DOMAIN-SUFFIX,2.letvlive.com
+  - DOMAIN-SUFFIX,4dex.io
   - DOMAIN-SUFFIX,58.xgo.com.cn
   - DOMAIN-SUFFIX,58mingri.cn
   - DOMAIN-SUFFIX,58mingtian.cn
@@ -288,6 +293,7 @@ payload:
   - DOMAIN-SUFFIX,acsystem.wasu.cn
   - DOMAIN-SUFFIX,action.logger.baofeng.com
   - DOMAIN-SUFFIX,active.baofeng.com
+  - DOMAIN-SUFFIX,ad-dr.com
   - DOMAIN-SUFFIX,ad.17173.com
   - DOMAIN-SUFFIX,ad.365rili.com
   - DOMAIN-SUFFIX,ad.3839.com
@@ -309,6 +315,7 @@ payload:
   - DOMAIN-SUFFIX,adcreative.naver.com
   - DOMAIN-SUFFIX,addata.ku6.com
   - DOMAIN-SUFFIX,adeng.hpplay.cn
+  - DOMAIN-SUFFIX,adform.net
   - DOMAIN-SUFFIX,adimages.go.com
   - DOMAIN-SUFFIX,adimg3.search.naver.net
   - DOMAIN-SUFFIX,adinfo.aol.com
@@ -319,7 +326,9 @@ payload:
   - DOMAIN-SUFFIX,adm.leju.com
   - DOMAIN-SUFFIX,admobile.top
   - DOMAIN-SUFFIX,admx.baixing.com
+  - DOMAIN-SUFFIX,adnx.com
   - DOMAIN-SUFFIX,adrs.sdo.com
+  - DOMAIN-SUFFIX,adrubi.com
   - DOMAIN-SUFFIX,ads-twitter.com
   - DOMAIN-SUFFIX,ads.linkedin.com
   - DOMAIN-SUFFIX,ads.service.kugou.com
@@ -332,6 +341,7 @@ payload:
   - DOMAIN-SUFFIX,adspecs.yahoo.com
   - DOMAIN-SUFFIX,adss.yahoo.com
   - DOMAIN-SUFFIX,adsystem.wasu.tv
+  - DOMAIN-SUFFIX,adtarget.biz
   - DOMAIN-SUFFIX,advertising.yahoo.com
   - DOMAIN-SUFFIX,adwasu.tv
   - DOMAIN-SUFFIX,afp.m1905.com
@@ -358,6 +368,7 @@ payload:
   - DOMAIN-SUFFIX,applvn.com
   - DOMAIN-SUFFIX,apps.outfit7.com
   - DOMAIN-SUFFIX,apps2.outfit7.com
+  - DOMAIN-SUFFIX,aqle3.com
   - DOMAIN-SUFFIX,ard.yahoo.co.jp
   - DOMAIN-SUFFIX,ark.letv.com
   - DOMAIN-SUFFIX,as.aplus.pptv.com
@@ -371,18 +382,22 @@ payload:
   - DOMAIN-SUFFIX,bd-s.baixing.net
   - DOMAIN-SUFFIX,beap-bc.yahoo.com
   - DOMAIN-SUFFIX,beap.adss.yahoo.com
+  - DOMAIN-SUFFIX,bidswitch.net
   - DOMAIN-SUFFIX,biz.weibo.com
   - DOMAIN-SUFFIX,brandshow.58.com
   - DOMAIN-SUFFIX,breeze.olclient.baofeng.com
+  - DOMAIN-SUFFIX,brilliantchap.com
   - DOMAIN-SUFFIX,byteorge.com
   - DOMAIN-SUFFIX,c.bing.com
   - DOMAIN-SUFFIX,c.bxb.oupeng.com
   - DOMAIN-SUFFIX,c0.ifengimg.com
   - DOMAIN-SUFFIX,c1.ifengimg.com
+  - DOMAIN-SUFFIX,casalemedia.com
   - DOMAIN-SUFFIX,cdn-gcs.outfit7.com
   - DOMAIN-SUFFIX,cdn-rtb.sape.ru
   - DOMAIN-SUFFIX,cdn.komentary.aol.com
   - DOMAIN-SUFFIX,cdn.outfit7.com
+  - DOMAIN-SUFFIX,chagnougoalry.net
   - DOMAIN-SUFFIX,channel.fanxing.kugou.com
   - DOMAIN-SUFFIX,ck.houyi.baofeng.net
   - DOMAIN-SUFFIX,click1n.soufun.com
@@ -402,6 +417,7 @@ payload:
   - DOMAIN-SUFFIX,conf.funshion.com
   - DOMAIN-SUFFIX,config.baofeng.net
   - DOMAIN-SUFFIX,coop.pop.baofeng.com
+  - DOMAIN-SUFFIX,cootlogix.com
   - DOMAIN-SUFFIX,corner.houyi.baofeng.net
   - DOMAIN-SUFFIX,counter.csdn.net
   - DOMAIN-SUFFIX,counter.m1905.com
@@ -421,12 +437,14 @@ payload:
   - DOMAIN-SUFFIX,default.ixigua.com
   - DOMAIN-SUFFIX,delivery-pc.wasu.cn
   - DOMAIN-SUFFIX,delivery.wasu.cn
+  - DOMAIN-SUFFIX,demdex.net
   - DOMAIN-SUFFIX,dispenser-rtb.sape.ru
   - DOMAIN-SUFFIX,djs.baomihua.com
   - DOMAIN-SUFFIX,dl.2345.com
   - DOMAIN-SUFFIX,dmpclick.deliver.ifeng.com
   - DOMAIN-SUFFIX,dol.deliver.ifeng.com
   - DOMAIN-SUFFIX,dolphin.deliver.ifeng.com
+  - DOMAIN-SUFFIX,domop.com
   - DOMAIN-SUFFIX,doubleplay-conf-yql.media.yahoo.com
   - DOMAIN-SUFFIX,download.2345.com
   - DOMAIN-SUFFIX,download.mackeeper.com
@@ -440,7 +458,9 @@ payload:
   - DOMAIN-SUFFIX,event.mackeeper.com
   - DOMAIN-SUFFIX,eventlog.hd.baofeng.com
   - DOMAIN-SUFFIX,events-api.outfit7.net
+  - DOMAIN-SUFFIX,everesttech.net
   - DOMAIN-SUFFIX,exp.3g.ifeng.com
+  - DOMAIN-SUFFIX,eyeota.net
   - DOMAIN-SUFFIX,ezine.oupeng.com
   - DOMAIN-SUFFIX,facebookma.cn
   - DOMAIN-SUFFIX,fan.twitch.tv
@@ -474,6 +494,7 @@ payload:
   - DOMAIN-SUFFIX,hit.webcentre.lycos.co.uk
   - DOMAIN-SUFFIX,hoisin.coocaa.com
   - DOMAIN-SUFFIX,hoisin.coocaatv.com
+  - DOMAIN-SUFFIX,holmesmind.com
   - DOMAIN-SUFFIX,houtai.2345.com
   - DOMAIN-SUFFIX,houyi.baofeng.net
   - DOMAIN-SUFFIX,houyi.logger.baofeng.com
@@ -489,6 +510,7 @@ payload:
   - DOMAIN-SUFFIX,img1.18183.com
   - DOMAIN-SUFFIX,imgad.thepaper.cn
   - DOMAIN-SUFFIX,imp.xgo.com.cn
+  - DOMAIN-SUFFIX,imrworldwide.com
   - DOMAIN-SUFFIX,install.kugou.com
   - DOMAIN-SUFFIX,install.sidesearch.lycos.com
   - DOMAIN-SUFFIX,install2.kugou.com
@@ -508,7 +530,9 @@ payload:
   - DOMAIN-SUFFIX,kgmobilestat.kugou.com
   - DOMAIN-SUFFIX,kgmobilestatbak.kugou.com
   - DOMAIN-SUFFIX,kuaizip.com
+  - DOMAIN-SUFFIX,kueezrtb.com
   - DOMAIN-SUFFIX,l.qq.com
+  - DOMAIN-SUFFIX,liadm.com
   - DOMAIN-SUFFIX,listlog.baofeng.net
   - DOMAIN-SUFFIX,loading.baofeng5.baofeng.net
   - DOMAIN-SUFFIX,locdrop.query.yahoo.com
@@ -527,6 +551,7 @@ payload:
   - DOMAIN-SUFFIX,marketingsolutions.yahoo.com
   - DOMAIN-SUFFIX,mc.hujiang.com
   - DOMAIN-SUFFIX,medal.blog.csdn.net
+  - DOMAIN-SUFFIX,media.net
   - DOMAIN-SUFFIX,metrics.cnn.com
   - DOMAIN-SUFFIX,mfp.deliver.ifeng.com
   - DOMAIN-SUFFIX,mid.houyi.baofeng.net
@@ -541,6 +566,7 @@ payload:
   - DOMAIN-SUFFIX,mo.kugou.com
   - DOMAIN-SUFFIX,mob.com
   - DOMAIN-SUFFIX,mobilelog.kugou.com
+  - DOMAIN-SUFFIX,monetixads.com
   - DOMAIN-SUFFIX,msg.m.letv.com
   - DOMAIN-SUFFIX,msg.mobile.kugou.com
   - DOMAIN-SUFFIX,mvads.kugou.com
@@ -550,14 +576,19 @@ payload:
   - DOMAIN-SUFFIX,nclog.pad.baofeng.net
   - DOMAIN-SUFFIX,newrelic.com
   - DOMAIN-SUFFIX,news.58.com
+  - DOMAIN-SUFFIX,nexx360.io
   - DOMAIN-SUFFIX,ngads.go.com
   - DOMAIN-SUFFIX,notify.oupeng.com
   - DOMAIN-SUFFIX,novelapp.ixigua.com
   - DOMAIN-SUFFIX,oascentral.abclocal.go.com
   - DOMAIN-SUFFIX,oascentral.lycos.com
+  - DOMAIN-SUFFIX,omni-dex.io
   - DOMAIN-SUFFIX,onepush.query.yahoo.com
   - DOMAIN-SUFFIX,onlinetips.baofeng5.baofeng.net
+  - DOMAIN-SUFFIX,openx.net
   - DOMAIN-SUFFIX,oth.eve.mdt.qq.com
+  - DOMAIN-SUFFIX,outbrain.com
+  - DOMAIN-SUFFIX,outbrainimg.com
   - DOMAIN-SUFFIX,p.kugou.com
   - DOMAIN-SUFFIX,p.twitter.com
   - DOMAIN-SUFFIX,p2pmid.baofeng.com
@@ -573,6 +604,7 @@ payload:
   - DOMAIN-SUFFIX,pro.letv.com
   - DOMAIN-SUFFIX,pub.funshion.com
   - DOMAIN-SUFFIX,pub.mop.com
+  - DOMAIN-SUFFIX,pubmatic.com
   - DOMAIN-SUFFIX,push-service-ios.sginput.qq.com
   - DOMAIN-SUFFIX,push.mobile.kugou.com
   - DOMAIN-SUFFIX,pvdata.ku6.com
@@ -580,21 +612,31 @@ payload:
   - DOMAIN-SUFFIX,pvlog.moviebox.baofeng.net
   - DOMAIN-SUFFIX,r.bxb.oupeng.com
   - DOMAIN-SUFFIX,ratings.lycos.com
+  - DOMAIN-SUFFIX,rbstsystems.live
   - DOMAIN-SUFFIX,rd.ane.yahoo.co.jp
   - DOMAIN-SUFFIX,rec.moviebox.baofeng.net
   - DOMAIN-SUFFIX,resource.baomihua.com
+  - DOMAIN-SUFFIX,rezync.com
+  - DOMAIN-SUFFIX,rfihub.com
+  - DOMAIN-SUFFIX,rfihub.net
   - DOMAIN-SUFFIX,rp.hpplay.cn
   - DOMAIN-SUFFIX,rt.funshion.net
+  - DOMAIN-SUFFIX,rtmark.net
   - DOMAIN-SUFFIX,rtmonitor.kugou.com
   - DOMAIN-SUFFIX,s.17173cdn.com
   - DOMAIN-SUFFIX,sape.ru
   - DOMAIN-SUFFIX,sc.58mingtian.cn
   - DOMAIN-SUFFIX,schprompt.dangdang.com
   - DOMAIN-SUFFIX,sclog.moviebox.baofeng.com
+  - DOMAIN-SUFFIX,scorecardresearch.com
   - DOMAIN-SUFFIX,scribe.twitter.com
   - DOMAIN-SUFFIX,script-bd.baixing.net
   - DOMAIN-SUFFIX,sdn.kugou.com
+  - DOMAIN-SUFFIX,seedtag.com
+  - DOMAIN-SUFFIX,servenobid.com
+  - DOMAIN-SUFFIX,shujupie.com
   - DOMAIN-SUFFIX,song.fanxing.kugou.com
+  - DOMAIN-SUFFIX,sootoarathus.net
   - DOMAIN-SUFFIX,spade.twitch.tv
   - DOMAIN-SUFFIX,src.leju.com
   - DOMAIN-SUFFIX,ssp-rtb.sape.ru
@@ -610,6 +652,7 @@ payload:
   - DOMAIN-SUFFIX,static.ku6.com
   - DOMAIN-SUFFIX,staticadm.leju.com
   - DOMAIN-SUFFIX,staticxx.facebook.com
+  - DOMAIN-SUFFIX,statisticslinks.com
   - DOMAIN-SUFFIX,storm.logger.baofeng.com
   - DOMAIN-SUFFIX,syndication-o.twitter.com
   - DOMAIN-SUFFIX,syndication.twitter.com
@@ -627,6 +670,7 @@ payload:
   - DOMAIN-SUFFIX,tracklog.58.com
   - DOMAIN-SUFFIX,tralog.ganji.com
   - DOMAIN-SUFFIX,tree.logger.baofeng.com
+  - DOMAIN-SUFFIX,tremorhub.com
   - DOMAIN-SUFFIX,tt.biquge.la
   - DOMAIN-SUFFIX,tt123.eastday.com
   - DOMAIN-SUFFIX,tt321.eastday.com
@@ -639,6 +683,9 @@ payload:
   - DOMAIN-SUFFIX,urls.api.twitter.com
   - DOMAIN-SUFFIX,us.adserver.yahoo.com
   - DOMAIN-SUFFIX,v.smtcdns.com
+  - DOMAIN-SUFFIX,v11-cold1.douyinvod.com
+  - DOMAIN-SUFFIX,v11-reading-video.qznovelvod.com
+  - DOMAIN-SUFFIX,vartrack.com
   - DOMAIN-SUFFIX,vas.funshion.com
   - DOMAIN-SUFFIX,vda.17173.com
   - DOMAIN-SUFFIX,verdict.abc.go.com

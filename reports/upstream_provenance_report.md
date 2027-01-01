@@ -1,9 +1,9 @@
 # 上游来源、许可证与可信分层报告
 
-- 生成时间：2027-01-01 11:17:11 +0800
-- App 同步记录：396
+- 生成时间：2027-01-01 11:48:56 +0800
+- App 同步记录：397
 - 远程规则 / 参考模块记录：39
-- 未记录 license 的来源：435
+- 未记录 license 的来源：436
 
 ## 分层定义
 
@@ -16,7 +16,7 @@
 
 | 范围 | trusted | observe | reference_only | blocked |
 |---|---:|---:|---:|---:|
-| App modules | 0 | 388 | 8 | 0 |
+| App modules | 0 | 389 | 8 | 0 |
 | Remote sources | 2 | 12 | 25 | 0 |
 
 ## 上游项目分布
@@ -30,6 +30,7 @@
 | app2smile/rules | 2 | qqnews, vgtime |
 | NobyDa/Script | 1 | bahamut-anime |
 | kokoryh/Sparkle | 1 | bilibili |
+| LOWERTOP/Shadowrocket-First | 1 | cleaner |
 | Maasea/sgmodule | 1 | youtube |
 
 ## App 模块来源台账
@@ -115,6 +116,7 @@
 | china-unicom | China Unicom | observe | high | True | True | True | QingRex/LoonKissSurge | 未记录 | unchanged | Rewrite/Sources/Apps/china-unicom.conf | QingRex/LoonKissSurge raw |
 | chuzhan | 触站 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/chuzhan.conf | https://kelee.one/Tool/Loon/Lpx/Chuzhan_remove_ads.lpx |
 | ci-wei-mao-yue-du | 刺猬猫阅读 | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/ci-wei-mao-yue-du.conf | fmz200/wool_scripts raw |
+| cleaner | Cleaner（红果/包子/小蚁/德施曼） | observe | medium | True | True | False | LOWERTOP/Shadowrocket-First | 未记录 | updated | Rewrite/Sources/Apps/cleaner.conf | LOWERTOP/Shadowrocket-First raw |
 | clicli | clicli | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/clicli.conf | fmz200/wool_scripts raw |
 | cnn | CNN | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/cnn.conf | fmz200/wool_scripts raw |
 | cool-apk | 酷安 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/cool-apk.conf | https://kelee.one/Tool/Loon/Lpx/CoolApk_remove_ads.lpx |

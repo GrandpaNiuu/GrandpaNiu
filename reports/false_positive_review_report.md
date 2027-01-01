@@ -1,11 +1,11 @@
 # 误伤复核队列报告
 
-- 生成时间：2027-01-01 11:17:16 +0800
-- 风险台账条目：2985
+- 生成时间：2027-01-01 11:49:00 +0800
+- 风险台账条目：3026
 - high：73
-- medium：2912
-- MITM：164
-- REJECT：2821
+- medium：2953
+- MITM：167
+- REJECT：2859
 - 保护链路台账：存在
 
 ## 复核原则
@@ -19,11 +19,11 @@
 
 | category | count |
 | --- | --- |
-| 未分类 REJECT | 1897 |
-| 图片 / 静态 CDN | 522 |
+| 未分类 REJECT | 1930 |
+| 图片 / 静态 CDN | 526 |
 | 国内 App 核心 API | 219 |
-| 视频 / 音乐播放链路 | 164 |
-| 通配 MITM | 42 |
+| 视频 / 音乐播放链路 | 166 |
+| 通配 MITM | 44 |
 | 登录 / 账号 / 鉴权 | 38 |
 | 图片 / 静态 CDN / 国内 App 核心 API | 29 |
 | 银行 / 支付 / 钱包 | 22 |
@@ -171,6 +171,7 @@
 | MITM | medium | 图片 / 静态 CDN | Rewrite/Sources/Apps/baby-tree-parenting.conf:16 | final-exact | aimg.babytreeimg.com | 命中敏感链路关键词 |
 | MITM | medium | 图片 / 静态 CDN | Rewrite/Sources/Apps/caiyun-weather.conf:22 | final-exact | cdn-w.caiyunapp.com | 命中敏感链路关键词 |
 | MITM | medium | 图片 / 静态 CDN | Rewrite/Sources/Apps/che-lai-le.conf:23 | final-exact | pic1.chelaile.net.cn | 命中敏感链路关键词 |
+| MITM | medium | 图片 / 静态 CDN | Rewrite/Sources/Apps/cleaner.conf:109 | final-exact | static-tw.baozimh.com | 命中敏感链路关键词 |
 | MITM | medium | 图片 / 静态 CDN | Rewrite/Sources/Apps/clicli.conf:12 | final-exact | js-ad.ayximgs.com | 命中敏感链路关键词 |
 | MITM | medium | 图片 / 静态 CDN | Rewrite/Sources/Apps/di-duan-ying-shi.conf:15 | final-exact | img.ddrk.me | 命中敏感链路关键词 |
 | MITM | medium | 图片 / 静态 CDN | Rewrite/Sources/Apps/dian-shi-jia.conf:13 | final-exact | cdn.dianshihome.com | 命中敏感链路关键词 |
@@ -245,8 +246,7 @@
 | MITM | medium | 通配 MITM | Rewrite/Sources/Apps/caixin-media.conf:33 | final-exact | e*.caixin.com | 包含通配 MITM 范围 |
 | MITM | medium | 通配 MITM | Rewrite/Sources/Apps/caixin-media.conf:33 | final-exact | g*.caixin.com | 包含通配 MITM 范围 |
 | MITM | medium | 通配 MITM | Rewrite/Sources/Apps/caixin-media.conf:33 | final-exact | m*.caixin.com | 包含通配 MITM 范围 |
-| MITM | medium | 通配 MITM | Rewrite/Sources/Apps/didi.conf:48 | final-exact | 113.46.225.* | 包含通配 MITM 范围 |
-| MITM | medium | 通配 MITM | Rewrite/Sources/Apps/didi.conf:48 | final-exact | 116.85.* | 包含通配 MITM 范围 |
+| MITM | medium | 通配 MITM | Rewrite/Sources/Apps/cleaner.conf:109 | final-exact | *.baozimhcn.com | 包含通配 MITM 范围 |
 
 ## 建议处理流程
 

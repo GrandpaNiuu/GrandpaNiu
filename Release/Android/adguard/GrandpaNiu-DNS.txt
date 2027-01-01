@@ -236,6 +236,7 @@
 ||live-monitor-broker.sankuai.com^
 ||livewebbs2.msstatic.com^
 ||livewebbs2pcdn.msstatic.com^
+||loadstart.logg.aerogx.com^
 ||log.17gwx.com^
 ||log.snssdk.com^
 ||log.ycapp.yiche.com^
@@ -243,6 +244,7 @@
 ||log5-applog.fqnovel.com^
 ||logs.chelaile.net.cn^
 ||lx0.meituan.com^
+||m-stat.m.shopee.tw^
 ||m.atm.youku.com^
 ||mall-dsp2.qinlinkeji.com^
 ||mallapi2.qinlinkeji.com^
@@ -309,6 +311,7 @@
 ||sax.sina.com.cn^
 ||saxn.sina.com.cn^
 ||saxs.sina.com.cn^
+||sdk-open-ad.talk-plus.com^
 ||sdk.ad.sfys365.com^
 ||sdk.e.qq.com^
 ||sdkconfig.ad.xiaomi.com^
@@ -378,6 +381,7 @@
 ||ymg-api.terabox.com^
 ||youku-crm-product.youku.com^
 ||ysad.yy.com^
+||yumao.puata.info^
 ||zjres-ad.kajicam.com^
 ||zlink.ugsdk.cn^
 ||zlsdk.1rtb.net^
@@ -431,6 +435,7 @@
 ||1.hao123.com^
 ||1.letvlive.com^
 ||2.letvlive.com^
+||4dex.io^
 ||58.xgo.com.cn^
 ||58mingri.cn^
 ||58mingtian.cn^
@@ -441,6 +446,7 @@
 ||acsystem.wasu.cn^
 ||action.logger.baofeng.com^
 ||active.baofeng.com^
+||ad-dr.com^
 ||ad.10010.com^
 ||ad.17173.com^
 ||ad.365rili.com^
@@ -467,6 +473,7 @@
 ||adcreative.naver.com^
 ||addata.ku6.com^
 ||adfilter.imtt.qq.com^
+||adform.net^
 ||adimages.go.com^
 ||adimg3.search.naver.net^
 ||adinfo.aol.com^
@@ -479,10 +486,12 @@
 ||admaster.com.cn^
 ||admobile.top^
 ||admx.baixing.com^
+||adnx.com^
 ||adnxs.com^
 ||adping.qq.com^
 ||adpm.app.qq.com^
 ||adrs.sdo.com^
+||adrubi.com^
 ||ads-twitter.com^
 ||ads.linkedin.com^
 ||ads.sohu.com^
@@ -514,6 +523,7 @@
 ||adstextview.qq.com^
 ||adsview.qq.com^
 ||adsystem.wasu.tv^
+||adtarget.biz^
 ||adukwai.com^
 ||advertising.yahoo.com^
 ||adview.cn^
@@ -549,6 +559,7 @@
 ||apps.outfit7.com^
 ||apps2.outfit7.com^
 ||appsflyer.com^
+||aqle3.com^
 ||ard.yahoo.co.jp^
 ||ark.letv.com^
 ||as.aplus.pptv.com^
@@ -561,9 +572,11 @@
 ||bd-s.baixing.net^
 ||beap-bc.yahoo.com^
 ||beap.adss.yahoo.com^
+||bidswitch.net^
 ||biz.weibo.com^
 ||brandshow.58.com^
 ||breeze.olclient.baofeng.com^
+||brilliantchap.com^
 ||bugly.qq.com^
 ||byteorge.com^
 ||c.bing.com^
@@ -571,10 +584,12 @@
 ||c.gdt.qq.com^
 ||c0.ifengimg.com^
 ||c1.ifengimg.com^
+||casalemedia.com^
 ||cdn-gcs.outfit7.com^
 ||cdn-rtb.sape.ru^
 ||cdn.komentary.aol.com^
 ||cdn.outfit7.com^
+||chagnougoalry.net^
 ||channel.fanxing.kugou.com^
 ||ck.houyi.baofeng.net^
 ||click1n.soufun.com^
@@ -595,6 +610,7 @@
 ||conf.funshion.com^
 ||config.baofeng.net^
 ||coop.pop.baofeng.com^
+||cootlogix.com^
 ||corner.houyi.baofeng.net^
 ||counter.csdn.net^
 ||counter.m1905.com^
@@ -614,6 +630,7 @@
 ||default.ixigua.com^
 ||delivery-pc.wasu.cn^
 ||delivery.wasu.cn^
+||demdex.net^
 ||dispenser-rtb.sape.ru^
 ||djs.baomihua.com^
 ||dl.2345.com^
@@ -621,6 +638,7 @@
 ||dol.deliver.ifeng.com^
 ||dolphin.deliver.ifeng.com^
 ||domob.cn^
+||domop.com^
 ||doubleclick-cn.net^
 ||doubleclick.net^
 ||doubleplay-conf-yql.media.yahoo.com^
@@ -636,7 +654,9 @@
 ||event.mackeeper.com^
 ||eventlog.hd.baofeng.com^
 ||events-api.outfit7.net^
+||everesttech.net^
 ||exp.3g.ifeng.com^
+||eyeota.net^
 ||ezine.oupeng.com^
 ||facebookma.cn^
 ||fan.twitch.tv^
@@ -674,6 +694,7 @@
 ||hit.webcentre.lycos.co.uk^
 ||hoisin.coocaa.com^
 ||hoisin.coocaatv.com^
+||holmesmind.com^
 ||houtai.2345.com^
 ||houyi.baofeng.net^
 ||houyi.logger.baofeng.com^
@@ -691,6 +712,7 @@
 ||img1.18183.com^
 ||imgad.thepaper.cn^
 ||imp.xgo.com.cn^
+||imrworldwide.com^
 ||inmobi.cn^
 ||install.kugou.com^
 ||install.sidesearch.lycos.com^
@@ -710,7 +732,9 @@
 ||jump.luna.58.com^
 ||jumpluna.58.com^
 ||kuaizip.com^
+||kueezrtb.com^
 ||l.qq.com^
+||liadm.com^
 ||listlog.baofeng.net^
 ||loading.baofeng5.baofeng.net^
 ||locdrop.query.yahoo.com^
@@ -734,6 +758,7 @@
 ||mc.hujiang.com^
 ||me.api.moji.com^
 ||medal.blog.csdn.net^
+||media.net^
 ||medproad.com^
 ||metrics.cnn.com^
 ||mfp.deliver.ifeng.com^
@@ -751,6 +776,7 @@
 ||mo.kugou.com^
 ||moatads.com^
 ||mob.com^
+||monetixads.com^
 ||msg.m.letv.com^
 ||msg.mobile.kugou.com^
 ||mvads.kugou.com^
@@ -760,15 +786,19 @@
 ||nclog.pad.baofeng.net^
 ||newrelic.com^
 ||news.58.com^
+||nexx360.io^
 ||ngads.go.com^
 ||notify.oupeng.com^
 ||novelapp.ixigua.com^
 ||oascentral.abclocal.go.com^
 ||oascentral.lycos.com^
+||omni-dex.io^
 ||onepush.query.yahoo.com^
 ||onlinetips.baofeng5.baofeng.net^
 ||openx.net^
 ||oth.eve.mdt.qq.com^
+||outbrain.com^
+||outbrainimg.com^
 ||p.kugou.com^
 ||p.twitter.com^
 ||p2pmid.baofeng.com^
@@ -786,6 +816,7 @@
 ||pro.letv.com^
 ||pub.funshion.com^
 ||pub.mop.com^
+||pubmatic.com^
 ||push-service-ios.sginput.qq.com^
 ||push.mobile.kugou.com^
 ||pvdata.ku6.com^
@@ -794,10 +825,15 @@
 ||quantserve.com^
 ||r.bxb.oupeng.com^
 ||ratings.lycos.com^
+||rbstsystems.live^
 ||rd.ane.yahoo.co.jp^
 ||rec.moviebox.baofeng.net^
 ||resource.baomihua.com^
+||rezync.com^
+||rfihub.com^
+||rfihub.net^
 ||rt.funshion.net^
+||rtmark.net^
 ||rtmonitor.kugou.com^
 ||s.17173cdn.com^
 ||sape.ru^
@@ -808,10 +844,14 @@
 ||scribe.twitter.com^
 ||script-bd.baixing.net^
 ||sdn.kugou.com^
+||seedtag.com^
+||servenobid.com^
+||shujupie.com^
 ||shuzilm.cn^
 ||sigmob.cn^
 ||sigmob.com^
 ||song.fanxing.kugou.com^
+||sootoarathus.net^
 ||spade.twitch.tv^
 ||spotifycdn.com^
 ||src.leju.com^
@@ -828,6 +868,7 @@
 ||static.ku6.com^
 ||staticadm.leju.com^
 ||staticxx.facebook.com^
+||statisticslinks.com^
 ||storm.logger.baofeng.com^
 ||syndication-o.twitter.com^
 ||syndication.twitter.com^
@@ -849,6 +890,7 @@
 ||tracker.yhd.com^
 ||tralog.ganji.com^
 ||tree.logger.baofeng.com^
+||tremorhub.com^
 ||tt.biquge.la^
 ||tt123.eastday.com^
 ||tt321.eastday.com^
@@ -865,7 +907,10 @@
 ||urls.api.twitter.com^
 ||us.adserver.yahoo.com^
 ||v.smtcdns.com^
+||v11-cold1.douyinvod.com^
+||v11-reading-video.qznovelvod.com^
 ||v1d.szbdyd.com^
+||vartrack.com^
 ||vas.funshion.com^
 ||vda.17173.com^
 ||verdict.abc.go.com^

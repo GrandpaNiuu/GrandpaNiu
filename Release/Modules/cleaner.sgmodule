@@ -1,0 +1,68 @@
+#!name=GrandpaNiu Cleaner（红果/包子/小蚁/德施曼） Source
+#!desc=Generated per-app module from GrandpaNiu app source or fusion output
+#!update-url=https://grandpaniuu.github.io/GrandpaNiu/Release/Modules/cleaner.sgmodule
+
+[Rule]
+DOMAIN,p3-ad-sign.byteimg.com,DIRECT
+DOMAIN-WILDCARD,*-misc-l*.fqnovel.com,REJECT
+DOMAIN-WILDCARD,*-reading-ad.qznovelvod.com,REJECT
+DOMAIN-WILDCARD,*-ad-sign.byteimg.com,REJECT
+DOMAIN-WILDCARD,*-iosreadingvideo.qznovelvod.com,REJECT
+DOMAIN-WILDCARD,ads*-normal-l*.zijieapi.com,REJECT
+DOMAIN-SUFFIX,v11-reading-video.qznovelvod.com,REJECT
+DOMAIN-SUFFIX,v11-cold1.douyinvod.com,REJECT
+DOMAIN-SUFFIX,domop.com,REJECT
+DOMAIN-SUFFIX,ad-dr.com,REJECT
+DOMAIN,sdk-open-ad.talk-plus.com,REJECT
+DOMAIN-SUFFIX,vartrack.com,REJECT
+DOMAIN,loadstart.logg.aerogx.com,REJECT
+DOMAIN,m-stat.m.shopee.tw,REJECT
+DOMAIN-SUFFIX,shujupie.com,REJECT
+DOMAIN-SUFFIX,statisticslinks.com,REJECT
+DOMAIN,yumao.puata.info,REJECT
+DOMAIN-SUFFIX,outbrain.com,REJECT
+DOMAIN-SUFFIX,outbrainimg.com,REJECT
+DOMAIN-SUFFIX,pubmatic.com,REJECT
+DOMAIN-SUFFIX,openx.net,REJECT
+DOMAIN-SUFFIX,bidswitch.net,REJECT
+DOMAIN-SUFFIX,casalemedia.com,REJECT
+DOMAIN-SUFFIX,adnx.com,REJECT
+DOMAIN-SUFFIX,media.net,REJECT
+DOMAIN-SUFFIX,adform.net,REJECT
+DOMAIN-SUFFIX,seedtag.com,REJECT
+DOMAIN-SUFFIX,tremorhub.com,REJECT
+DOMAIN-SUFFIX,monetixads.com,REJECT
+DOMAIN-SUFFIX,nexx360.io,REJECT
+DOMAIN-SUFFIX,servenobid.com,REJECT
+DOMAIN-SUFFIX,cootlogix.com,REJECT
+DOMAIN-SUFFIX,kueezrtb.com,REJECT
+DOMAIN-SUFFIX,adrubi.com,REJECT
+DOMAIN-SUFFIX,adtarget.biz,REJECT
+DOMAIN-SUFFIX,omni-dex.io,REJECT
+DOMAIN-SUFFIX,4dex.io,REJECT
+DOMAIN-SUFFIX,rfihub.com,REJECT
+DOMAIN-SUFFIX,rfihub.net,REJECT
+DOMAIN-SUFFIX,scorecardresearch.com,REJECT
+DOMAIN-SUFFIX,eyeota.net,REJECT
+DOMAIN-SUFFIX,demdex.net,REJECT
+DOMAIN-SUFFIX,imrworldwide.com,REJECT
+DOMAIN-SUFFIX,liadm.com,REJECT
+DOMAIN-SUFFIX,everesttech.net,REJECT
+DOMAIN-SUFFIX,rezync.com,REJECT
+DOMAIN-SUFFIX,holmesmind.com,REJECT
+DOMAIN-SUFFIX,rbstsystems.live,REJECT
+DOMAIN-SUFFIX,rtmark.net,REJECT
+DOMAIN-SUFFIX,sootoarathus.net,REJECT
+DOMAIN-SUFFIX,chagnougoalry.net,REJECT
+DOMAIN-SUFFIX,brilliantchap.com,REJECT
+DOMAIN-SUFFIX,aqle3.com,REJECT
+
+[URL Rewrite]
+^https?:\/\/static-tw\.baozimh\.com\/bzmhapp-data\/pics\/install_app_bar_baozimhappx\.jpg$ - reject
+^https?://api.xiaoyi.com\/v5\/app\/mobile\/ads - reject
+
+[Script]
+web-element-block = type=http-response,pattern=^https?:\/\/([a-zA-Z0-9-]+\.)*(baozimhcn|dzmanga)\.com\/.*,requires-body=1,script-path=https://lowertop.github.io/Shadowrocket-First/JS/baozimh.js,script-update-interval=86400
+
+[MITM]
+hostname = %APPEND% static-tw.baozimh.com,*.baozimhcn.com,*.dzmanga.com,api.xiaoyi.com,api.pinterest.com

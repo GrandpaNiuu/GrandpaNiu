@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-01T03:16:59.816615Z",
+  "generated_at": "2027-01-01T03:48:45.110836Z",
   "algorithm": "sha256",
-  "count": 416,
+  "count": 417,
   "files": [
     {
       "path": "Release/Beta/README.md",
@@ -15,8 +15,8 @@
     },
     {
       "path": "Release/Module.sgmodule",
-      "size": 2785278,
-      "sha256": "77ffabe5eaaf8c09f595c4132fb61f9b27e6085c87250c63a86bb3c8251add10"
+      "size": 2787626,
+      "sha256": "2c054efccf2db1d9388a2215164119927c92a4eab0c25e36fde9dbd7f0932536"
     },
     {
       "path": "Release/Modules/123-net-work-disk.sgmodule",
@@ -412,6 +412,11 @@
       "path": "Release/Modules/ci-wei-mao-yue-du.sgmodule",
       "size": 341,
       "sha256": "55668557826b3fd50e24bc04c7d2244de52fd9a3c871bba5139dd1503716552d"
+    },
+    {
+      "path": "Release/Modules/cleaner.sgmodule",
+      "size": 2688,
+      "sha256": "1ee37283debbe03e4beb7706e4326af1086aa7a281df67c3242bd120c3c2b4ad"
     },
     {
       "path": "Release/Modules/clicli.sgmodule",
@@ -2000,23 +2005,23 @@
     },
     {
       "path": "Release/Ronghemokuai.sgmodule",
-      "size": 2785278,
-      "sha256": "77ffabe5eaaf8c09f595c4132fb61f9b27e6085c87250c63a86bb3c8251add10"
+      "size": 2787626,
+      "sha256": "2c054efccf2db1d9388a2215164119927c92a4eab0c25e36fde9dbd7f0932536"
     },
     {
       "path": "Release/Rules.conf",
-      "size": 57404,
-      "sha256": "c916b09a9f05d4f3f62186c9803799d30b275540232e3fb28e7d911276914c64"
+      "size": 59335,
+      "sha256": "5e2938e3c8661a5c11749c9224116d7f20d51e80af833c04c28340689d74ebe9"
     },
     {
       "path": "Release/RulesGroup.conf",
-      "size": 57483,
-      "sha256": "898faef1ba51fc508864b5e103a293baaf2d995d3c544582e562f395f89e9fd6"
+      "size": 59414,
+      "sha256": "a891a38612524f2eb4c78b82667196396a18dfd6a1a67894740aaa10e34a9fa6"
     },
     {
       "path": "Release/Stable/Module.sgmodule",
-      "size": 2785278,
-      "sha256": "77ffabe5eaaf8c09f595c4132fb61f9b27e6085c87250c63a86bb3c8251add10"
+      "size": 2787626,
+      "sha256": "2c054efccf2db1d9388a2215164119927c92a4eab0c25e36fde9dbd7f0932536"
     },
     {
       "path": "Release/Stable/README.md",
@@ -2025,18 +2030,18 @@
     },
     {
       "path": "Release/Stable/Ronghemokuai.sgmodule",
-      "size": 2785278,
-      "sha256": "77ffabe5eaaf8c09f595c4132fb61f9b27e6085c87250c63a86bb3c8251add10"
+      "size": 2787626,
+      "sha256": "2c054efccf2db1d9388a2215164119927c92a4eab0c25e36fde9dbd7f0932536"
     },
     {
       "path": "Release/Stable/Rules.conf",
-      "size": 57404,
-      "sha256": "c916b09a9f05d4f3f62186c9803799d30b275540232e3fb28e7d911276914c64"
+      "size": 59335,
+      "sha256": "5e2938e3c8661a5c11749c9224116d7f20d51e80af833c04c28340689d74ebe9"
     },
     {
       "path": "Release/Stable/RulesGroup.conf",
-      "size": 57483,
-      "sha256": "898faef1ba51fc508864b5e103a293baaf2d995d3c544582e562f395f89e9fd6"
+      "size": 59414,
+      "sha256": "a891a38612524f2eb4c78b82667196396a18dfd6a1a67894740aaa10e34a9fa6"
     },
     {
       "path": "Web/README.md",
@@ -2045,8 +2050,8 @@
     },
     {
       "path": "Web/catalog.md",
-      "size": 102526,
-      "sha256": "171fe5cbbb686aaf27984aca0ac520fcf1adeaf5859f595424e097bf324e693e"
+      "size": 102814,
+      "sha256": "99fda3b459de729e691500d6e89b08dfe8d915b52565a69f3b7ef4c377d641e5"
     },
     {
       "path": "Web/index.html",
@@ -2055,8 +2060,8 @@
     },
     {
       "path": "Web/modules.html",
-      "size": 399527,
-      "sha256": "52e4ab6079500faec33c227fcad37bda5d7f99b2ae1221de8eeec9843125a2d3"
+      "size": 400553,
+      "sha256": "35e3e7b1b4e6da496c2893d0816baca93da00196bee87a53495d558d9eff1649"
     },
     {
       "path": "Web/registry.md",
@@ -2065,8 +2070,8 @@
     },
     {
       "path": "Web/release-links.json",
-      "size": 146573,
-      "sha256": "54983f54be5a82c4dab332500b79cb2ce9ff8661fa6df8ec3e63c618b9e98be6"
+      "size": 146972,
+      "sha256": "1be17c1205eacd6e4103f00a3cfc038e044a31d5e716881790fc76a2806c4009"
     },
     {
       "path": "Web/remotes.md",
@@ -2075,8 +2080,8 @@
     },
     {
       "path": "Windows/v2rayN/GrandpaNiu-v2rayN-custom-routing.json",
-      "size": 32966,
-      "sha256": "5ac30b797537aa7bf60512fbf25cf7ceddd338f87879432810586385b0ad0175"
+      "size": 34333,
+      "sha256": "9a2f6b5dcf35845c2ba897aa859afda0cfdff9445785fd6daf4faf2188b3cddd"
     },
     {
       "path": "Windows/v2rayN/README.md",

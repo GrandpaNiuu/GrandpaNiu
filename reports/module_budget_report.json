@@ -2,11 +2,11 @@
   "status": "passed",
   "errors": [],
   "module": {
-    "bytes": 2785278,
+    "bytes": 2787626,
     "max_bytes": 3500000,
-    "lines": 1994,
+    "lines": 2048,
     "max_lines": 3300,
-    "active_lines": 1986,
+    "active_lines": 2040,
     "max_default_line_chars": 50000
   },
   "section_counts": {
@@ -15,8 +15,8 @@
     "MITM": 1,
     "Map Local": 37,
     "Meta": 7,
-    "Rule": 1201,
-    "Script": 25,
+    "Rule": 1254,
+    "Script": 26,
     "URL Rewrite": 40
   },
   "section_budgets": {
@@ -43,14 +43,14 @@
     }
   },
   "mitm": {
-    "tokens": 1188,
+    "tokens": 1191,
     "max_tokens": 1500,
-    "wildcards": 33,
+    "wildcards": 35,
     "max_wildcards": 60
   },
   "longest_lines": [
     {
-      "line": 1933,
+      "line": 1986,
       "section": "Map Local",
       "chars": 2269910,
       "sha256": "1130e43c8c291b6659d890229dd5093472283e60ed6141b86d14334cf9194a93",
@@ -58,7 +58,7 @@
       "exception_id": "xiaojukeji-charge-map-local"
     },
     {
-      "line": 1912,
+      "line": 1965,
       "section": "Body Rewrite",
       "chars": 29975,
       "sha256": "150840c15f2af145d81a67326a61bebdbae62e7c405debbdef7a0147f009e4a3",
@@ -66,15 +66,15 @@
       "exception_id": null
     },
     {
-      "line": 1994,
+      "line": 2048,
       "section": "MITM",
-      "chars": 22410,
-      "sha256": "79e028772f57cc843b44e19681c3e0a7f00413071ee2ecec8a4fbdef93d86f80",
+      "chars": 22462,
+      "sha256": "0a3f7dfcf120911fed35877339cd86a6c8b0c6cce6c370f4e7bde315b929ad1d",
       "prefix": "hostname = %APPEND% youtubei.googleapis.com,acs.m.goofish.com,acs.m.taobao.com,afd.baidu.com,aiqicha.baidu.com,alsc-buy2",
       "exception_id": null
     },
     {
-      "line": 1245,
+      "line": 1298,
       "section": "URL Rewrite",
       "chars": 5999,
       "sha256": "fd304722760fb9efed5c73816709fa64990546cf8a2a47cdbccee67c4fc10f94",
@@ -82,7 +82,7 @@
       "exception_id": null
     },
     {
-      "line": 1240,
+      "line": 1293,
       "section": "URL Rewrite",
       "chars": 5998,
       "sha256": "3c62a94e160cef4103a6dc48690543f670bf87fe3c40f844897a9bfc3f7a29b1",
@@ -90,7 +90,7 @@
       "exception_id": null
     },
     {
-      "line": 1248,
+      "line": 1301,
       "section": "URL Rewrite",
       "chars": 5993,
       "sha256": "61366dc2a55c6025a50ba30157f757af1c3f908970fb8205026595a933b3e0f6",
@@ -98,15 +98,7 @@
       "exception_id": null
     },
     {
-      "line": 1225,
-      "section": "URL Rewrite",
-      "chars": 5992,
-      "sha256": "5bf53f7b6cb61a691f678a34f3b454d18b89bdfbd690bac6b34c22de77fb6a62",
-      "prefix": "(?:^https?://gurd\\.snssdk\\.com/src/server/v3/package)|(?:^https?://.+\\.byteimg.com/tos-cn-i-1yzifmftcy/(.+)-jpeg\\.jpeg)|",
-      "exception_id": null
-    },
-    {
-      "line": 1241,
+      "line": 1294,
       "section": "URL Rewrite",
       "chars": 5987,
       "sha256": "e1f42522e8b56a394ebcb8d509c514a3f27647d74542b6a293882aa8a2939c5f",
@@ -114,7 +106,7 @@
       "exception_id": null
     },
     {
-      "line": 1247,
+      "line": 1300,
       "section": "URL Rewrite",
       "chars": 5987,
       "sha256": "c0df5f9c00a21c57a4975786c79904ea96fc61fad4c1a57f25c28aab78c9bac3",
@@ -122,11 +114,19 @@
       "exception_id": null
     },
     {
-      "line": 1231,
+      "line": 1284,
       "section": "URL Rewrite",
       "chars": 5984,
       "sha256": "cb7db3b7e049b9eb4bf1c7c4c5aee4989de09c4ab0af240e1b3edc57754b6533",
       "prefix": "(?:^https?:\\/\\/(webboot\\.zhangyue\\.com|ih2\\.ireader\\.com)\\/zybk\\/api\\/pop\\/index\\?)|(?:^https?:\\/\\/(webboot\\.zhangyue\\.c",
+      "exception_id": null
+    },
+    {
+      "line": 1276,
+      "section": "URL Rewrite",
+      "chars": 5983,
+      "sha256": "5d83b4ccebbed8e3ac65f2e1e342798add556f535e20ce572be04fd164b5223e",
+      "prefix": "(?:^https?:\\/\\/scdn\\.line-apps\\.com\\/appresources\\/moretab\\/list\\.json)|(?:^https?:\\/\\/sdk1xyajs\\.data\\.kuiniuca\\.com)|(",
       "exception_id": null
     }
   ],
@@ -143,7 +143,7 @@
       "reason": "Existing auto-synced Xiaojukeji Charge JavaScript payload; preserve until an equivalent Shadowrocket resource form is proven."
     }
   ],
-  "generated_at": "2027-01-01T03:17:10.611858Z",
+  "generated_at": "2027-01-01T03:48:55.838173Z",
   "module_path": "Release/Ronghemokuai.sgmodule",
   "config_path": "Rewrite/Generator/module-budgets.json"
 }

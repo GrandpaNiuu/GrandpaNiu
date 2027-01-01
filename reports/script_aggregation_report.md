@@ -1,11 +1,11 @@
 # Script Aggregation Report
 
-- generated: 2027-01-01T03:17:07Z
+- generated: 2027-01-01T03:48:52Z
 - enabled: True
-- input script entries: 217
-- output script entries: 167
-- unique script-path before: 72
-- unique script-path after: 21
+- input script entries: 218
+- output script entries: 168
+- unique script-path before: 73
+- unique script-path after: 22
 - bundled entries: 52
 - bundled upstream sources: 52
 - bundle chunks: 2
@@ -78,4 +78,4 @@
 - preserved: not http-response: 4
 - preserved: protected app or account/payment token: 2
 - preserved: unparsable or protected: 151
-- preserved: upstream not in aggregator allowlist: 3
+- preserved: upstream not in aggregator allowlist: 4

@@ -100,6 +100,7 @@ Capability is derived from static sections and does not certify runtime effectiv
 | GrandpaNiu China Unicom Source | `china-unicom.sgmodule` | `Rewrite/Sources/Apps/china-unicom.conf` | deep | Map Local:1, MITM:1 |
 | GrandpaNiu 触站 Source | `chuzhan.sgmodule` | `Rewrite/Sources/Apps/chuzhan.conf` | deep | URL Rewrite:4, Body Rewrite:4, MITM:1 |
 | GrandpaNiu 刺猬猫阅读 Source | `ci-wei-mao-yue-du.sgmodule` | `Rewrite/Sources/Apps/ci-wei-mao-yue-du.conf` | rewrite | URL Rewrite:1, MITM:1 |
+| GrandpaNiu Cleaner（红果/包子/小蚁/德施曼） Source | `cleaner.sgmodule` | `Rewrite/Sources/Apps/cleaner.conf` | deep | Rule:53, URL Rewrite:2, Script:1, MITM:1 |
 | GrandpaNiu clicli Source | `clicli.sgmodule` | `Rewrite/Sources/Apps/clicli.conf` | rewrite | URL Rewrite:1, MITM:1 |
 | GrandpaNiu CNN Source | `cnn.sgmodule` | `Rewrite/Sources/Apps/cnn.conf` | rule | Rule:5 |
 | GrandpaNiu 酷安 Source | `cool-apk.sgmodule` | `Rewrite/Sources/Apps/cool-apk.conf` | deep | URL Rewrite:1, Body Rewrite:6, MITM:1 |

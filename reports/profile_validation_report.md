@@ -1,12 +1,12 @@
 # Profile Validation Report
 
-Generated: 2027-01-01 11:17:08 +0800
+Generated: 2027-01-01 11:48:53 +0800
 
 This script validates the single public Fusion profile only.
 
 | Profile | Build | Required markers | Scripts | MITM | Usage | Publishable |
 |---|---|---|---:|---:|---|---|
-| fusion | yes | passed | 25 | 1188 | single Fusion release | yes |
+| fusion | yes | passed | 26 | 1191 | single Fusion release | yes |
 
 ## Rules
 

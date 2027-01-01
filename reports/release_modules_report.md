@@ -4,16 +4,16 @@
 - Fusion fallback source: `Release/Ronghemokuai.sgmodule`
 - Output directory: `Release/Modules`
 - Manual modules: 17
-- Auto-discovered modules: 379
-- Auto-discovered generated modules: 379
-- Total module specs: 396
-- Generated modules: 396
+- Auto-discovered modules: 380
+- Auto-discovered generated modules: 380
+- Total module specs: 397
+- Generated modules: 397
 - Skipped empty modules: 0
 - Capability meaning: static section depth only; not a runtime success claim
 
 ## Capability summary
 
-- deep: 171
+- deep: 172
 - rewrite: 153
 - rule: 72
 - mitm-only: 0
@@ -731,6 +731,15 @@
 - Discovery: auto
 - Capability: rewrite
 - URL Rewrite: 1
+- MITM: 1
+
+## GrandpaNiu Cleaner（红果/包子/小蚁/德施曼） Source
+- Source: `Rewrite/Sources/Apps/cleaner.conf`
+- Discovery: auto
+- Capability: deep
+- Rule: 53
+- URL Rewrite: 2
+- Script: 1
 - MITM: 1
 
 ## GrandpaNiu clicli Source

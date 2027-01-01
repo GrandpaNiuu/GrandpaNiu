@@ -1,9 +1,9 @@
 # MITM Scope Report
 
-- Generated at: 2027-01-01 11:17:10 +0800
-- Total hostnames: 1188
-- Wildcard hostnames: 33
-- Unique base domains: 671
+- Generated at: 2027-01-01 11:48:55 +0800
+- Total hostnames: 1191
+- Wildcard hostnames: 35
+- Unique base domains: 674
 
 ## Category Counts
 
@@ -16,7 +16,7 @@
 | `httpdns` | 0 |
 | `shopping_life` | 30 |
 | `social_content` | 17 |
-| `other_app_or_service` | 1097 |
+| `other_app_or_service` | 1100 |
 
 ## Top Base Domains
 
