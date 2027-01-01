@@ -68,7 +68,13 @@ REQUIRED_RECORD_KEYS = [
 ]
 CORE_BACKUP_IDS = {"youtube", "zhihu", "wechat", "weibo", "bilibili"}
 HIGH_RISK_IDS = CORE_BACKUP_IDS | {"terabox"}
-TRUSTED_REPOSITORIES = ["QingRex/LoonKissSurge", "app2smile/rules", "Maasea/sgmodule", "fmz200/wool_scripts"]
+TRUSTED_REPOSITORIES = [
+    "QingRex/LoonKissSurge",
+    "app2smile/rules",
+    "Maasea/sgmodule",
+    "fmz200/wool_scripts",
+    "LOWERTOP/Shadowrocket-First",
+]
 KELEE_PINNED_REMOTE_SCRIPT_IDS = {"youtube"}
 AD_TAG = "\u53bb\u5e7f\u544a"
 KELEE_EXCLUDED_BASES = {
@@ -173,6 +179,7 @@ SHADOWROCKET_RULE_TYPES = {
     "DOMAIN-KEYWORD",
     "DOMAIN-SET",
     "DOMAIN-SUFFIX",
+    "DOMAIN-WILDCARD",
     "IP-CIDR",
     "IP-CIDR6",
     "RULE-SET",
@@ -227,6 +234,21 @@ PROTECTED_REJECT_TOKENS = (
     "seavideo-ak.espn.go.com",
 )
 PROTECTED_MITM_HOST_TOKENS = ("httpdns", "hdns.ksyun.com", "ossgw.alicdn.com")
+# LOWERTOP Cleaner admission (2027-01-01 audit): this exact ad-host wildcard
+# is the one narrow exception to the zijieapi.com protected-core token; it
+# only matches ads*-normal-l* ad delivery hosts, never API endpoints.
+CLEANER_ZIJIEAPI_AD_WILDCARD = "DOMAIN-WILDCARD,ads*-normal-l*.zijieapi.com,REJECT"
+# Cleaner lines excluded on every sync (see postprocess_cleaner_source):
+# getui/gepush suffixes would block the GeTui push SDK for every app;
+# sdk.open-track.alipay.com is payment-adjacent (repo alipay protection);
+# shopee-tracker-sign-in sits in the sign-in flow.
+CLEANER_EXCLUDED_RULE_LINES = {
+    "DOMAIN-SUFFIX,gepush.com,REJECT",
+    "DOMAIN-SUFFIX,getui.com,REJECT",
+    "DOMAIN-SUFFIX,getui.net,REJECT",
+    "DOMAIN,sdk.open-track.alipay.com,REJECT",
+    "DOMAIN,shopee-tracker-sign-in.shopeemobile.com,REJECT",
+}
 BILIBILI_SPARKLE_SOURCE_URL = "https://raw.githubusercontent.com/kokoryh/Sparkle/master/release/surge/module/bilibili.sgmodule"
 BILIBILI_ARGUMENT_LINES = [
     "#!arguments=动态最常访问:auto,创作中心:0,过滤置顶评论广告:1,优化评论区加载:#,空降助手:bilibili.airborne,空降助手策略:DIRECT,日志等级:4",
@@ -1191,6 +1213,8 @@ def convert_loon_script_line(line: str, module_id: str, index: int) -> str:
 
 
 def is_protected_reject_line(line: str) -> bool:
+    if line.strip() == CLEANER_ZIJIEAPI_AD_WILDCARD:
+        return False
     lowered = line.lower()
     if "reject" not in lowered:
         return False
@@ -1369,6 +1393,16 @@ def converted_source(record: dict[str, Any], upstream_text: str) -> tuple[str, s
 
     body_sections = {name: clean_section_lines(lines) for name, lines in converted_sections.items()}
     body_sections["Map Local"] = [normalize_map_local_line(line) for line in body_sections["Map Local"]]
+    # Shadowrocket URL Rewrite actions are lowercase in this repo; some
+    # upstreams (LOWERTOP Cleaner) ship "- REJECT".
+    body_sections["URL Rewrite"] = [
+        re.sub(
+            r"(\s-\s)(REJECT(?:-[A-Z]+)?)(\s*)$",
+            lambda m: m.group(1) + m.group(2).lower() + m.group(3),
+            line,
+        )
+        for line in body_sections["URL Rewrite"]
+    ]
     body_sections["Script"] = dedupe_script_names(body_sections["Script"])
     body_sections = {
         name: lines
@@ -1793,6 +1827,49 @@ def _drop_empty_section(lines: list[str], section: str) -> list[str]:
     return lines[:start] + lines[end:]
 
 
+def postprocess_cleaner_source(text: str) -> str:
+    """Admit LOWERTOP Cleaner minus audited risky/duplicate lines.
+
+    Excluded on every sync so upstream cannot reintroduce them:
+    - GeTui/gepush suffix REJECTs (push SDK for many apps; the remote
+      DOMAIN-SETs already cover these, no need to cement them locally).
+    - sdk.open-track.alipay.com (payment-adjacent; alipay is a protected
+      token) and shopee-tracker-sign-in (sign-in flow).
+    - Xiaoyi /v5/app/config URL REJECT (app config, may break camera
+      features; the /v5/app/mobile/ads REJECT is kept) and its MITM
+      scope is narrowed from *.xiaoyi.com to api.xiaoyi.com.
+    - Pinterest http-response-jq lines: identical promoted-pin filter is
+      already synced via kelee pinterest.conf; keeping both would run
+      the same body rewrite twice.
+    The p3-ad-sign.byteimg.com DIRECT exception ahead of the
+    *-ad-sign.byteimg.com REJECT wildcard is preserved as-is; the
+    builder keeps that one DIRECT rule (DIRECT_EXCEPTION_RULES).
+    """
+    lines: list[str] = []
+    for raw in text.splitlines():
+        stripped = raw.strip()
+        if stripped in CLEANER_EXCLUDED_RULE_LINES:
+            continue
+        if "api.xiaoyi.com" in stripped and "/app/config" in stripped.replace("\\/", "/"):
+            continue
+        if stripped.startswith("http-response-jq") and "api" in stripped and "pinterest" in stripped:
+            continue
+        if stripped == "# Pinterest":
+            continue
+        if stripped.startswith("hostname") and "*.xiaoyi.com" in stripped:
+            raw = raw.replace("*.xiaoyi.com", "api.xiaoyi.com")
+        if "lowertop.github.io" in stripped and "script-update-interval" not in stripped:
+            raw = raw.rstrip() + ",script-update-interval=86400"
+        lines.append(raw)
+        if stripped.startswith("# risk:") and "# cleaner-audit:" not in text:
+            lines.append(
+                "# cleaner-audit: getui/alipay/shopee-sign-in/xiaoyi-config/"
+                "pinterest-duplicate lines excluded by converter postprocess"
+            )
+    lines = _drop_empty_section(lines, "Body Rewrite")
+    return re.sub(r"\n{3,}", "\n\n", "\n".join(lines)).rstrip() + "\n"
+
+
 def postprocess_converted_source(record: dict[str, Any], text: str) -> str:
     # Shadowrocket/JS regex has no atomic groups; upstream (?>...) breaks
     # the whole aggregated pattern, so normalize to a non-capturing group.
@@ -1814,6 +1891,8 @@ def postprocess_converted_source(record: dict[str, Any], text: str) -> str:
         return postprocess_kfc_source(text)
     if str(record.get("id")) == "dong-hua-feng":
         return postprocess_dong_hua_feng_source(text)
+    if str(record.get("id")) == "cleaner":
+        return postprocess_cleaner_source(text)
     return text
 
 

@@ -1,5 +1,33 @@
 # AI Maintenance Worklog
 
+## 2027-01-01 LOWERTOP Cleaner Admission
+
+### Task summary
+Audit LOWERTOP Cleaner against Fusion and admit the safe subset with automatic upstream sync.
+
+### Starting branch and status
+main at 65acff5 (fetched; local duplicate JS->jq working tree stashed, fast-forwarded to origin/main).
+
+### Files changed
+Rewrite/Remotes/app-modules.json (cleaner entry + trusted repo), Rewrite/Sources/Apps/cleaner.conf (converter-generated), scripts/sync_upstream_app_modules.py (DOMAIN-WILDCARD, postprocess_cleaner_source exclusions, URL-rewrite REJECT lowercase normalization, zijieapi ad-wildcard exception), scripts/build_module.py (DOMAIN-WILDCARD, DIRECT_EXCEPTION_RULES, protected exception), scripts/validate_{app_sources,module_integrity,repository}.py (DOMAIN-WILDCARD + narrow exceptions), tests (cleaner admission + DIRECT exception), records.
+
+### Reason
+Overlap: 0/58 rules exact in Fusion, 39/58 already covered by remote DOMAIN-SET/RULE-SET REJECTs, Pinterest jq identical to kelee pinterest.conf. Risky lines (GeTui push suffixes, alipay open-track, shopee sign-in tracker, Xiaoyi config rewrite) excluded in converter so daily sync cannot reintroduce them. baozimh.js fetched and audited: CSS-hide injection only, no network/storage/eval. Pinterest jq duplicate dropped (also avoids its null/missing-field jq error surface; kelee copy remains).
+
+### Commands and validation
+Single-module sync run twice (second run unchanged/idempotent). Builder --profile fusion --release --check passed (Rule 1254, Script 26, Body Rewrite 674, MITM 1191, 2,787,626 bytes); 118 unit tests; quality_gate and validate_repository passed. Generated outputs reverted for Module Factory.
+
+### Risks
+红果 video-host wildcards could affect playback; baozimh broad CSS selector could hide content; static validation cannot prove device behavior.
+
+### Self-Review
+- What was not good enough: remote-set coverage was measured against live-fetched lists, which drift; local duplicates of remote-covered suffixes were kept for standalone-module completeness except the push-risk ones.
+- What I changed to reduce that risk: exclusions and exceptions are converter/builder-enforced with regression tests, not hand-edits.
+- What I would check first next time: first scheduled sync diff and device retest of 红果/小蚁/德施曼.
+
+### Next step
+Push, confirm Module Factory green, owner device retest.
+
 ## 2027-01-01 JS -> jq Conversion
 
 ### Task summary

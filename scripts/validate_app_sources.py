@@ -33,6 +33,7 @@ RULE_PREFIXES = {
     "DOMAIN-KEYWORD",
     "DOMAIN-SET",
     "DOMAIN-SUFFIX",
+    "DOMAIN-WILDCARD",
     "GEOIP",
     "IP-CIDR",
     "IP-CIDR6",
@@ -96,7 +97,7 @@ def validate_rule(path: Path, number: int, line: str, errors: list[str]) -> None
         return
     if prefix in {"RULE-SET", "DOMAIN-SET"} and ",https://" not in line:
         errors.append(line_error(path, number, f"remote rule must use HTTPS: {line}"))
-    if prefix in {"DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD", "IP-CIDR", "IP-CIDR6"} and line.count(",") < 2:
+    if prefix in {"DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD", "DOMAIN-WILDCARD", "IP-CIDR", "IP-CIDR6"} and line.count(",") < 2:
         errors.append(line_error(path, number, f"rule is missing a policy: {line}"))
 
 

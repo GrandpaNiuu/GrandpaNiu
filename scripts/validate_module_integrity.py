@@ -34,6 +34,7 @@ RULE_PREFIXES = {
     "DOMAIN-KEYWORD",
     "DOMAIN-SET",
     "DOMAIN-SUFFIX",
+    "DOMAIN-WILDCARD",
     "GEOIP",
     "IP-CIDR",
     "IP-CIDR6",
@@ -105,7 +106,7 @@ def validate_rule_line(line: str) -> None:
         fail(f"unsupported Rule prefix: {line}")
     if prefix in {"RULE-SET", "DOMAIN-SET"} and ",https://" not in line:
         fail(f"remote rule must use https URL: {line}")
-    if prefix in {"DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD"} and line.count(",") < 2:
+    if prefix in {"DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD", "DOMAIN-WILDCARD"} and line.count(",") < 2:
         fail(f"domain rule missing policy: {line}")
     if prefix in {"IP-CIDR", "IP-CIDR6"} and line.count(",") < 2:
         fail(f"IP rule missing policy: {line}")

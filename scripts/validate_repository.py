@@ -136,12 +136,17 @@ ALLOWED_REMOTE_TYPES = {"RULE-SET", "DOMAIN-SET"}
 ALLOWED_POLICIES = {"REJECT", "REJECT-DROP", "DIRECT"}
 ROUTING_MAIN_RULE_POLICIES = {"DIRECT", "PROXY"}
 ALLOWED_MAIN_ROUTING_RULES = ("GEOIP,CN,DIRECT", "FINAL,PROXY")
+# Narrow DIRECT exception kept ahead of the Cleaner *-ad-sign wildcard and
+# remote DOMAIN-SETs; see DIRECT_EXCEPTION_RULES in scripts/build_module.py.
+ALLOWED_ROUTING_EXCEPTIONS = {"DOMAIN,p3-ad-sign.byteimg.com,DIRECT"}
+PROTECTED_REJECT_EXCEPTIONS = {"DOMAIN-WILDCARD,ads*-normal-l*.zijieapi.com,REJECT"}
 RULE_PREFIXES = {
     "AND",
     "DOMAIN",
     "DOMAIN-KEYWORD",
     "DOMAIN-SET",
     "DOMAIN-SUFFIX",
+    "DOMAIN-WILDCARD",
     "GEOIP",
     "IP-CIDR",
     "IP-CIDR6",
@@ -352,7 +357,12 @@ def validate_root_release() -> None:
             fail("root module contains undeclared argument placeholders: " + ", ".join(missing))
     sections = split_sections(root_text)
     rule_lines = list(active_lines("\n".join(sections.get("Rule", []))))
-    routing_lines = [normalized_rule_line(line) for line in rule_lines if rule_policy(line) in ROUTING_MAIN_RULE_POLICIES]
+    routing_lines = [
+        normalized_rule_line(line)
+        for line in rule_lines
+        if rule_policy(line) in ROUTING_MAIN_RULE_POLICIES
+        and normalized_rule_line(line) not in ALLOWED_ROUTING_EXCEPTIONS
+    ]
     if tuple(routing_lines) != ALLOWED_MAIN_ROUTING_RULES:
         fail(
             "root Fusion [Rule] routing must use compact network split only: "
@@ -363,7 +373,7 @@ def validate_root_release() -> None:
     for line in rule_lines:
         policy = rule_policy(line)
         normalized = normalized_rule_line(line)
-        if policy in ROUTING_MAIN_RULE_POLICIES and normalized not in ALLOWED_MAIN_ROUTING_RULES:
+        if policy in ROUTING_MAIN_RULE_POLICIES and normalized not in ALLOWED_MAIN_ROUTING_RULES and normalized not in ALLOWED_ROUTING_EXCEPTIONS:
             fail(f"root Fusion [Rule] contains unmanaged routing rule: {line}")
     for line in active_lines(root_text):
         upper = line.upper()
@@ -380,6 +390,8 @@ def validate_root_release() -> None:
         if line.startswith("AND,") and "PROTOCOL,UDP" in upper and (
             "googlevideo.com" in lowered or "youtubei.googleapis.com" in lowered
         ):
+            continue
+        if line in PROTECTED_REJECT_EXCEPTIONS:
             continue
         if any(token in lowered for token in PROTECTED_REJECT_TOKENS):
             fail(f"root module rejects protected core endpoint: {line}")

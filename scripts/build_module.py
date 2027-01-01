@@ -65,6 +65,7 @@ RULE_PREFIXES = {
     "DOMAIN-KEYWORD",
     "DOMAIN-SET",
     "DOMAIN-SUFFIX",
+    "DOMAIN-WILDCARD",
     "GEOIP",
     "IP-CIDR",
     "IP-CIDR6",
@@ -73,6 +74,13 @@ RULE_PREFIXES = {
     "URL-REGEX",
 }
 RULE_POLICIES_TO_STRIP = {"DIRECT", "PROXY"}
+# The one DIRECT rule kept in Fusion: LOWERTOP Cleaner放行抖音商城图片 host
+# ahead of its *-ad-sign.byteimg.com REJECT wildcard and the remote
+# DOMAIN-SETs (which also reject p3-ad-sign.byteimg.com). App rules are
+# merged before remote rule sets, so this exception wins by order.
+DIRECT_EXCEPTION_RULES = {"DOMAIN,p3-ad-sign.byteimg.com,DIRECT"}
+# Exact ad-host wildcard exempt from the zijieapi.com protected token.
+PROTECTED_REJECT_EXCEPTIONS = {"DOMAIN-WILDCARD,ads*-normal-l*.zijieapi.com,REJECT"}
 RULE_POLICY_TOKENS = {"DIRECT", "PROXY", "REJECT", "REJECT-DROP", "REJECT-TINYGIF", "REJECT-IMG"}
 COMPACT_NETWORK_SPLIT_RULES = (
     "# GrandpaNiu compact network split: China direct, overseas proxy",
@@ -393,6 +401,8 @@ def normalize_known_remote_line(line: str) -> str:
 
 def is_unsafe_protected_reject(line: str) -> bool:
     stripped = line.strip()
+    if stripped in PROTECTED_REJECT_EXCEPTIONS:
+        return False
     upper = stripped.upper()
     if "REJECT" not in upper:
         return False
@@ -567,6 +577,9 @@ def rule_policy(line: str) -> str | None:
 def strip_rule_policies(body: str, policies: set[str]) -> str:
     lines: list[str] = []
     for raw in body.splitlines():
+        if raw.strip() in DIRECT_EXCEPTION_RULES:
+            lines.append(raw)
+            continue
         if rule_policy(raw) in policies:
             continue
         lines.append(raw)

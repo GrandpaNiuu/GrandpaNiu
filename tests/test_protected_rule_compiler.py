@@ -68,6 +68,33 @@ class ProtectedRuleCompilerTests(unittest.TestCase):
         self.assertEqual([], conflicts)
         self.assertTrue(any(item.host == "free-aos-cdn-image.amap.com" for item in protected))
 
+    def test_cleaner_direct_exception_survives_policy_strip(self) -> None:
+        rules = (
+            "DOMAIN,p3-ad-sign.byteimg.com,DIRECT\n"
+            "DOMAIN-WILDCARD,*-ad-sign.byteimg.com,REJECT\n"
+            "DOMAIN,example.com,DIRECT\n"
+            "FINAL,PROXY\n"
+        )
+        compiled = build_module.strip_rule_policies(
+            rules, build_module.RULE_POLICIES_TO_STRIP
+        )
+        self.assertIn("DOMAIN,p3-ad-sign.byteimg.com,DIRECT", compiled)
+        self.assertIn("DOMAIN-WILDCARD,*-ad-sign.byteimg.com,REJECT", compiled)
+        self.assertNotIn("DOMAIN,example.com,DIRECT", compiled)
+        # The exact zijieapi ad wildcard is not an unsafe protected reject,
+        # but a broader zijieapi reject still is.
+        self.assertFalse(
+            build_module.is_unsafe_protected_reject(
+                "DOMAIN-WILDCARD,ads*-normal-l*.zijieapi.com,REJECT"
+            )
+        )
+        self.assertTrue(
+            build_module.is_unsafe_protected_reject(
+                "DOMAIN-SUFFIX,zijieapi.com,REJECT"
+            )
+        )
+        self.assertIn("DOMAIN-WILDCARD", build_module.RULE_PREFIXES)
+
 
 if __name__ == "__main__":
     unittest.main()

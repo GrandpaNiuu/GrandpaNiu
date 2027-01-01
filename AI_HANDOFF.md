@@ -1,6 +1,14 @@
 # GrandpaNiu AI Handoff
 
-Last updated: 2027-01-01 11:15 +08:00
+Last updated: 2027-01-01 11:45 +08:00
+
+## 2027-01-01 LOWERTOP Cleaner Handoff
+
+- `cleaner` module syncs daily from LOWERTOP/Shadowrocket-First; exclusions (getui/gepush, alipay open-track, shopee sign-in tracker, Xiaoyi config rewrite, duplicate Pinterest jq) live in `postprocess_cleaner_source` in the sync converter - do not re-add those lines to cleaner.conf by hand, sync drops them.
+- Pinterest promoted-pin jq is owned by kelee `pinterest.conf`; if that module is ever removed, restore the Cleaner jq lines (converter currently drops them as duplicates).
+- `DOMAIN,p3-ad-sign.byteimg.com,DIRECT` is the only DIRECT rule allowed in Fusion (builder `DIRECT_EXCEPTION_RULES` + repository validator exception); it must stay ahead of the `*-ad-sign` wildcard and remote DOMAIN-SETs. The exact zijieapi ad wildcard is the only protected-token exception; broader zijieapi rejects still fail validation.
+- baozimh.js (lowertop.github.io) is not in the script-aggregator allowlist, so it ships as its own `app.cleaner.1` line with script-update-interval=86400; re-audit if upstream changes it (currently CSS-hide only).
+- Next: device retest 红果/包子/小蚁/德施曼/抖音商城图片； watch first scheduled sync diff.
 
 ## 2027-01-01 JS -> jq Conversion Handoff
 

@@ -1,6 +1,14 @@
 # AI Maintenance Tasks
 
-Last updated: 2027-01-01 11:15 +08:00
+Last updated: 2027-01-01 11:45 +08:00
+
+## Current LOWERTOP Cleaner Task
+
+Status: implemented and locally validated; pending push and Module Factory output.
+
+Scope: admit Cleaner safe subset with daily upstream sync; converter-enforced exclusions for push/payment/sign-in/config/duplicate lines; DOMAIN-WILDCARD plumbing; single DIRECT exception.
+
+Next task: device retest 红果短剧播放/广告、抖音商城图片、包子漫画网页、小蚁摄像机、德施曼； confirm first scheduled sync (01:19 Beijing) picks up cleaner unchanged.
 
 ## Current JS -> jq Conversion Task
 

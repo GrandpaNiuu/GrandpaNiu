@@ -3,7 +3,8 @@
     "QingRex/LoonKissSurge",
     "app2smile/rules",
     "Maasea/sgmodule",
-    "fmz200/wool_scripts"
+    "fmz200/wool_scripts",
+    "LOWERTOP/Shadowrocket-First"
   ],
   "modules": [
     {
@@ -953,6 +954,18 @@
       "backup": false,
       "upstream_project": "fmz200/wool_scripts",
       "last_sync_mode": "unchanged"
+    },
+    {
+      "id": "cleaner",
+      "name": "Cleaner（红果/包子/小蚁/德施曼）",
+      "source_url": "https://raw.githubusercontent.com/LOWERTOP/Shadowrocket-First/main/Cleaner.module",
+      "target": "Rewrite/Sources/Apps/cleaner.conf",
+      "enabled": true,
+      "direct_commit": true,
+      "risk": "medium",
+      "backup": false,
+      "upstream_project": "LOWERTOP/Shadowrocket-First",
+      "last_sync_mode": "updated"
     },
     {
       "id": "clicli",

@@ -1,6 +1,12 @@
 # AI Maintenance Decisions
 
-Last updated: 2027-01-01 11:15 +08:00
+Last updated: 2027-01-01 11:45 +08:00
+
+### 2027-01-01 - Cleaner Admission Exclusions Live In The Converter
+
+LOWERTOP Cleaner is admitted with daily upstream sync, but lines that endanger push (GeTui suffixes), payment-adjacent tracking (alipay open-track), sign-in flow (shopee tracker), camera app config (Xiaoyi config rewrite), or duplicate an existing filter (Pinterest jq) are dropped by `postprocess_cleaner_source` on every sync. `DOMAIN-WILDCARD` is a supported rule type end-to-end; the exact `ads*-normal-l*.zijieapi.com` ad wildcard and the single `p3-ad-sign.byteimg.com` DIRECT exception are narrow, test-locked exceptions to the protected-token and compact-routing rules.
+
+Reason: upstream sync must not silently reintroduce audited-risky lines, and the DIRECT exception only works if it stays ahead of both the REJECT wildcard and the remote DOMAIN-SETs.
 
 ### 2027-01-01 - Pure-JSON JS Scripts Are Converted To jq In The Converter
 

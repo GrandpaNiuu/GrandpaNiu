@@ -533,6 +533,66 @@ class ModuleAuditCleanupTests(unittest.TestCase):
             encoding="utf-8")
         self.assertIn("Umetrip_remove_ads.js", umetrip)
 
+    def test_cleaner_admission_exclusions_and_wildcards(self) -> None:
+        upstream = "\n".join(
+            [
+                "#!name=CLEANER",
+                "[Rule]",
+                "DOMAIN,p3-ad-sign.byteimg.com,DIRECT",
+                "DOMAIN-WILDCARD,*-ad-sign.byteimg.com,REJECT",
+                "DOMAIN-WILDCARD,ads*-normal-l*.zijieapi.com,REJECT",
+                "DOMAIN-SUFFIX,getui.com,REJECT",
+                "DOMAIN-SUFFIX,gepush.com,REJECT",
+                "DOMAIN,sdk.open-track.alipay.com,REJECT",
+                "DOMAIN,shopee-tracker-sign-in.shopeemobile.com,REJECT",
+                "DOMAIN,m-stat.m.shopee.tw,REJECT",
+                "",
+                "[URL Rewrite]",
+                r"^https?://api.xiaoyi.com\/v5\/app\/mobile\/ads - REJECT",
+                r"^https?://api.xiaoyi.com\/v5\/app\/config\?userid=.* - REJECT",
+                "",
+                "[Body Rewrite]",
+                r"http-response-jq ^https:\/\/api\.pinterest\.com\/v\d\/feeds\/home\/\? '.data |= map(select(.is_promoted == false))'",
+                "",
+                "[Script]",
+                "web-element-block = type=http-response,pattern=^https?:\\/\\/([a-zA-Z0-9-]+\\.)*(baozimhcn|dzmanga)\\.com\\/.*,requires-body=1,script-path=https://lowertop.github.io/Shadowrocket-First/JS/baozimh.js",
+                "",
+                "[MITM]",
+                "hostname = %APPEND% static-tw.baozimh.com, *.baozimhcn.com, *.dzmanga.com, *.xiaoyi.com, api.pinterest.com",
+            ]
+        )
+        record = {
+            "id": "cleaner",
+            "name": "Cleaner",
+            "source_url": "https://raw.githubusercontent.com/LOWERTOP/Shadowrocket-First/main/Cleaner.module",
+            "risk": "medium",
+        }
+        converted, _ = sync.converted_source(record, upstream)
+        converted = sync.postprocess_converted_source(record, converted)
+        # DIRECT exception stays ahead of the REJECT wildcard.
+        self.assertLess(
+            converted.index("DOMAIN,p3-ad-sign.byteimg.com,DIRECT"),
+            converted.index("DOMAIN-WILDCARD,*-ad-sign.byteimg.com,REJECT"),
+        )
+        # Narrow zijieapi ad wildcard survives the protected-core token.
+        self.assertIn(sync.CLEANER_ZIJIEAPI_AD_WILDCARD, converted)
+        for excluded in sync.CLEANER_EXCLUDED_RULE_LINES:
+            self.assertNotIn(excluded, converted)
+        self.assertIn("DOMAIN,m-stat.m.shopee.tw,REJECT", converted)
+        self.assertIn("mobile", converted)
+        self.assertIn("- reject", converted)
+        self.assertNotIn("- REJECT", converted)
+        self.assertNotIn("app/config", converted.replace("\\/", "/"))
+        # Pinterest jq duplicates kelee pinterest.conf; section is dropped.
+        self.assertNotIn("http-response-jq", converted)
+        self.assertNotIn("[Body Rewrite]", converted)
+        self.assertIn("api.xiaoyi.com", converted)
+        self.assertNotIn("*.xiaoyi.com", converted)
+        self.assertIn("baozimh.js,script-update-interval=86400", converted)
+        # Idempotent: re-syncing the shipped source changes nothing.
+        shipped = (ROOT / "Rewrite/Sources/Apps/cleaner.conf").read_text(encoding="utf-8")
+        self.assertEqual(shipped, sync.postprocess_converted_source(record, shipped))
+
 
 if __name__ == "__main__":
     unittest.main()

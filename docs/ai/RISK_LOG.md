@@ -1,6 +1,10 @@
 # AI Maintenance Risk Log
 
-Last updated: 2027-01-01 11:15 +08:00
+Last updated: 2027-01-01 11:45 +08:00
+
+## 2027-01-01 LOWERTOP Cleaner Risk Note
+
+Risk level: low-medium. New REJECT surface is mostly DSP/tracking suffixes already covered by remote DOMAIN-SETs (39/58); genuinely new exposure is 红果 video/ad wildcards (v11-reading-video, v11-cold1.douyinvod, *-iosreadingvideo could affect playback if hosts serve content), Xiaoyi ads endpoint, baozimh CSS-hide script (broad `div[width:100%]` selector on dzmanga could hide content), and +3 MITM tokens. Push/payment/sign-in/config lines excluded in converter; note getui/gepush were already rejected by remote sets before this change. Rollback: disable/remove the cleaner manifest entry and cleaner.conf, rebuild.
 
 ## 2027-01-01 JS -> jq Conversion Risk Note
 
