@@ -1870,10 +1870,45 @@ def postprocess_cleaner_source(text: str) -> str:
     return re.sub(r"\n{3,}", "\n\n", "\n".join(lines)).rstrip() + "\n"
 
 
+def normalize_jq_syntax(text: str) -> str:
+    """Fix known upstream jq syntax errors that fail silently on device.
+
+    Body Rewrite jq compile failure keeps the original body, so these
+    upstream typos disabled their filters with no alarm (2027-01-01 audit):
+    zhihu `?//`, bilibili invalid `\\.` escape in test(), kugou def
+    spacing, and empty jq expressions.
+    """
+    text = text.replace(
+        'select(.target?.answer_type?// ""',
+        'select((.target?.answer_type?) // ""',
+    )
+    text = text.replace(
+        r'test("cm\.bilibili|ad\.bilibili|mall\.bilibili|',
+        r'test("cm\\.bilibili|ad\\.bilibili|mall\\.bilibili|',
+    )
+    text = text.replace(
+        'def namesToRemove:["AI帮唱","长相思2","K歌","小说","游戏"];'
+        'def removeParentIfNameMatches:if type=="object"then '
+        'with_entries(select(.value|(type=="object"and .name as $name|'
+        '$name|IN(namesToRemove[])|not)))|'
+        'map_values(removeParentIfNameMatches)else .end;'
+        'removeParentIfNameMatches',
+        'def namesToRemove: ["AI帮唱","长相思2","K歌","小说","游戏"]; '
+        'def removeParentIfNameMatches: if type=="object" then '
+        'with_entries(select(.value | (type=="object" and .name as $name | '
+        '$name | IN(namesToRemove[]) | not))) | '
+        'map_values(removeParentIfNameMatches) else . end; '
+        'removeParentIfNameMatches',
+    )
+    text = re.sub(r"(?m)^(http-response-jq\s+\S+\s+)''\s*$", r"\1'.'", text)
+    return text
+
+
 def postprocess_converted_source(record: dict[str, Any], text: str) -> str:
     # Shadowrocket/JS regex has no atomic groups; upstream (?>...) breaks
     # the whole aggregated pattern, so normalize to a non-capturing group.
     text = text.replace("(?>", "(?:")
+    text = normalize_jq_syntax(text)
     if str(record.get("id")) == "jd":
         # Do not disable JD HTTPDNS: forcing system DNS was a slowness /
         # white-screen suspect (#255); socket-monitor rewrites are kept.

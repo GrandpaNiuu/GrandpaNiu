@@ -1,6 +1,13 @@
 # GrandpaNiu Project State
 
-Last updated: 2027-01-01 11:45 +08:00
+Last updated: 2027-01-01 15:05 +08:00
+
+## 2027-01-01 jq Syntax Silent-Failure Fix + Compile Gate
+
+- Full-team audit found 3 upstream jq syntax errors silently disabling filters (zhihu `?//`, bilibili invalid `\.` escape in test(), kugou def spacing) plus an empty jq expression (i-qi-yi-video). Fixed at source (zhihu/bilibili/ku-gou/i-qi-yi-video confs + Body-Rewrite.conf kugou copy) and in converter `normalize_jq_syntax` so daily sync cannot reintroduce them; regression test locks all four.
+- New `tools/validate_jq_syntax.py`: compiles every http-response-jq expression (sources + generated Fusion, 2328) with system jq, wired into quality_gate after Builder. jq failure on device is silent, so compile-ability is now a gate.
+- Fixed SyntaxWarning invalid escape in scripts/audit_and_repair_module.py docstring (raw string).
+- Validation: 119 unit tests, Builder fusion --check, validate_jq_syntax, full quality_gate passed. Generated outputs reverted for Module Factory. Pending push approval.
 
 ## 2027-01-01 Short-Term Governance + Anti-Silent-Failure
 

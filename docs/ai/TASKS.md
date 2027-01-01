@@ -1,6 +1,14 @@
 # AI Maintenance Tasks
 
-Last updated: 2027-01-01 11:45 +08:00
+Last updated: 2027-01-01 15:05 +08:00
+
+## Current jq Syntax Fix Task
+
+Status: implemented and locally validated; pending push approval and Module Factory output.
+
+Scope: fix 3 invalid jq + 1 empty jq at source and converter, SyntaxWarning, jq compile gate in quality_gate.
+
+Next task: push, confirm Module Factory green, device spot-check zhihu/bilibili/kugou/iqiyi; then audit medium findings (pattern comma, Map Local JSON header, MITM sensitive hosts).
 
 ## Current LOWERTOP Cleaner Task
 

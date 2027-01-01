@@ -1,6 +1,10 @@
 # AI Maintenance Risk Log
 
-Last updated: 2027-01-01 11:45 +08:00
+Last updated: 2027-01-01 15:05 +08:00
+
+## 2027-01-01 jq Syntax Fix Risk Note
+
+Risk level: low. Three previously-dead filters (zhihu paid answers, bilibili relates uri, kugou tab names) now actually execute; intended ad removal but visible-content change possible. Empty iqiyi jq became identity `.` (no-op). Rollback: revert source confs + converter normalization; gate removal separate.
 
 ## 2027-01-01 LOWERTOP Cleaner Risk Note
 

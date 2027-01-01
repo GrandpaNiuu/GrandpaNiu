@@ -1,5 +1,33 @@
 # AI Maintenance Worklog
 
+## 2027-01-01 jq Syntax Fix + Compile Gate
+
+### Task summary
+Fix 3 silently-failing jq expressions (+1 empty jq found by the new gate), SyntaxWarning, and add jq full-compile quality gate.
+
+### Starting branch and status
+main at 465ae8ad, clean.
+
+### Files changed
+Rewrite/Sources/Apps/{zhihu,bilibili,ku-gou,i-qi-yi-video}.conf, Rewrite/Sources/Body-Rewrite.conf (kugou copy), scripts/sync_upstream_app_modules.py (normalize_jq_syntax), scripts/audit_and_repair_module.py (raw docstring), tools/validate_jq_syntax.py (new), scripts/quality_gate.py (wire gate), tests/test_app_source_conversion.py (regression), records.
+
+### Reason
+jq compile failure on device keeps original body silently; audit compiled 652 Fusion jq and found 3 invalid. Validators checked structure/budget/coverage but never compiled jq - semantic-compile blind spot.
+
+### Commands and validation
+119 unit tests OK; Builder fusion --release --check passed; validate_jq_syntax: 2328 expressions compiled; full quality_gate passed; py_compile -W error::SyntaxWarning clean. Generated outputs reverted for Module Factory.
+
+### Risks
+Fixed filters now actually run: zhihu paid-answer filter, bilibili relates uri filter, kugou tab filter may change visible content (intended ad removal). Device spot-check those three apps. SR jq dialect assumed standard-compatible for these constructs.
+
+### Self-Review
+- What was not good enough: bad jq shipped long-term because no gate compiled it.
+- What I changed to reduce that risk: compile gate in quality_gate + converter normalization + regression test.
+- What I would check first next time: pattern-comma quoting and rule-duplicate reporting (audit medium findings) as next semantic gates.
+
+### Next step
+Owner push approval, Module Factory green, device spot-check zhihu/bilibili/kugou/iqiyi.
+
 ## 2027-01-01 LOWERTOP Cleaner Admission
 
 ### Task summary

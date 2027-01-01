@@ -593,6 +593,25 @@ class ModuleAuditCleanupTests(unittest.TestCase):
         shipped = (ROOT / "Rewrite/Sources/Apps/cleaner.conf").read_text(encoding="utf-8")
         self.assertEqual(shipped, sync.postprocess_converted_source(record, shipped))
 
+    def test_normalize_jq_syntax_fixes_silent_failures(self) -> None:
+        # 2027-01-01 audit: these upstream jq typos compiled nowhere and
+        # silently disabled their filters; sync must not reintroduce them.
+        broken = "\n".join(
+            [
+                """http-response-jq ^https://api.zhihu.com/x 'select(.target?.answer_type?// "" | tostring)'""",
+                r"""http-response-jq ^https://app.bilibili.com/x 'select((.uri? // "") | test("cm\.bilibili|ad\.bilibili|mall\.bilibili|bilicm"))'""",
+                """http-response-jq ^https://gateway.kugou.com/x 'def namesToRemove:["AI帮唱","长相思2","K歌","小说","游戏"];def removeParentIfNameMatches:if type=="object"then with_entries(select(.value|(type=="object"and .name as $name|$name|IN(namesToRemove[])|not)))|map_values(removeParentIfNameMatches)else .end;removeParentIfNameMatches'""",
+                "http-response-jq ^https://comment-card.iqiyi.com/x ''",
+            ]
+        )
+        fixed = sync.normalize_jq_syntax(broken)
+        self.assertIn('select((.target?.answer_type?) // ""', fixed)
+        self.assertIn(r'test("cm\\.bilibili|ad\\.bilibili|mall\\.bilibili|', fixed)
+        self.assertIn("def namesToRemove: [", fixed)
+        self.assertIn("else . end; removeParentIfNameMatches", fixed)
+        self.assertIn("iqiyi.com/x '.'", fixed)
+        self.assertEqual(fixed, sync.normalize_jq_syntax(fixed))
+
 
 if __name__ == "__main__":
     unittest.main()

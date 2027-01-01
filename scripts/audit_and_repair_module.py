@@ -127,7 +127,7 @@ def clean_url(url: str) -> str:
 
 
 def is_auditable_url(url: str) -> bool:
-    """Return true only for literal external source URLs.
+    r"""Return true only for literal external source URLs.
 
     Rewrite and body-rewrite sections often contain URL regex patterns such as
     https://example\.com:\d+/. Those are valid module matchers, but they are not
