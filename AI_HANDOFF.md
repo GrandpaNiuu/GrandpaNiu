@@ -1,6 +1,13 @@
 # GrandpaNiu AI Handoff
 
-Last updated: 2026-12-31 23:20 +08:00
+Last updated: 2027-01-01 11:15 +08:00
+
+## 2027-01-01 JS -> jq Conversion Handoff
+
+- 16 pure-JSON scripts are now jq Body Rewrites (wechat-mini-programs x12, mobile-clouds x2, picc-insurance x2, vgtime, weread x7 lines). Do not hand-edit those jq lines in the .conf files only: the source of truth is `JS_TO_JQ_CONVERSIONS` in `scripts/sync_upstream_app_modules.py`; change both together or the next sync overwrites the .conf.
+- Conversion fires only while the upstream script-path marker is present; if upstream renames a script file, JS silently returns in the sync diff - check sync diffs for these five modules.
+- Umetrip/app-cleaner/protobuf/argument scripts stay JS by design; do not convert without re-auditing the fetched script.
+- Next: device spot-check converted apps; confirm Module Factory output Script=25 / Body Rewrite=674.
 
 ## 2027-01-01 Performance Batch 2 Handoff
 

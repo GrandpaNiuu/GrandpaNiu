@@ -343,6 +343,196 @@ class ModuleAuditCleanupTests(unittest.TestCase):
         for token in ('"mi.com"', '"kuaishou.com"', '"map.baidu.com"', '"cainiao.com"'):
             self.assertNotIn(token, cleaner)
 
+    # --- JS -> jq conversions (2027-01-01) ---
+    # Each fixture below is the output the audited upstream JS produces
+    # for the same input (verified against the fetched scripts); the jq
+    # program shipped in the source/converter must reproduce it exactly.
+
+    def _jq_program(self, record_id: str, needle: str) -> str:
+        for _markers, lines in sync.JS_TO_JQ_CONVERSIONS[record_id]:
+            for line in lines:
+                if line.startswith("http-response-jq ") and needle in line:
+                    return line.split(" '", 1)[1].rsplit("'", 1)[0]
+        raise AssertionError(f"no jq line for {record_id} {needle}")
+
+    def _run_jq(self, program: str, payload: object) -> object:
+        import json
+        import shutil
+        import subprocess
+
+        if shutil.which("jq") is None:
+            self.skipTest("jq binary not available")
+        result = subprocess.run(
+            ["jq", "-c", program],
+            input=json.dumps(payload, ensure_ascii=False),
+            capture_output=True,
+            text=True,
+            check=True,
+        )
+        return json.loads(result.stdout)
+
+    def test_js_to_jq_fixture_equivalence(self) -> None:
+        import json
+
+        uuid = "13502ede-f5fd-4d5c-90f5-f2454a30fda0"
+        cases = [
+            ("wechat-mini-programs", "homePage-Config",
+             {"data": {"config": json.dumps([{"id": uuid}, {"id": "keep"}]), "o": 1}},
+             {"data": {"config": json.dumps([{"id": "keep"}], separators=(",", ":")), "o": 1}}),
+            ("wechat-mini-programs", "pageInfoByChannel",
+             {"info": {"moduleJson": json.dumps(
+                 [{"moduleName": "首页广告"}, {"moduleName": "寄件"}],
+                 ensure_ascii=False)}},
+             {"info": {"moduleJson": json.dumps(
+                 [{"moduleName": "寄件"}], ensure_ascii=False,
+                 separators=(",", ":"))}}),
+            ("wechat-mini-programs", "mall/main",
+             {"data": {"p3": 1}, "code": 0}, {"code": 0}),
+            ("wechat-mini-programs", "getActivity",
+             {"data": {"p3": 1, "keep": 2}}, {"data": {"keep": 2}}),
+            ("wechat-mini-programs", "banner/list",
+             {"data": {"topBanner": [1], "keep": 2}}, {"data": {"keep": 2}}),
+            ("wechat-mini-programs", "v1/home",
+             {"data": {"homeButtonList": [], "dysmorphismPictureList": [], "k": 1}},
+             {"data": {"k": 1}}),
+            ("wechat-mini-programs", "queryByCodes",
+             {"data": {"INDEX_SLOT_01": {}, "INDEX_SLOT_02": {},
+                       "INDEX_TOP_BANNER": {"contents": [
+                           {"bubble": 1, "figure": 2, "value": "old", "k": 3}]}}},
+             {"data": {"INDEX_TOP_BANNER": {"contents": [
+                 {"k": 3, "value": "http://10.0.0.5:3100/isous/ProxyResource"
+                                    "/raw/branch/main/Resource/Script"
+                                    "/WexinMiniPrograms/chayanyuese/cyys1.jpg"}]}}}),
+            ("wechat-mini-programs", "queryByCodes",
+             {"data": {"INDEX_SLOT_01": {}}}, {"data": {}}),
+            ("wechat-mini-programs", "v1/home/info",
+             {"data": {"top_background_url": "u", "bottom_banner_list": [], "k": 1}},
+             {"data": {"k": 1}}),
+            ("wechat-mini-programs", "homeConfig",
+             {"data": {"bannerInfoConfig": {}, "k": 1}}, {"data": {"k": 1}}),
+            ("wechat-mini-programs", r"set\.ad",
+             {"data": [1], "code": 0}, {"code": 0}),
+            ("wechat-mini-programs", "index/info",
+             {"data": {"homeNewsAdv": {"jumpValue": 1, "k": 2},
+                       "homeDineInAdv": 1, "homePickupAdv": 1,
+                       "nearbyShopInfo": 1, "homeEventThemesAdv": 1,
+                       "eventThemes": 1, "homeRootAdv": 1, "homeTopAdv": 1,
+                       "homeDialogAdv": 1, "homeBannerAdv": 1,
+                       "homeCouponAdv": 1, "homeCompanyAdv": 1,
+                       "homeDeliveryAdv": 1, "keep": 3}},
+             {"data": {"homeNewsAdv": {"k": 2}, "keep": 3}}),
+            ("wechat-mini-programs", "passenger",
+             {"data": {"ad": 1}, "code": 0}, {"code": 0}),
+            ("wechat-mini-programs", "newton-buyer",
+             {"data": [1, 2], "code": 0}, {"data": [], "code": 0}),
+            ("mobile-clouds", "getPushContent",
+             {"data": [{"actsList": [
+                 {"putStartTime": "2020-01-01", "putEndTime": "2020-01-02",
+                  "adUrl": "u", "k": 1},
+                 {"putStartTime": "", "adUrl": ""}]}, None]},
+             {"data": [{"actsList": [
+                 {"putStartTime": "2090-12-31 00:00:00.0",
+                  "putEndTime": "2090-12-31 23:59:59.0", "adUrl": "", "k": 1},
+                 {"putStartTime": "", "adUrl": ""}]}, None]}),
+            ("mobile-clouds", "adv-filter",
+             {"body": [{"adposname": "APP-启动页"}, {"adposname": "其他"}, None]},
+             {"body": [{"adposname": "其他"}, None]}),
+            ("mobile-clouds", "adv-filter", {"body": []}, {"body": {}}),
+            ("mobile-clouds", "adv-filter", {"body": None}, {"body": None}),
+            ("mobile-clouds", "adv-filter", {"body": ""}, {"body": ""}),
+            ("picc-insurance", "homeInit",
+             {"data": {"startupPage": {"x": 1}, "templates": [
+                 {"name": "主轮播图"}, {"name": "我的保单"},
+                 {"name": "保险推荐位"}], "k": 1}},
+             {"data": {"startupPage": {}, "templates": [{"name": "我的保单"}],
+                       "k": 1}}),
+            ("picc-insurance", "myPageConfigList",
+             {"data": {"YFList": [1], "k": 1}}, {"data": {"YFList": [], "k": 1}}),
+            ("vgtime", "ad",
+             {"data": {"ad": {"x": 1}, "k": 1}}, {"data": {"ad": None, "k": 1}}),
+            ("vgtime", "ad", {"data": {"ad": 0}}, {"data": {"ad": 0}}),
+            ("vgtime", "ad", {}, {}),
+            ("weread", "readingstat", {"x": 1},
+             {"friendFinishReadingCount": 0, "markedStatus": 1,
+              "friendReadingCount": 0, "friendNotFollowingCount": 0,
+              "readingUsers": [], "recommendUsers": [], "isReading": 0,
+              "readingCount": 0, "finishReadingCount": 0,
+              "todayReadingCount": 0}),
+            ("weread", "readingStat", {"x": 1},
+             {"friendFinishReadingCount": 0, "mixReadingUsers": [],
+              "friendReadingCount": 0, "friendNotFollowingCount": 0,
+              "recommendUsers": [], "isReading": 0, "readingCount": 0,
+              "finishReadingCount": 0, "todayReadingCount": 0}),
+            ("weread", "chapterReview", {"x": 1},
+             {"synckey": 0, "shareCount": 0}),
+            ("weread", "review", {"x": 1},
+             {"refUsers": [], "hasMore": 0, "totalCount": 0, "removed": [],
+              "columns": [], "atUsers": [], "reviews": []}),
+            ("weread", "profile", {"showMedal": 1, "name": "n"},
+             {"showMedal": 0, "name": "n", "showReview": 0,
+              "canExchangeDay": 0, "exchangeMsg": ""}),
+            ("weread", "mobileSync", {"discover": True, "k": 1},
+             {"discover": False, "k": 1, "discoverFeed": 0, "browseUpdate": 0,
+              "notifCount": 0, "storyfeed": 0, "storyfeedUpdated": 0,
+              "readingExchange": 0, "friendReviewUpdate": 0}),
+        ]
+        for record_id, needle, payload, expected in cases:
+            with self.subTest(record=record_id, needle=needle):
+                self.assertEqual(
+                    expected,
+                    self._run_jq(self._jq_program(record_id, needle), payload),
+                )
+        # readerEntrance embeds the current epoch second, like the JS
+        # parseInt(new Date().getTime() / 1000).
+        import time
+
+        result = self._run_jq(self._jq_program("weread", "readerEntrance"), {})
+        self.assertEqual(0, result["hasGroup"])
+        self.assertLessEqual(abs(result["synckey"] - int(time.time())), 5)
+
+    def test_js_to_jq_converter_replaces_scripts_and_is_idempotent(self) -> None:
+        for record_id in sync.JS_TO_JQ_CONVERSIONS:
+            source = (ROOT / f"Rewrite/Sources/Apps/{record_id}.conf").read_text(
+                encoding="utf-8")
+            # Shipped source already converted: no script lines remain and
+            # postprocessing it again changes nothing.
+            self.assertNotIn("script-path=", source, record_id)
+            self.assertIn("[Body Rewrite]", source, record_id)
+            self.assertEqual(
+                source,
+                sync.postprocess_converted_source({"id": record_id}, source),
+                record_id,
+            )
+        # A fresh upstream-shaped source gets its script lines swapped for
+        # jq, MITM untouched, and an already-removed upstream script is
+        # not resurrected.
+        upstream = (
+            "[Script]\n"
+            "# vgTime\n"
+            "vgTime = type=http-response,pattern=^http:\\/\\/app02\\.vgtime"
+            "\\.com:8080\\/vgtime-app\\/api\\/v2\\/init\\/ad\\.json,"
+            "requires-body=1,script-path=https://example.com/js/vgtime.js\n"
+            "\n[MITM]\nhostname = %APPEND% app02.vgtime.com\n"
+        )
+        converted = sync.postprocess_converted_source({"id": "vgtime"}, upstream)
+        self.assertNotIn("script-path=", converted)
+        self.assertNotIn("[Script]", converted)
+        self.assertIn("http-response-jq", converted)
+        self.assertIn("hostname = %APPEND% app02.vgtime.com", converted)
+        self.assertEqual(
+            converted,
+            sync.postprocess_converted_source({"id": "vgtime"}, converted),
+        )
+        removed = "[MITM]\nhostname = %APPEND% app02.vgtime.com\n"
+        self.assertEqual(
+            removed,
+            sync.postprocess_converted_source({"id": "vgtime"}, removed),
+        )
+        # Umetrip needs request-header handling and must stay JS.
+        umetrip = (ROOT / "Rewrite/Sources/Apps/umetrip.conf").read_text(
+            encoding="utf-8")
+        self.assertIn("Umetrip_remove_ads.js", umetrip)
+
 
 if __name__ == "__main__":
     unittest.main()

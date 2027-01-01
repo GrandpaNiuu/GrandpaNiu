@@ -1,6 +1,12 @@
 # AI Maintenance Decisions
 
-Last updated: 2026-12-31 22:45 +08:00
+Last updated: 2027-01-01 11:15 +08:00
+
+### 2027-01-01 - Pure-JSON JS Scripts Are Converted To jq In The Converter
+
+Upstream response scripts that only delete/replace JSON fields or return a constant JSON body are converted to `http-response-jq` Body Rewrites with the identical URL pattern. The conversion table lives in the sync converter (`JS_TO_JQ_CONVERSIONS`) and fires only while the upstream script-path marker is present, so syncs neither reintroduce the JS nor resurrect upstream-removed scripts; a rename surfaces in the sync diff for re-audit. Scripts needing request headers, binary/protobuf bodies, arguments or generic dispatch stay JS.
+
+Reason: jq Body Rewrite avoids a JS engine invocation per response and removes remote script fetch/update-interval surface, without changing patterns, hosts or MITM scope.
 
 ### 2026-12-31 - Kelee DSL Is Converted, Unknown Shapes Fail Loudly, Xiaojukeji Payload Stays Embedded
 

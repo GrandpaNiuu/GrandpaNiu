@@ -1,6 +1,15 @@
 # GrandpaNiu Project State
 
-Last updated: 2026-12-31 23:20 +08:00
+Last updated: 2027-01-01 11:15 +08:00
+
+## 2027-01-01 JS -> jq Conversion (16 Scripts)
+
+- Converted 16 audited pure-JSON JS scripts to `http-response-jq` Body Rewrites with identical URL patterns/hosts/MITM: 12 WeChat mini-programs (企迈 kff nested-config UUID filter, EMS nested moduleJson 广告 filter, 小兔充充, 全家, 罗森, 茶颜悦色 image-URL replace, COCO, 青桔, 一点点, M Stand, T3, 古茗), mobile-clouds (2 endpoints), PICC (2), vgTime, WeRead (7 endpoint lines split from one script; readerEntrance uses jq `now|floor`).
+- Converter-level guard: `JS_TO_JQ_CONVERSIONS` in `scripts/sync_upstream_app_modules.py` postprocess swaps the script lines back to jq on every upstream sync (matched by script-path + endpoint marker, idempotent, does not resurrect upstream-removed scripts), so sync cannot reintroduce the JS.
+- Must stay JS: Umetrip (request-header handling), app-cleaner generic dispatcher, Bilibili/YouTube/Tieba protobuf & binary bodies, argument-gated and bundle scripts.
+- Metrics (Fusion): Script 41 -> 25, Body Rewrite 652 -> 674 (25 jq lines, 3 merged into the existing aggregated del(.data) line), MITM 1188 unchanged (hostname line byte-identical), module 2,783,629 -> 2,785,278 bytes (+1,649, jq inlined instead of remote script URLs).
+- Equivalence: fetched all 16 upstream scripts and ran 33 fixture cases JS-vs-jq (node harness) with identical output; regression fixtures added to tests (116 unit tests). Builder fusion --check, quality_gate and validate_repository passed. Generated outputs reverted for Module Factory.
+- Remaining risk: malformed/non-JSON bodies differ (JS throws/leaves body, jq del is a no-op or errors); Shadowrocket jq `now` support assumed from gojq dialect. Device spot-check the converted mini-programs, WeRead, PICC, mobile-clouds and vgTime home/splash pages.
 
 ## 2027-01-01 Performance Batch 2 (Core-API Cleaner Exclusions + Zhihu Dedupe)
 

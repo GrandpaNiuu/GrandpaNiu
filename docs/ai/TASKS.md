@@ -1,6 +1,14 @@
 # AI Maintenance Tasks
 
-Last updated: 2026-12-31 23:20 +08:00
+Last updated: 2027-01-01 11:15 +08:00
+
+## Current JS -> jq Conversion Task
+
+Status: implemented and locally validated; pending push and Module Factory output.
+
+Scope: 16 pure-JSON JS scripts converted to jq Body Rewrites at source + converter level; patterns/hosts/MITM unchanged; fixture equivalence tests added.
+
+Next task: device spot-check WeChat mini-programs （企迈/EMS/茶颜/古茗等）, WeRead, PICC, mobile-clouds, vgTime; watch first upstream sync diff for script renames.
 
 ## Current Performance Batch 2 Task
 

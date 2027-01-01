@@ -1,6 +1,10 @@
 # AI Maintenance Risk Log
 
-Last updated: 2026-12-31 22:55 +08:00
+Last updated: 2027-01-01 11:15 +08:00
+
+## 2027-01-01 JS -> jq Conversion Risk Note
+
+Risk level: low. Patterns/hosts/MITM unchanged; jq programs fixture-verified against the fetched JS (33 cases). Remaining risks: malformed-body behavior differs (JS throw vs jq no-op/error), Shadowrocket jq `now` dialect assumption for WeRead readerEntrance, and upstream script renames silently restoring JS until the sync diff is reviewed. Rollback: remove the JS_TO_JQ_CONVERSIONS entries and restore the five .conf sources from the previous commit.
 
 ## 2027-01-01 Performance Optimization Risk Note
 

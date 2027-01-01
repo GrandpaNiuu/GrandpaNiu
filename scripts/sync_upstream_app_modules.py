@@ -1551,6 +1551,248 @@ def inline_remote_jq_file(text: str) -> str:
     return "\n".join(lines).rstrip() + "\n"
 
 
+# JS -> jq conversions (2027-01-01): each upstream script below was fetched
+# and audited; it only deletes/replaces JSON fields (or returns a constant
+# JSON body), so an http-response-jq Body Rewrite with the identical URL
+# pattern is equivalent on well-formed responses and avoids a JS engine
+# invocation per response. Patterns, hosts and MITM scope are unchanged.
+# A conversion only fires while the upstream script line (matched by
+# script-path filename plus endpoint marker) is still present, so an
+# upstream removal is not resurrected and a rename shows up in sync diffs.
+# Scripts that need request headers, binary/protobuf bodies, arguments or
+# generic dispatch (Umetrip, app-cleaner, Bilibili protobuf, ...) stay JS.
+JS_TO_JQ_CONVERSIONS: dict[str, list[tuple[tuple[str, ...], list[str]]]] = {
+    "wechat-mini-programs": [
+        (
+            ("kff/kff.js",),
+            [
+                "# 企迈点单系统 webapi.qmai.cn,images.qmai.cn",
+                r"""http-response-jq ^https://webapi\.qmai\.cn/web/catering/design/homePage-Config '.data.config |= (fromjson | map(select((.id | contains("13502ede-f5fd-4d5c-90f5-f2454a30fda0") | not) and (.id | contains("c1caaf62-e91d-4040-b533-dab39c0fec13") | not) and (.id | contains("cc9d17ec-3ac5-494b-b82e-8d3c72c243d4") | not) and (.id | contains("7bef8fe9-0daf-46b3-a2b0-dd9fba49423f") | not) and (.id | contains("ff7e1263-d8d2-4f09-9947-d8c43c77bb10") | not) and (.id | contains("874197b4-fe93-4a80-a555-8df1bc7e8211") | not) and (.id | contains("0ba6a615-b7e9-48aa-afe7-329635385f2c") | not) and (.id | contains("a11b0e7d-a162-4802-ac71-21d98e8adddf") | not))) | tojson)'""",
+            ],
+        ),
+        (
+            ("ems/ems.js",),
+            [
+                "# EMS中国邮政物流速递 @TEAXS ump.ems.com.cn",
+                r"""http-response-jq ^https://ump\.ems\.com\.cn/new-generation-extend/redis/pageInfoByChannel '.info.moduleJson |= (fromjson | map(select(.moduleName | contains("广告") | not)) | tojson)'""",
+            ],
+        ),
+        (
+            ("xiaotucc/xiaotucc.js",),
+            [
+                "# 小兔充充 @TEAXS mapi.xiaotucc.com",
+                r"""http-response-jq ^https://mapi\.xiaotucc\.com/mall/main 'del(.data)'""",
+                r"""http-response-jq ^https://mapi\.xiaotucc\.com/main_page/index/getActivity 'del(.data.p3)'""",
+            ],
+        ),
+        (
+            ("FamilyMart/FamilyMart.js",),
+            [
+                "# 全家微会员 minifm.maxxipoint.com",
+                r"""http-response-jq ^https://minifm\.maxxipoint\.com/banner/list 'del(.data.topBanner)'""",
+            ],
+        ),
+        (
+            ("lawson/lawson.js",),
+            [
+                "# 罗森点点 lawsonapi.yorentown.com,plt.yorentown.com",
+                r"""http-response-jq ^https://lawsonapi\.yorentown\.com/area/sh-lawson/app/v1/home 'del(.data.homeButtonList,.data.dysmorphismPictureList)'""",
+            ],
+        ),
+        (
+            ("chayanyuese/chayanyuese_remove_ads.js",),
+            [
+                "# 茶颜悦色 miniapp.sexytea2013.com",
+                r"""http-response-jq ^https://miniapp\.sexytea2013\.com/cms/slot/queryByCodes\?codes=INDEX_TOP_BANNER 'del(.data.INDEX_SLOT_01,.data.INDEX_SLOT_02) | if (.data.INDEX_TOP_BANNER.contents | type) == "array" then .data.INDEX_TOP_BANNER.contents |= map(del(.bubble,.figure) | .value = "http://10.0.0.5:3100/isous/ProxyResource/raw/branch/main/Resource/Script/WexinMiniPrograms/chayanyuese/cyys1.jpg") else . end'""",
+            ],
+        ),
+        (
+            ("coco/coco.js",),
+            [
+                "# COCO点单 coco-com.e.verystar.net",
+                r"""http-response-jq ^https://coco-com\.e\.verystar\.net/v1/home/info 'del(.data.top_background_url,.data.bottom_banner_list)'""",
+            ],
+        ),
+        (
+            ("qingju/qingju.js",),
+            [
+                "# 滴滴青桔 htwkop.xiaojukeji.com",
+                r"""http-response-jq ^https://htwkop\.xiaojukeji\.com/gateway\?api=hm\.fa\.homeConfig 'del(.data.bannerInfoConfig)'""",
+            ],
+        ),
+        (
+            ("alittle-tea/alittle-tea.js",),
+            [
+                "# 一点点+ cappapi.alittle-tea.com,alittle-tea.oss-cn-shanghai.aliyuncs.com",
+                r"""http-response-jq ^https://cappapi\.alittle-tea\.com/open\?method=catering\.set\.ad 'del(.data)'""",
+            ],
+        ),
+        (
+            ("M_Stand/M_Stand.js",),
+            [
+                "# M Stand api.prod.dj.mstand.cn,api.prod.dj.mstand.cn",
+                r"""http-response-jq ^https://api\.prod\.dj\.mstand\.cn/scrm/mini/app/index/info 'del(.data.homeNewsAdv.jumpValue,.data.homeDineInAdv,.data.homePickupAdv,.data.nearbyShopInfo,.data.homeEventThemesAdv,.data.eventThemes,.data.homeRootAdv,.data.homeTopAdv,.data.homeDialogAdv,.data.homeBannerAdv,.data.homeCouponAdv,.data.homeCompanyAdv,.data.homeDeliveryAdv)'""",
+            ],
+        ),
+        (
+            ("T3/T3.js",),
+            [
+                "# T3出行 passenger.t3go.cn",
+                r"""http-response-jq ^https://passenger\.t3go\.cn/(solution\-|common\-)?(passenger\-)?(activity\-|app\-)?api/notoken/(trip/)?api/(home/|common/)?(v[1-3]/)?(ad/getNegativescreen|solution/passenger/open/getHomeMenu|leftmenu|getHomeInfoGlobal) 'del(.data)'""",
+            ],
+        ),
+        (
+            ("ming/ming.js",),
+            [
+                "# 古茗 newton.gumingnc.com",
+                r"""http-response-jq ^https://newton\.gumingnc\.com/newton-buyer/newton/buyer/(ump|touch|external/front) '.data = []'""",
+            ],
+        ),
+    ],
+    "mobile-clouds": [
+        (
+            ("mobileClouds_remove_ads.js", "getPushContent"),
+            [
+                "# 中国移动云盘开屏广告",
+                r"""http-response-jq ^https://jzts\.cmpassport\.com/personalized/getPushContent 'if (.data | type) == "array" then .data |= map(if (.actsList | type) == "array" then .actsList |= map((if (.putStartTime != null and .putStartTime != false and .putStartTime != "" and .putStartTime != 0) then .putStartTime = "2090-12-31 00:00:00.0" else . end) | (if (.putEndTime != null and .putEndTime != false and .putEndTime != "" and .putEndTime != 0) then .putEndTime = "2090-12-31 23:59:59.0" else . end) | (if (.adUrl != null and .adUrl != false and .adUrl != "" and .adUrl != 0) then .adUrl = "" else . end)) else . end) else . end'""",
+            ],
+        ),
+        (
+            ("mobileClouds_remove_ads.js", "adv-filter"),
+            [
+                "# 中国移动云盘广告组件",
+                r"""http-response-jq ^https://ad\.mcloud\.139\.com/advertapi/adv-filter/ 'if (.body == null or .body == false or .body == "") then . elif (.body | type) == "array" and (.body | length) > 0 then .body |= map(select(.adposname as $name | ["APP-启动页","APP-我的-底部卡片","APP-我的-悬浮窗","APP-我的-文字链","APP-我的-活动推广专区","APP-相册上传界面-banner","APP-首页-云朵中心卡片"] | index($name) | not)) else .body = {} end'""",
+            ],
+        ),
+    ],
+    "picc-insurance": [
+        (
+            ("PICC_Insurance_remove_ads.js", "homeInit"),
+            [
+                "# 主页推广",
+                r"""http-response-jq ^https://zgrb\.epicc\.com\.cn/G-HAPP/a/config/homeInit/v3 '.data.startupPage = {} | .data.templates |= map(select((.name | test("主轮播图|保险推荐|专享|腰封轮播图|浮标配置|二楼营销位|首页主题")) | not))'""",
+            ],
+        ),
+        (
+            ("PICC_Insurance_remove_ads.js", "myPageConfigList"),
+            [
+                "# 我的页面",
+                r"""http-response-jq ^https://zgrb\.epicc\.com\.cn/G-HAPP/mpageconfig/myPageConfigList/v3 '.data.YFList = []'""",
+            ],
+        ),
+    ],
+    "vgtime": [
+        (
+            ("vgtime.js",),
+            [
+                "# vgTime 开屏广告",
+                r"""http-response-jq ^http:\/\/app02\.vgtime\.com:8080\/vgtime-app\/api\/v2\/init\/ad\.json 'if (.data | type) == "object" and .data.ad != null and .data.ad != false and .data.ad != "" and .data.ad != 0 then .data.ad = null else . end'""",
+            ],
+        ),
+    ],
+    "weread": [
+        (
+            ("weread.js",),
+            [
+                "# 微信阅读精简",
+                r"""http-response-jq https:\/\/i\.weread\.qq\.com\/book\/readingstat '{friendFinishReadingCount:0,markedStatus:1,friendReadingCount:0,friendNotFollowingCount:0,readingUsers:[],recommendUsers:[],isReading:0,readingCount:0,finishReadingCount:0,todayReadingCount:0}'""",
+                r"""http-response-jq https:\/\/i\.weread\.qq\.com\/book\/readingStat '{friendFinishReadingCount:0,mixReadingUsers:[],friendReadingCount:0,friendNotFollowingCount:0,recommendUsers:[],isReading:0,readingCount:0,finishReadingCount:0,todayReadingCount:0}'""",
+                r"""http-response-jq https:\/\/i\.weread\.qq\.com\/book\/chapterReview '{synckey:0,shareCount:0}'""",
+                r"""http-response-jq https:\/\/i\.weread\.qq\.com\/groups\/readerEntrance '{synckey:(now | floor),hasGroup:0}'""",
+                r"""http-response-jq https:\/\/i\.weread\.qq\.com\/review\/list '{refUsers:[],hasMore:0,totalCount:0,removed:[],columns:[],atUsers:[],reviews:[]}'""",
+                r"""http-response-jq https:\/\/i\.weread\.qq\.com\/user\/profile '.showMedal = 0 | .showReview = 0 | .canExchangeDay = 0 | .exchangeMsg = ""'""",
+                r"""http-response-jq https:\/\/i\.weread\.qq\.com\/mobileSync '.discover = false | .discoverFeed = 0 | .browseUpdate = 0 | .notifCount = 0 | .storyfeed = 0 | .storyfeedUpdated = 0 | .readingExchange = 0 | .friendReviewUpdate = 0'""",
+            ],
+        ),
+    ],
+}
+
+
+def apply_js_to_jq_conversions(record_id: str, text: str) -> str:
+    """Swap audited pure-JSON JS scripts for equivalent jq Body Rewrites."""
+    conversions = JS_TO_JQ_CONVERSIONS.get(record_id)
+    if not conversions:
+        return text
+    lines = text.splitlines()
+    additions: list[str] = []
+    matched = False
+    for markers, jq_lines in conversions:
+        hits = [
+            index
+            for index, line in enumerate(lines)
+            if "script-path=" in line
+            and not line.lstrip().startswith("#")
+            and all(marker in line for marker in markers)
+        ]
+        if not hits:
+            continue
+        matched = True
+        drop: set[int] = set()
+        for index in hits:
+            drop.add(index)
+            # Drop the comment block directly above the script line; the
+            # jq replacement carries its own label comment.
+            above = index - 1
+            while above >= 0 and lines[above].lstrip().startswith("#"):
+                drop.add(above)
+                above -= 1
+        lines = [line for index, line in enumerate(lines) if index not in drop]
+        for jq_line in jq_lines:
+            if jq_line not in lines and jq_line not in additions:
+                additions.append(jq_line)
+    if not matched:
+        return text
+    if additions:
+        lines = _insert_body_rewrite_lines(lines, additions)
+    lines = _drop_empty_section(lines, "Script")
+    return re.sub(r"\n{3,}", "\n\n", "\n".join(lines)).rstrip() + "\n"
+
+
+def _section_bounds(lines: list[str], section: str) -> tuple[int, int] | None:
+    start = None
+    for index, line in enumerate(lines):
+        match = SECTION_RE.match(line)
+        if not match:
+            continue
+        name = SECTION_ALIASES.get(match.group(1).lower(), match.group(1))
+        if start is not None:
+            return start, index
+        if name == section:
+            start = index
+    if start is not None:
+        return start, len(lines)
+    return None
+
+
+def _insert_body_rewrite_lines(lines: list[str], additions: list[str]) -> list[str]:
+    bounds = _section_bounds(lines, "Body Rewrite")
+    if bounds is not None:
+        _, end = bounds
+        while end > 0 and not lines[end - 1].strip():
+            end -= 1
+        return lines[:end] + additions + lines[end:]
+    for section in ("Script", "MITM"):
+        bounds = _section_bounds(lines, section)
+        if bounds is not None:
+            start, _ = bounds
+            return (
+                lines[:start]
+                + ["[Body Rewrite]", *additions, ""]
+                + lines[start:]
+            )
+    return lines + ["", "[Body Rewrite]", *additions]
+
+
+def _drop_empty_section(lines: list[str], section: str) -> list[str]:
+    bounds = _section_bounds(lines, section)
+    if bounds is None:
+        return lines
+    start, end = bounds
+    if any(line.strip() for line in lines[start + 1 : end]):
+        return lines
+    return lines[:start] + lines[end:]
+
+
 def postprocess_converted_source(record: dict[str, Any], text: str) -> str:
     # Shadowrocket/JS regex has no atomic groups; upstream (?>...) breaks
     # the whole aggregated pattern, so normalize to a non-capturing group.
@@ -1561,6 +1803,7 @@ def postprocess_converted_source(record: dict[str, Any], text: str) -> str:
         text = "\n".join(
             line for line in text.splitlines() if "JDHttpToolKit" not in line
         ) + "\n"
+    text = apply_js_to_jq_conversions(str(record.get("id")), text)
     text = inline_remote_jq_file(text)
     text = inline_remote_map_local_data(text)
     if str(record.get("id")) == "bilibili":
