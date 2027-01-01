@@ -48,6 +48,7 @@ jobs:
           REPO: ${{ github.repository }}
         run: |
           gh label create automation-failure --repo "$REPO" --description "Automated workflow failure" --color D73A4A || true
+          gh label create automation-escalated --repo "$REPO" --description "Automation failure open >72h or 3+ consecutive failures" --color B60205 || true
 
       - name: Open or update failure issue
         env:
@@ -116,6 +117,21 @@ jobs:
           if [ -n "$EXISTING" ]; then
             gh issue comment "$EXISTING" --repo "$REPO" --body-file "$BODY_FILE"
             echo "Updated existing issue #$EXISTING"
+            # Escalation: an automation failure must never sit unnoticed for
+            # months again (Oct-Dec 2026 outage). Escalate once when the
+            # issue is >72h old or has 3+ failure updates.
+            META=$(gh issue view "$EXISTING" --repo "$REPO" --json createdAt,comments,labels)
+            CREATED=$(echo "$META" | python3 -c "import json,sys;print(json.load(sys.stdin)['createdAt'])")
+            COMMENTS=$(echo "$META" | python3 -c "import json,sys;print(len(json.load(sys.stdin)['comments']))")
+            ESCALATED=$(echo "$META" | python3 -c "import json,sys;print(any(l['name']=='automation-escalated' for l in json.load(sys.stdin)['labels']))")
+            AGE_H=$(python3 -c "import datetime; c=datetime.datetime.fromisoformat('$CREATED'.replace('Z','+00:00')); print(int((datetime.datetime.now(datetime.timezone.utc)-c).total_seconds()//3600))")
+            if [ "$ESCALATED" != "True" ] && { [ "$AGE_H" -ge 72 ] || [ "$COMMENTS" -ge 3 ]; }; then
+              gh issue edit "$EXISTING" --repo "$REPO" --add-label automation-escalated
+              gh issue comment "$EXISTING" --repo "$REPO" --body "## ⚠️ Escalated: automation failure needs human attention
+
+          This failure has been open ${AGE_H}h with ${COMMENTS} failure updates. Per docs/FAILURE_RUNBOOK.md: check the failure artifact on the latest run, fix the root cause (do not weaken gates to force green), and confirm a scheduled (not only manual) green run before closing."
+              echo "Escalated issue #$EXISTING (age ${AGE_H}h, comments ${COMMENTS})"
+            fi
           else
             gh issue create --repo "$REPO" --title "$TITLE" --body-file "$BODY_FILE" --label automation-failure
             echo "Created new failure issue"
