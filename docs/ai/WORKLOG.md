@@ -2612,3 +2612,11 @@ User asked whether the 7 local-source modules plus YouTube have updates; apply s
 - Commands: tag SHA resolution via API, branch compare API, unittest (118 OK), validate_repository, YAML parse, git diff --check.
 - Risks: workflow/dependabot files need browser landing (connector 403 on .github/workflows); branch deletion + description/topics + protection need browser. Escalation logic untested live until first real failure issue ages.
 - Self-review: narrow, no gate weakened, freshness verified already present. Next: land via browser, delete 10 contained branches, set description/topics.
+
+## 2027-01-01 False-positive issues #255/#256 closed
+
+- Task summary: owner real-device retest confirmed JD loading and Bilibili vertical playback normal after fixes 3505a57 and 7eb6e28.
+- Action: posted Chinese replies thanking reporter haohaoget (switch experiment located #256), explaining root causes/fixes, inviting reopen with logs; closed both as completed via GitHub connector. Verified both closed, no open issues remain.
+- Files: docs/ai/TASKS.md, docs/ai/WORKLOG.md (records only).
+- Risks: reporter device not retested; reopen path documented in issue replies.
+- Self-review: closure based on owner retest per earlier decision to wait for retest results before posting.

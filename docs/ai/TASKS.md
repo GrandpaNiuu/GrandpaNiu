@@ -69,7 +69,7 @@ Next task: Action SHA pinning + Dependabot, branch ruleset with bot bypass, CHAN
 
 ## Current False-Positive Fix Task (#255, #256)
 
-Status: implemented and locally validated; pending Module Factory output and reporter retest.
+Status: closed 2027-01-01. Owner real-device retest confirmed JD and Bilibili vertical playback normal; replies posted and issues #255/#256 closed as completed.
 
 Scope:
 
@@ -77,7 +77,7 @@ Scope:
 - Remove JD main API from generic app-cleaner coverage; keep JD dedicated scripts.
 - Add regression tests for both defaults; update records and risk log.
 
-Next task: ask reporter to retest latest Fusion; if JD still slow, investigate basicConfig httpdns rewrite with logs.
+Next task: none. JD httpdns-off rewrite also removed in 7eb6e28. Reopen only with new logs if symptoms recur.
 
 ## Current Kelee Hub DSL Sync Task
 
