@@ -2,6 +2,16 @@
 
 Last updated: 2027-01-01 11:45 +08:00
 
+## 2027-01-01 Short-Term Governance + Anti-Silent-Failure
+
+- All GitHub Actions pinned to full commit SHAs with version comments (checkout/configure-pages/deploy-pages/setup-node v5, setup-python v6, upload-artifact/upload-pages-artifact v4; SHAs verified against live tags). `.github/dependabot.yml` weekly github-actions updates, validated by PR CI.
+- Escalation in workflow-failure-issue: failure issue open >72h or 3+ failure updates gets `automation-escalated` label + escalation comment (once). Watchdog freshness already enforced (daily 40h, watchdog 48h non-blocking self-check); verified, no gap.
+- `docs/FAILURE_RUNBOOK.md`: layered anti-silent-failure design (rollback, artifacts, freshness, auto issue, escalation, Gmail summary, badges) + response steps. README: sync/watchdog badges, update/rollback/uninstall section, CHANGELOG link. CHANGELOG backfilled for 2026-12-31/2027-01-01. CONTRIBUTING aligned to Fusion single entry.
+- Stale branches: 10 fully-contained in main (ahead 0) safe to delete; 6 diverged kept (cleanup/remove-legacy-profile-mode +41, fix/fusion-governance-validation +6, refactor/automated-quality-gate +1, restore/before-toutiao-test x3 +1) pending owner review.
+- Branch protection: not enabled — required checks on direct pushes would block daily github-actions bot commits; PR CI already gates PRs. Revisit with ruleset bypass for the Actions app if desired.
+- Validation: 118 tests, validate_repository, YAML parse all workflows + dependabot, git diff --check.
+
+
 ## 2027-01-01 LOWERTOP Cleaner Handoff
 
 - `cleaner` module syncs daily from LOWERTOP/Shadowrocket-First; exclusions (getui/gepush, alipay open-track, shopee sign-in tracker, Xiaoyi config rewrite, duplicate Pinterest jq) live in `postprocess_cleaner_source` in the sync converter - do not re-add those lines to cleaner.conf by hand, sync drops them.

@@ -1,0 +1,9 @@
+# Weekly update PRs for pinned GitHub Actions SHAs (supply-chain hygiene).
+# PR CI validates each bump; merge after green.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 5

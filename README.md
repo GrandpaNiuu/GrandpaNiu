@@ -17,6 +17,12 @@
   <a href="https://github.com/GrandpaNiuu/GrandpaNiu/actions/workflows/repository-health.yml">
     <img src="https://github.com/GrandpaNiuu/GrandpaNiu/actions/workflows/repository-health.yml/badge.svg" />
   </a>
+  <a href="https://github.com/GrandpaNiuu/GrandpaNiu/actions/workflows/upstream-app-module-sync.yml">
+    <img src="https://github.com/GrandpaNiuu/GrandpaNiu/actions/workflows/upstream-app-module-sync.yml/badge.svg" />
+  </a>
+  <a href="https://github.com/GrandpaNiuu/GrandpaNiu/actions/workflows/daily-schedule-watchdog.yml">
+    <img src="https://github.com/GrandpaNiuu/GrandpaNiu/actions/workflows/daily-schedule-watchdog.yml/badge.svg" />
+  </a>
 </p>
 
 ---
@@ -221,3 +227,13 @@ Android 构建现在会从 iOS/Fusion 源文件中提取可安全迁移的 `[Rul
 * `Android-Ad-SDK-Compatible-Reject`：从 `Rules/aggressive-ads.list` 中抽取明确广告 SDK / 广告网络域名，跳过宽泛关键词、URL 正则、登录、支付、银行、视频播放和 CDN 保护链路。
 
 脚本、MITM、Body Rewrite、Header Rewrite、Map Local、登录、支付、银行、验证码、视频播放、图片/CDN 保护链路不会直接迁移到 Android 拦截规则中。
+
+
+---
+
+## 🔄 更新、回滚与卸载
+
+- **更新**：模块由 GitHub Actions 每日自动构建（上游同步 01:19、watchdog 04:30，北京时间，实际可能延迟数小时）。在 Shadowrocket / Surge 里对模块执行更新即可拿到最新版；上方徽章可查看同步与 watchdog 是否健康。
+- **回滚**：更新后出现白屏/误伤，先在 App 里禁用本模块确认是否恢复；恢复说明是本模块问题，可到仓库历史提交中找到上一个 `Build module factory outputs` 提交，导入该提交的 `Ronghemokuai.sgmodule` 原始链接临时回滚，并开 issue 反馈（附 App 版本与出问题的时间）。
+- **卸载**：在 Shadowrocket / Surge 模块列表中删除本模块即可；本模块不修改系统设置，删除后重启 App 即完全恢复。MITM 证书如不再使用，可在系统设置中一并移除信任。
+- **变更记录**：见 [CHANGELOG.md](CHANGELOG.md)；自动化失败处理流程见 [docs/FAILURE_RUNBOOK.md](docs/FAILURE_RUNBOOK.md)。

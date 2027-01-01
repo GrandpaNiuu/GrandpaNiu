@@ -14,19 +14,16 @@ Do not maintain generated module files by hand. Update source files first:
 
 Then rebuild and validate generated outputs.
 
-## Stable Boundary
+## Fusion Boundary
 
-- `GrandpaNiu / Ronghemokuai.sgmodule` is the default Stable build.
-- `Stable Plus` is a testing profile and must not be merged into Stable as a whole.
-- `Lite` is for low-power use and troubleshooting.
-- `Full` is for temporary gap checks only and should not be used long term.
-
-Only one version should be enabled at a time.
+- `Ronghemokuai.sgmodule` (Fusion) is the single public module entry. There is no Stable / Stable Plus / Lite / Full version line anymore; `Release/Module.sgmodule` is a compatibility alias, and `Release/Modules/` per-app modules are diagnostic only.
+- Candidate rules go to `Rewrite/Sources/Candidates/` first; rejected ones to `Rewrite/Sources/Rejected/`.
+- Never enable Fusion together with a legacy Stable copy.
 
 ## Rules
 
 - Add low-risk rules to the appropriate source layer.
-- High-risk rules involving images, CDN, HTTPDNS, login, payment, verification, banking, WeChat media, or mini-program resources must stay in manual review or Stable Plus testing first.
+- High-risk rules involving images, CDN, HTTPDNS, login, payment, verification, banking, WeChat media, or mini-program resources must stay in manual review or candidate testing first.
 - Do not delete rules in bulk. Prefer comment, report, and rollbackable changes.
 - Do not use short links, mirror sites, ghproxy, or unknown rule sources as formal sources.
 
@@ -42,7 +39,7 @@ Only one version should be enabled at a time.
 Run these before submitting changes:
 
 ```bash
-python3 scripts/build_module.py --build --profile stable
+python3 scripts/build_module.py --build --profile fusion --release --check
 python3 scripts/factory_finalize.py --sync-root
 python3 scripts/build_release_variants.py
 python3 scripts/validate_repository.py
@@ -61,7 +58,7 @@ node --check Scripts/app-cleaner.js
 Update or generate reports that match the change:
 
 - source, scope, affected App, rollback path
-- whether Stable is affected
+- whether Fusion is affected
 - whether manual device testing is required
 - whether the result is tested, untested, or manual-review
 

@@ -1,5 +1,16 @@
 # Changelog
 
+## 2027-01-01 automation recovery, false-positive fixes, performance
+
+- Recovered the Oct-Dec 2026 automation outage: kelee upstream migrated to the hub Loon DSL format on 2026-10-02 and the sync converter silently produced invalid Shadowrocket lines; converter now supports the full hub DSL, unknown DSL is counted and reported, never passed through verbatim.
+- Fixed watchdog self-lock: its own past failures are non-blocking warnings; strict check still blocks on other stale/failed workflows (40h freshness, watchdog 48h).
+- JD (#255) and Bilibili (#256) false positives: removed `api.m.jd.com` from the generic app-cleaner, stopped disabling JD HTTPDNS, removed duplicated basicConfig rewrites; Bilibili comment-preload script default off (opt-in via argument). Awaiting device retest.
+- CI hardening: failure artifacts (30-day retention) for sync/watchdog/Module Factory, job timeouts on all workflows, read-only PR CI.
+- Module audit: removed no-op flightradar24 and dead NetEase scripts, restored crunchyroll body rewrite, removed Spotify module entirely per owner decision, absorbed only low-risk Meituan Shark ad-domain rules.
+- Performance: Body Rewrite delpaths compaction (1447 -> 654), app-cleaner host anchoring and core-API exclusions, Zhihu dedupe, invalid atomic-group regex normalization.
+- Converted 16 pure-JSON JS scripts to jq Body Rewrites (Script 41 -> 25) with fixture equivalence tests; admitted LOWERTOP Cleaner safe subset with daily upstream auto-sync and converter-enforced exclusions (push/payment/sign-in/config).
+- Governance: GitHub Actions pinned to full SHAs, Dependabot weekly, automation-failure escalation after 72h/3 failures, failure runbook.
+
 ## v1.3 governance and health reports - 2026-05-30
 
 - Strengthened daily module validation.

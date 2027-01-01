@@ -2604,3 +2604,11 @@ User asked whether the 7 local-source modules plus YouTube have updates; apply s
 - Fix: restored condition lines without Spotify (`{"YouTube", "知乎"}`), preserving removal intent.
 - Validation: py_compile file + compileall scripts/tools/Generator/tests OK; scripts/quality_gate.py passed; Builder fusion --check ran; 107 unit tests OK; validate_repository passed (inside quality gate). Generated outputs reverted.
 - Self-review: removal edits must py_compile every touched script before push; compileall now verified across repo.
+
+## 2027-01-01 Short-term governance + anti-silent-failure
+
+- Task: SHA pinning, Dependabot, escalation, runbook, CHANGELOG/README/CONTRIBUTING, stale-branch audit. Branch main, clean start c04fdd7.
+- Files: 12 workflows (SHA pins; workflow-failure-issue escalation), .github/dependabot.yml, docs/FAILURE_RUNBOOK.md, README.md, CHANGELOG.md, CONTRIBUTING.md, records.
+- Commands: tag SHA resolution via API, branch compare API, unittest (118 OK), validate_repository, YAML parse, git diff --check.
+- Risks: workflow/dependabot files need browser landing (connector 403 on .github/workflows); branch deletion + description/topics + protection need browser. Escalation logic untested live until first real failure issue ages.
+- Self-review: narrow, no gate weakened, freshness verified already present. Next: land via browser, delete 10 contained branches, set description/topics.
