@@ -2067,7 +2067,7 @@
       "file": "Release/Modules/mobile-clouds.sgmodule",
       "source": "Rewrite/Sources/Apps/mobile-clouds.conf",
       "capability": "deep",
-      "sections": "Script:2, MITM:1",
+      "sections": "Body Rewrite:2, MITM:1",
       "raw_url": "https://raw.githubusercontent.com/GrandpaNiuu/GrandpaNiu/main/Release/Modules/mobile-clouds.sgmodule"
     },
     {
@@ -2307,7 +2307,7 @@
       "file": "Release/Modules/picc-insurance.sgmodule",
       "source": "Rewrite/Sources/Apps/picc-insurance.conf",
       "capability": "deep",
-      "sections": "URL Rewrite:3, Script:2, MITM:1",
+      "sections": "URL Rewrite:3, Body Rewrite:2, MITM:1",
       "raw_url": "https://raw.githubusercontent.com/GrandpaNiuu/GrandpaNiu/main/Release/Modules/picc-insurance.sgmodule"
     },
     {
@@ -2891,7 +2891,7 @@
       "file": "Release/Modules/vgtime.sgmodule",
       "source": "Rewrite/Sources/Apps/vgtime.conf",
       "capability": "deep",
-      "sections": "Script:1",
+      "sections": "Body Rewrite:1",
       "raw_url": "https://raw.githubusercontent.com/GrandpaNiuu/GrandpaNiu/main/Release/Modules/vgtime.sgmodule"
     },
     {
@@ -2939,7 +2939,7 @@
       "file": "Release/Modules/wechat-mini-programs.sgmodule",
       "source": "Rewrite/Sources/Apps/wechat-mini-programs.conf",
       "capability": "deep",
-      "sections": "Rule:6, URL Rewrite:112, Body Rewrite:6, Script:12, MITM:1",
+      "sections": "Rule:6, URL Rewrite:112, Body Rewrite:19, MITM:1",
       "raw_url": "https://raw.githubusercontent.com/GrandpaNiuu/GrandpaNiu/main/Release/Modules/wechat-mini-programs.sgmodule"
     },
     {
@@ -2971,7 +2971,7 @@
       "file": "Release/Modules/weread.sgmodule",
       "source": "Rewrite/Sources/Apps/weread.conf",
       "capability": "deep",
-      "sections": "Script:1, MITM:1",
+      "sections": "Body Rewrite:7, MITM:1",
       "raw_url": "https://raw.githubusercontent.com/GrandpaNiuu/GrandpaNiu/main/Release/Modules/weread.sgmodule"
     },
     {

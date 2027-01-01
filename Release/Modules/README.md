@@ -257,7 +257,7 @@ Capability is derived from static sections and does not certify runtime effectiv
 | GrandpaNiu 米家 Source | `mijia.sgmodule` | `Rewrite/Sources/Apps/mijia.conf` | rewrite | Rule:1, URL Rewrite:2, MITM:1 |
 | GrandpaNiu MIX Source | `mix.sgmodule` | `Rewrite/Sources/Apps/mix.conf` | rewrite | URL Rewrite:1, MITM:1 |
 | GrandpaNiu 漫客栈 Source | `mkz.sgmodule` | `Rewrite/Sources/Apps/mkz.conf` | deep | URL Rewrite:4, Script:1, MITM:1 |
-| GrandpaNiu 中国移动云盘 Source | `mobile-clouds.sgmodule` | `Rewrite/Sources/Apps/mobile-clouds.conf` | deep | Script:2, MITM:1 |
+| GrandpaNiu 中国移动云盘 Source | `mobile-clouds.sgmodule` | `Rewrite/Sources/Apps/mobile-clouds.conf` | deep | Body Rewrite:2, MITM:1 |
 | GrandpaNiu 萌娘百科 Source | `moe-girl-wiki.sgmodule` | `Rewrite/Sources/Apps/moe-girl-wiki.conf` | rewrite | URL Rewrite:3, MITM:1 |
 | GrandpaNiu Moji Weather Source | `moji-weather.sgmodule` | `Rewrite/Sources/Apps/moji-weather.conf` | deep | URL Rewrite:1, Body Rewrite:1, Map Local:5, MITM:1 |
 | GrandpaNiu 猫扑 (Mop) Source | `mop.sgmodule` | `Rewrite/Sources/Apps/mop.conf` | rule | Rule:2 |
@@ -287,7 +287,7 @@ Capability is derived from static sections and does not certify runtime effectiv
 | GrandpaNiu Photoable Source | `photoable.sgmodule` | `Rewrite/Sources/Apps/photoable.conf` | rule | Rule:2 |
 | GrandpaNiu 皮皮搞笑 Source | `pi-pi-gao-xiao.sgmodule` | `Rewrite/Sources/Apps/pi-pi-gao-xiao.conf` | rewrite | URL Rewrite:1, MITM:1 |
 | GrandpaNiu 皮皮虾 Source | `pi-pi-xia.sgmodule` | `Rewrite/Sources/Apps/pi-pi-xia.conf` | deep | URL Rewrite:3, Body Rewrite:2, MITM:1 |
-| GrandpaNiu 中国人保 Source | `picc-insurance.sgmodule` | `Rewrite/Sources/Apps/picc-insurance.conf` | deep | URL Rewrite:3, Script:2, MITM:1 |
+| GrandpaNiu 中国人保 Source | `picc-insurance.sgmodule` | `Rewrite/Sources/Apps/picc-insurance.conf` | deep | URL Rewrite:3, Body Rewrite:2, MITM:1 |
 | GrandpaNiu Pinterest Source | `pinterest.sgmodule` | `Rewrite/Sources/Apps/pinterest.conf` | deep | Body Rewrite:2, MITM:1 |
 | GrandpaNiu PPTV Source | `pptv.sgmodule` | `Rewrite/Sources/Apps/pptv.conf` | rule | Rule:14 |
 | GrandpaNiu 朴朴超市 Source | `pu-pu-mall.sgmodule` | `Rewrite/Sources/Apps/pu-pu-mall.conf` | deep | URL Rewrite:2, Script:6, MITM:1 |
@@ -360,17 +360,17 @@ Capability is derived from static sections and does not certify runtime effectiv
 | GrandpaNiu 腾讯文档 Source | `txdocs.sgmodule` | `Rewrite/Sources/Apps/txdocs.conf` | rewrite | URL Rewrite:2, MITM:1 |
 | GrandpaNiu Uki Source | `uki.sgmodule` | `Rewrite/Sources/Apps/uki.conf` | deep | URL Rewrite:6, Script:4, MITM:1 |
 | GrandpaNiu 掌上无畏契约 Source | `valorant-bible.sgmodule` | `Rewrite/Sources/Apps/valorant-bible.conf` | rewrite | URL Rewrite:3, MITM:1 |
-| GrandpaNiu vgTime Source | `vgtime.sgmodule` | `Rewrite/Sources/Apps/vgtime.conf` | deep | Script:1 |
+| GrandpaNiu vgTime Source | `vgtime.sgmodule` | `Rewrite/Sources/Apps/vgtime.conf` | deep | Body Rewrite:1 |
 | GrandpaNiu 萤石云视频 Source | `video-go.sgmodule` | `Rewrite/Sources/Apps/video-go.conf` | rewrite | URL Rewrite:6, MITM:1 |
 | GrandpaNiu 挖财记账 Source | `wa-cai-ji-zhang.sgmodule` | `Rewrite/Sources/Apps/wa-cai-ji-zhang.conf` | rewrite | URL Rewrite:3, MITM:1 |
 | GrandpaNiu 华尔街见闻 Source | `wall-street-cn.sgmodule` | `Rewrite/Sources/Apps/wall-street-cn.conf` | rewrite | URL Rewrite:2, MITM:1 |
 | GrandpaNiu 沃尔玛 Source | `walmart.sgmodule` | `Rewrite/Sources/Apps/walmart.conf` | deep | URL Rewrite:3, Body Rewrite:1, MITM:1 |
 | GrandpaNiu 华数TV Source | `wasu-tv.sgmodule` | `Rewrite/Sources/Apps/wasu-tv.conf` | rule | Rule:8 |
-| GrandpaNiu 微信小程序 Source | `wechat-mini-programs.sgmodule` | `Rewrite/Sources/Apps/wechat-mini-programs.conf` | deep | Rule:6, URL Rewrite:112, Body Rewrite:6, Script:12, MITM:1 |
+| GrandpaNiu 微信小程序 Source | `wechat-mini-programs.sgmodule` | `Rewrite/Sources/Apps/wechat-mini-programs.conf` | deep | Rule:6, URL Rewrite:112, Body Rewrite:19, MITM:1 |
 | GrandpaNiu 微信公众号 Source | `wechat-official-accounts.sgmodule` | `Rewrite/Sources/Apps/wechat-official-accounts.conf` | rewrite | Rule:1, URL Rewrite:2, MITM:1 |
 | GrandpaNiu 微博轻享版 Source | `weibo-intl.sgmodule` | `Rewrite/Sources/Apps/weibo-intl.conf` | deep | URL Rewrite:4, Body Rewrite:10, MITM:1 |
 | GrandpaNiu 微脉圈 Source | `weimai.sgmodule` | `Rewrite/Sources/Apps/weimai.conf` | deep | Body Rewrite:2, MITM:1 |
-| GrandpaNiu WeRead Source | `weread.sgmodule` | `Rewrite/Sources/Apps/weread.conf` | deep | Script:1, MITM:1 |
+| GrandpaNiu WeRead Source | `weread.sgmodule` | `Rewrite/Sources/Apps/weread.conf` | deep | Body Rewrite:7, MITM:1 |
 | GrandpaNiu 威锋 Source | `wpforum.sgmodule` | `Rewrite/Sources/Apps/wpforum.conf` | deep | URL Rewrite:1, Body Rewrite:1, MITM:1 |
 | GrandpaNiu WPS Source | `wps.sgmodule` | `Rewrite/Sources/Apps/wps.conf` | rewrite | URL Rewrite:3, MITM:1 |
 | GrandpaNiu 无他相机 Source | `wuta-camera.sgmodule` | `Rewrite/Sources/Apps/wuta-camera.conf` | deep | Body Rewrite:2, MITM:1 |

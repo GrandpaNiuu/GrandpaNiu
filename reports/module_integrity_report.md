@@ -11,7 +11,7 @@
 | Root / Release 内容一致 | 通过 |
 | 重复 section | 无 |
 | 重复 active rule / rewrite / script / MITM line | 无 |
-| Script 入口数 | 41 |
+| Script 入口数 | 25 |
 | MITM hostname 数 | 1188 |
 
 ## Section 规模
@@ -21,9 +21,9 @@
 | `Rule` | 1201 |
 | `URL Rewrite` | 40 |
 | `Header Rewrite` | 1 |
-| `Body Rewrite` | 652 |
+| `Body Rewrite` | 674 |
 | `Map Local` | 37 |
-| `Script` | 41 |
+| `Script` | 25 |
 | `MITM` | 1 |
 
 ## 规则源

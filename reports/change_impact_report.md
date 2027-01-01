@@ -1,15 +1,20 @@
 # 变更影响报告
 
-- 生成时间：2027-01-01 10:35:01 +0800
+- 生成时间：2027-01-01 11:17:16 +0800
 - 变更识别模式：git diff HEAD~1..HEAD (committed-change mode)
 
 ## 本次修改文件
 
-- `Rewrite/Sources/Apps/jd.conf`
-- `Rewrite/Sources/Apps/si-ji-xian-shang-ying-shi.conf`
-- `Rewrite/Sources/Body-Rewrite.conf`
-- `Scripts/app-cleaner-active.conf`
-- `Scripts/app-cleaner.js`
+- `AI_HANDOFF.md`
+- `PROJECT_STATE.md`
+- `Rewrite/Sources/Apps/mobile-clouds.conf`
+- `Rewrite/Sources/Apps/picc-insurance.conf`
+- `Rewrite/Sources/Apps/vgtime.conf`
+- `Rewrite/Sources/Apps/wechat-mini-programs.conf`
+- `Rewrite/Sources/Apps/weread.conf`
+- `docs/ai/DECISIONS.md`
+- `docs/ai/RISK_LOG.md`
+- `docs/ai/TASKS.md`
 - `docs/ai/WORKLOG.md`
 - `scripts/sync_upstream_app_modules.py`
 - `tests/test_app_source_conversion.py`
@@ -24,11 +29,16 @@
 
 ## 修改文件
 
-- `Rewrite/Sources/Apps/jd.conf`
-- `Rewrite/Sources/Apps/si-ji-xian-shang-ying-shi.conf`
-- `Rewrite/Sources/Body-Rewrite.conf`
-- `Scripts/app-cleaner-active.conf`
-- `Scripts/app-cleaner.js`
+- `AI_HANDOFF.md`
+- `PROJECT_STATE.md`
+- `Rewrite/Sources/Apps/mobile-clouds.conf`
+- `Rewrite/Sources/Apps/picc-insurance.conf`
+- `Rewrite/Sources/Apps/vgtime.conf`
+- `Rewrite/Sources/Apps/wechat-mini-programs.conf`
+- `Rewrite/Sources/Apps/weread.conf`
+- `docs/ai/DECISIONS.md`
+- `docs/ai/RISK_LOG.md`
+- `docs/ai/TASKS.md`
 - `docs/ai/WORKLOG.md`
 - `scripts/sync_upstream_app_modules.py`
 - `tests/test_app_source_conversion.py`
@@ -38,26 +48,20 @@
 - Other
 - README/docs
 - Rewrite/Sources
-- Scripts
 - Scripts/maintenance
 
 ## 可能影响的 App
 
+- YouTube
 - 知乎
 - Bilibili
-- 酷安
-- 淘宝
-- 闲鱼
+- 百度贴吧
 - 京东
 - 拼多多
 - 美团
-- 饿了么
 - 滴滴
-- 高德地图
+- 12306
 - 百度地图
-- 小宇宙
-- 斗鱼
-- Reddit
 
 ## 风险判断
 

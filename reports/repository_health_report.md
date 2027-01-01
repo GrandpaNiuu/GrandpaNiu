@@ -1,6 +1,6 @@
 # Repository Health Report
 
-- Generated at: 2027-01-01 10:35:21 +0800
+- Generated at: 2027-01-01 11:17:29 +0800
 - Blocking issues: 0
 - Root and Release identical: yes
 - Release alias identical: yes
@@ -16,9 +16,9 @@
 - [Rule]: 1201
 - [URL Rewrite]: 40
 - [Header Rewrite]: 1
-- [Body Rewrite]: 652
+- [Body Rewrite]: 674
 - [Map Local]: 37
-- [Script]: 41
+- [Script]: 25
 - [MITM]: 1
 
 ## Blocking Issues

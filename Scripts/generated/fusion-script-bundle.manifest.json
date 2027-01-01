@@ -3,14 +3,14 @@
     "chunks": 2,
     "path": "Scripts/generated/fusion-script-bundle.js",
     "routes": 52,
-    "sha256": "dc8ca61a98e0bda7b3211d709040381136875a0fe8b6011686a25a14f4ae8195",
+    "sha256": "ae44dbe076027f28538bb8fd7d543e5e3d7b4e794c362ff98f92f10e495bf991",
     "sources": 52,
     "url": "https://raw.githubusercontent.com/GrandpaNiuu/GrandpaNiu/main/Scripts/generated/fusion-script-bundle.js",
     "version": "grandpaniu-fusion-script-bundle-v1"
   },
   "fetch_cached": [],
   "fetch_failed": [],
-  "generated": "2027-01-01T02:34:55Z",
+  "generated": "2027-01-01T03:17:07Z",
   "policy": {
     "allowed_prefixes": [
       "https://kelee.one/Resource/JavaScript/",
@@ -56,9 +56,9 @@
     "preserved: binary body": 1,
     "preserved: no response body": 4,
     "preserved: not http-response": 4,
-    "preserved: protected app or account/payment token": 16,
+    "preserved: protected app or account/payment token": 2,
     "preserved: unparsable or protected": 151,
-    "preserved: upstream not in aggregator allowlist": 5
+    "preserved: upstream not in aggregator allowlist": 3
   },
   "routes": [
     {
@@ -849,9 +849,9 @@
     "bundled_entries": 52,
     "bundled_sources": 52,
     "fetch_failures": 0,
-    "input_entries": 233,
+    "input_entries": 217,
     "output_entries": 0,
     "unique_paths_after": 0,
-    "unique_paths_before": 88
+    "unique_paths_before": 72
   }
 }

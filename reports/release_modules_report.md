@@ -1898,7 +1898,7 @@
 - Source: `Rewrite/Sources/Apps/mobile-clouds.conf`
 - Discovery: auto
 - Capability: deep
-- Script: 2
+- Body Rewrite: 2
 - MITM: 1
 
 ## GrandpaNiu 萌娘百科 Source
@@ -2111,7 +2111,7 @@
 - Discovery: auto
 - Capability: deep
 - URL Rewrite: 3
-- Script: 2
+- Body Rewrite: 2
 - MITM: 1
 
 ## GrandpaNiu Pinterest Source
@@ -2646,7 +2646,7 @@
 - Source: `Rewrite/Sources/Apps/vgtime.conf`
 - Discovery: auto
 - Capability: deep
-- Script: 1
+- Body Rewrite: 1
 
 ## GrandpaNiu 萤石云视频 Source
 - Source: `Rewrite/Sources/Apps/video-go.conf`
@@ -2689,8 +2689,7 @@
 - Capability: deep
 - Rule: 6
 - URL Rewrite: 112
-- Body Rewrite: 6
-- Script: 12
+- Body Rewrite: 19
 - MITM: 1
 
 ## GrandpaNiu 微信公众号 Source
@@ -2720,7 +2719,7 @@
 - Source: `Rewrite/Sources/Apps/weread.conf`
 - Discovery: auto
 - Capability: deep
-- Script: 1
+- Body Rewrite: 7
 - MITM: 1
 
 ## GrandpaNiu 威锋 Source
