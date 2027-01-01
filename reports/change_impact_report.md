@@ -1,11 +1,11 @@
 # 变更影响报告
 
-- 生成时间：2027-01-01 12:18:00 +0800
+- 生成时间：2027-01-01 12:19:11 +0800
 - 变更识别模式：git diff HEAD~1..HEAD (committed-change mode)
 
 ## 本次修改文件
 
-- `.github/workflows/pr-ci.yml`
+- `.github/workflows/scheduled-module-update.yml`
 
 ## 新增文件
 
@@ -17,7 +17,7 @@
 
 ## 修改文件
 
-- `.github/workflows/pr-ci.yml`
+- `.github/workflows/scheduled-module-update.yml`
 
 ## 影响的模块层
 
