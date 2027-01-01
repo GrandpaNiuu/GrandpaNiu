@@ -2,6 +2,15 @@
 
 Last updated: 2026-12-31 23:20 +08:00
 
+## 2027-01-01 Performance Batch 2 (Core-API Cleaner Exclusions + Zhihu Dedupe)
+
+- app-cleaner generic batch no longer body-processes commerce/food-order/map core APIs: api.pinduoduo.com, acs.m.taobao.com, ele.me, web/p/ddplus.meituan, m.amap.com removed from GENERIC_HOST_TOKENS and active pattern (JD #255 precedent; dedicated modules exist or order-adjacent traffic). api.coolapk.com removed because dedicated coolapk scripts already process the same feed/main/page endpoints (double processing).
+- zhihu-enhance pattern excludes topstory/recommend, topstory/hot-lists, moments_v3, feed/render: kelee Zhihu script already processes those endpoints. Tieba json bundle vs proto script are complementary (?cmd dispatch), not double-processing; left unchanged.
+- MITM review: 163/1188 tokens have no literal consumer in compiled sections, but categorization shows regex-alternation consumers (tiebac, interface\d.music.163), runtime script consumers (reddit gql via app-cleaner token, ximalaya via XMly, kkmh cdn-*), wildcards/IPs; no provably-orphaned subset met the 2026-07-10 proof bar, so none removed.
+- Script bundle: regenerated 2026-12-31, 52 routes, no Spotify/flightradar24 dead routes.
+- Xiaojukeji 2.27MB payload and QUIC scope unchanged (owner tradeoff).
+- Validation: Builder fusion --check passed, 113 unit tests, validate_repository passed. Generated outputs reverted for Module Factory.
+
 ## 2027-01-01 Performance Burden Audit + Safe Optimizations
 
 - Audit: Fusion burden is MITM scope (1188 tokens, 33 canonical wildcards, 79 `*` tokens) + per-request scripts/body rewrites, not rule count (1201 rules, 512 pre-matching, 28 IP-CIDR, 3 QUIC AND rules). Section bytes before: Map Local 79.7% (Xiaojukeji payload 2,269,910 chars = 78.6% of module), Body Rewrite 10.2%, URL Rewrite 6.5%, Rule 2.0%, Script 0.8%, MITM line 0.8%. 211 MITM tokens have no statically parsed consumer, but repo decision (2026-07-10) forbids deleting no-consumer hosts without proof; left as owner tradeoff.

@@ -2,6 +2,12 @@
 
 Last updated: 2026-12-31 23:20 +08:00
 
+## 2027-01-01 Performance Batch 2 Handoff
+
+- Do not re-add commerce/food-order/map core APIs or api.coolapk.com to app-cleaner generic tokens without device evidence; regression test locks the exclusion list.
+- zhihu-enhance exclusions (topstory/recommend|hot-lists, moments_v3, feed/render) prevent double body-processing with kelee Zhihu script.
+- MITM no-literal-consumer tokens mostly have regex/runtime consumers; deletion still needs per-host proof.
+
 ## 2027-01-01 Performance Optimization Handoff
 
 - Builder merges same-pattern delpaths and drops https-only subsets covered by https? supersets; do not re-add per-path Quark lines or remove the merge without checking Body Rewrite line count (654 after, 1447 before).

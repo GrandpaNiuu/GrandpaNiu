@@ -2,6 +2,14 @@
 
 Last updated: 2026-12-31 23:20 +08:00
 
+## Current Performance Batch 2 Task
+
+Status: implemented and locally validated; pending push and Module Factory output.
+
+Scope: app-cleaner core-API exclusions, zhihu-enhance dedupe narrowing, MITM/bundle review with no unproven deletions.
+
+Next task: owner tradeoffs (Xiaojukeji split, heavy script defaults, QUIC scope); device spot-check Pinduoduo/Taobao/Eleme/Meituan/Amap/Coolapk/Zhihu home and order-adjacent pages.
+
 ## Current Performance Optimization Task
 
 Status: implemented and locally validated; pending push and Module Factory output.

@@ -258,6 +258,26 @@ class FalsePositiveFixTests(unittest.TestCase):
         jd = (ROOT / "Rewrite/Sources/Apps/jd.conf").read_text(encoding="utf-8")
         self.assertIn("JD_remove_ads.js", jd)
 
+    def test_core_apis_not_in_generic_cleaner(self) -> None:
+        # Commerce/food-order/map core APIs stay out of the generic
+        # key-deletion batch (JD #255 precedent); coolapk has dedicated
+        # scripts on the same endpoints, so generic would double-process.
+        cleaner = (ROOT / "Scripts/app-cleaner.js").read_text(encoding="utf-8")
+        active = (ROOT / "Scripts/app-cleaner-active.conf").read_text(encoding="utf-8")
+        for token in ("api.pinduoduo.com", "acs.m.taobao.com", "ele.me",
+                      "web.meituan.com", "p.meituan.net", "ddplus.meituan.net",
+                      "m.amap.com", "api.coolapk.com"):
+            self.assertNotIn(f'"{token}"', cleaner, token)
+            self.assertNotIn(token.replace(".", r"\."), active, token)
+
+    def test_zhihu_enhance_excludes_kelee_endpoints(self) -> None:
+        # kelee Zhihu script already processes these; enhance must not
+        # body-process the same responses a second time.
+        conf = (ROOT / "Scripts/zhihu-enhance.conf").read_text(encoding="utf-8")
+        self.assertIn(r"topstory(?!\/recommend|\/hot-lists)", conf)
+        self.assertIn(r"moments(?!_v3)", conf)
+        self.assertIn(r"feed(?!\/render)", conf)
+
 class ModuleAuditCleanupTests(unittest.TestCase):
     """2026-12-31 module audit: dead scripts and MITM-only fragments."""
 

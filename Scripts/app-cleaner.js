@@ -14,15 +14,20 @@
 
   // api.m.jd.com is intentionally excluded: generic key deletion on the JD
   // main API caused slowness/white screens (#255); JD has dedicated scripts.
+  // Commerce/food-order/map core APIs are likewise excluded (2027-01-01):
+  // api.pinduoduo.com, acs.m.taobao.com, ele.me, web/p/ddplus.meituan,
+  // m.amap.com have dedicated modules or order-adjacent traffic; generic
+  // key deletion there risks white screens. api.coolapk.com is excluded
+  // because dedicated coolapk scripts already process the same endpoints.
   const GENERIC_HOST_TOKENS = [
-    "api.coolapk.com", "ddplus.meituan.net", "m.amap.com", "go.babytree.com", "mapi.mafengwo.cn",
-    "www.gaoding.com", "api.pinduoduo.com", "qidian.com", "kuaishou.com", "shyhhema.com",
+    "go.babytree.com", "mapi.mafengwo.cn",
+    "www.gaoding.com", "qidian.com", "kuaishou.com", "shyhhema.com",
     "xunlei.com", "cainiao.com", "zhuanzhuan.com", "map.baidu.com", "haier.net",
-    "xiaoyuzhoufm.com", "peiyinxiu.com", "p.meituan.net", "reddit.com",
-    "boohee.com", "jia.360.cn", "acs.m.taobao.com", "1314zhilv.com",
+    "xiaoyuzhoufm.com", "peiyinxiu.com", "reddit.com",
+    "boohee.com", "jia.360.cn", "1314zhilv.com",
     "pipix.com", "8quan.com", "open.taou.com", "folidaymall.com", "tuhu.cn",
     "youdao.com", "ys7.com", "flyert", "guiderank-app.com", "mi.com",
-    "qbb6.com", "51cto.com", "web.meituan.com", "ele.me", "duitang.com",
+    "qbb6.com", "51cto.com", "duitang.com",
     "51job", "myusmile", "caixin.com", "lawsonapi.yorentown.com", "seeyouyima.com",
     "miguvideo.com", "pupuapi.com", "qmai.cn"
   ];
