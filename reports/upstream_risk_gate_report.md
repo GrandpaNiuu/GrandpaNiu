@@ -1,6 +1,6 @@
 # Upstream Risk Gate Report
 
-- Generated at: 2027-01-01 12:15:03 +0800
+- Generated at: 2027-01-01 12:16:19 +0800
 - Status: passed
 - Records: 397
 - Enabled: 389
