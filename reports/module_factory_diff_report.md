@@ -1,7 +1,7 @@
 # 模块工厂差异报告
 
-Root 行数: 2048
-Release 行数: 2048
+Root 行数: 2047
+Release 行数: 2047
 Diff lines: 0
 Diff 是否截断: 否
 

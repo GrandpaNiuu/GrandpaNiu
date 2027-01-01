@@ -2,15 +2,15 @@
   "status": "passed",
   "errors": [],
   "module": {
-    "bytes": 2787626,
+    "bytes": 2787344,
     "max_bytes": 3500000,
-    "lines": 2048,
+    "lines": 2047,
     "max_lines": 3300,
-    "active_lines": 2040,
+    "active_lines": 2039,
     "max_default_line_chars": 50000
   },
   "section_counts": {
-    "Body Rewrite": 674,
+    "Body Rewrite": 673,
     "Header Rewrite": 1,
     "MITM": 1,
     "Map Local": 37,
@@ -50,7 +50,7 @@
   },
   "longest_lines": [
     {
-      "line": 1986,
+      "line": 1985,
       "section": "Map Local",
       "chars": 2269910,
       "sha256": "1130e43c8c291b6659d890229dd5093472283e60ed6141b86d14334cf9194a93",
@@ -58,7 +58,7 @@
       "exception_id": "xiaojukeji-charge-map-local"
     },
     {
-      "line": 1965,
+      "line": 1964,
       "section": "Body Rewrite",
       "chars": 29975,
       "sha256": "150840c15f2af145d81a67326a61bebdbae62e7c405debbdef7a0147f009e4a3",
@@ -66,7 +66,7 @@
       "exception_id": null
     },
     {
-      "line": 2048,
+      "line": 2047,
       "section": "MITM",
       "chars": 22462,
       "sha256": "0a3f7dfcf120911fed35877339cd86a6c8b0c6cce6c370f4e7bde315b929ad1d",
@@ -143,7 +143,7 @@
       "reason": "Existing auto-synced Xiaojukeji Charge JavaScript payload; preserve until an equivalent Shadowrocket resource form is proven."
     }
   ],
-  "generated_at": "2027-01-01T05:49:35.313466Z",
+  "generated_at": "2027-01-01T07:06:24.110877Z",
   "module_path": "Release/Ronghemokuai.sgmodule",
   "config_path": "Rewrite/Generator/module-budgets.json"
 }
