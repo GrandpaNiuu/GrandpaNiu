@@ -76,13 +76,13 @@ jobs:
       url: https://grandpaniuu.github.io/GrandpaNiu/
     steps:
       - name: Checkout latest main
-        uses: actions/checkout@v5
+        uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
         with:
           ref: main
           fetch-depth: 1
 
       - name: Configure Pages
-        uses: actions/configure-pages@v5
+        uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b # v5
 
       - name: Prepare public site artifact
         run: |
@@ -131,7 +131,7 @@ jobs:
           find _site -type f | wc -l
 
       - name: Upload Pages artifact
-        uses: actions/upload-pages-artifact@v4
+        uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b # v4
         with:
           path: _site
           name: github-pages-${{ github.run_attempt }}
@@ -139,7 +139,7 @@ jobs:
       - name: Deploy to GitHub Pages (attempt 1)
         id: deployment_1
         continue-on-error: true
-        uses: actions/deploy-pages@v5
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5
         with:
           artifact_name: github-pages-${{ github.run_attempt }}
           timeout: 600000
@@ -152,7 +152,7 @@ jobs:
 
       - name: Upload Pages artifact for retry 2
         if: steps.deployment_1.outcome == 'failure'
-        uses: actions/upload-pages-artifact@v4
+        uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b # v4
         with:
           path: _site
           name: github-pages-${{ github.run_attempt }}-retry-2
@@ -161,7 +161,7 @@ jobs:
         id: deployment_2
         if: steps.deployment_1.outcome == 'failure'
         continue-on-error: true
-        uses: actions/deploy-pages@v5
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5
         with:
           artifact_name: github-pages-${{ github.run_attempt }}-retry-2
           timeout: 600000
@@ -174,7 +174,7 @@ jobs:
 
       - name: Upload Pages artifact for retry 3
         if: steps.deployment_1.outcome == 'failure' && steps.deployment_2.outcome == 'failure'
-        uses: actions/upload-pages-artifact@v4
+        uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b # v4
         with:
           path: _site
           name: github-pages-${{ github.run_attempt }}-retry-3
@@ -183,7 +183,7 @@ jobs:
         id: deployment_3
         if: steps.deployment_1.outcome == 'failure' && steps.deployment_2.outcome == 'failure'
         continue-on-error: true
-        uses: actions/deploy-pages@v5
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5
         with:
           artifact_name: github-pages-${{ github.run_attempt }}-retry-3
           timeout: 600000
