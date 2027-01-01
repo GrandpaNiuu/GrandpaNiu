@@ -1,6 +1,6 @@
 # MITM Scope Report
 
-- Generated at: 2027-01-01 12:13:46 +0800
+- Generated at: 2027-01-01 12:15:12 +0800
 - Total hostnames: 1191
 - Wildcard hostnames: 35
 - Unique base domains: 674
