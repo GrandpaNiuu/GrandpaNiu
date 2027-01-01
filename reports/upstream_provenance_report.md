@@ -1,6 +1,6 @@
 # 上游来源、许可证与可信分层报告
 
-- 生成时间：2027-01-02 06:26:18 +0800
+- 生成时间：2027-01-02 06:49:13 +0800
 - App 同步记录：397
 - 远程规则 / 参考模块记录：39
 - 未记录 license 的来源：436
@@ -91,7 +91,7 @@
 | bbc | BBC | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/bbc.conf | fmz200/wool_scripts raw |
 | beike | 贝壳找房 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/beike.conf | https://kelee.one/Tool/Loon/Lpx/Beike_remove_ads.lpx |
 | betty-kitchen | 贝太厨房 | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/betty-kitchen.conf | fmz200/wool_scripts raw |
-| bilibili | Bilibili Strong | observe | high | True | True | True | kokoryh/Sparkle | 未记录 | unchanged | Rewrite/Sources/Apps/bilibili.conf | kokoryh/Sparkle raw |
+| bilibili | Bilibili Strong | observe | high | True | True | True | kokoryh/Sparkle | 未记录 | updated | Rewrite/Sources/Apps/bilibili.conf | kokoryh/Sparkle raw |
 | bilibili-comic | 哔哩哔哩漫画 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/bilibili-comic.conf | https://kelee.one/Tool/Loon/Lpx/BiliComic_remove_ads.lpx |
 | bing | Bing | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/bing.conf | fmz200/wool_scripts raw |
 | biquge | 笔趣阁 | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/biquge.conf | fmz200/wool_scripts raw |
@@ -116,15 +116,15 @@
 | china-unicom | China Unicom | observe | high | True | True | True | QingRex/LoonKissSurge | 未记录 | unchanged | Rewrite/Sources/Apps/china-unicom.conf | QingRex/LoonKissSurge raw |
 | chuzhan | 触站 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/chuzhan.conf | https://kelee.one/Tool/Loon/Lpx/Chuzhan_remove_ads.lpx |
 | ci-wei-mao-yue-du | 刺猬猫阅读 | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/ci-wei-mao-yue-du.conf | fmz200/wool_scripts raw |
-| cleaner | Cleaner（红果/包子/小蚁/德施曼） | observe | medium | True | True | False | LOWERTOP/Shadowrocket-First | 未记录 | updated | Rewrite/Sources/Apps/cleaner.conf | LOWERTOP/Shadowrocket-First raw |
+| cleaner | Cleaner（红果/包子/小蚁/德施曼） | observe | medium | True | True | False | LOWERTOP/Shadowrocket-First | 未记录 | unchanged | Rewrite/Sources/Apps/cleaner.conf | LOWERTOP/Shadowrocket-First raw |
 | clicli | clicli | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/clicli.conf | fmz200/wool_scripts raw |
 | cnn | CNN | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/cnn.conf | fmz200/wool_scripts raw |
 | cool-apk | 酷安 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/cool-apk.conf | https://kelee.one/Tool/Loon/Lpx/CoolApk_remove_ads.lpx |
 | coolapk | 酷安 | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/coolapk.conf | fmz200/wool_scripts raw |
-| crunchyroll | crunchyroll | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | updated | Rewrite/Sources/Apps/crunchyroll.conf | fmz200/wool_scripts raw |
+| crunchyroll | crunchyroll | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/crunchyroll.conf | fmz200/wool_scripts raw |
 | csdn | CSDN | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/csdn.conf | fmz200/wool_scripts raw |
 | csg | 南网在线 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/csg.conf | https://kelee.one/Tool/Loon/Lpx/CSG_remove_ads.lpx |
-| da-shi-xiong | 大师兄 | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | updated | Rewrite/Sources/Apps/da-shi-xiong.conf | fmz200/wool_scripts raw |
+| da-shi-xiong | 大师兄 | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/da-shi-xiong.conf | fmz200/wool_scripts raw |
 | daily | 推栏 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/daily.conf | https://kelee.one/Tool/Loon/Lpx/Daily_remove_ads.lpx |
 | damai | 大麦 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/damai.conf | https://kelee.one/Tool/Loon/Lpx/Damai_remove_ads.lpx |
 | dang-dang | 当当网 | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/dang-dang.conf | fmz200/wool_scripts raw |
@@ -158,7 +158,7 @@
 | fan-deng-reading | 樊登读书 | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/fan-deng-reading.conf | fmz200/wool_scripts raw |
 | fan-qie-novel | 番茄小说 | observe | high | True | True | True | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/fan-qie-novel.conf | fmz200/wool_scripts raw |
 | fc-box | 丰巢 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/fc-box.conf | https://kelee.one/Tool/Loon/Lpx/FC_Box_remove_ads.lpx |
-| fei-ke-cha-guan | 飞客茶馆 | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | updated | Rewrite/Sources/Apps/fei-ke-cha-guan.conf | fmz200/wool_scripts raw |
+| fei-ke-cha-guan | 飞客茶馆 | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/fei-ke-cha-guan.conf | fmz200/wool_scripts raw |
 | fen-bi | 粉笔 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/fen-bi.conf | https://kelee.one/Tool/Loon/Lpx/FenBi_remove_ads.lpx |
 | feng-huang-xiu | 凤凰秀 | observe | medium | True | True | False | fmz200/wool_scripts | 未记录 | unchanged | Rewrite/Sources/Apps/feng-huang-xiu.conf | fmz200/wool_scripts raw |
 | ferris-wheel | 摩天轮 | observe | medium | True | True | False | Kelee PluginHub | 未记录 | unchanged | Rewrite/Sources/Apps/ferris-wheel.conf | https://kelee.one/Tool/Loon/Lpx/FerrisWheel_remove_ads.lpx |

@@ -2,7 +2,7 @@
   "status": "passed",
   "errors": [],
   "module": {
-    "bytes": 2787344,
+    "bytes": 2787341,
     "max_bytes": 3500000,
     "lines": 2047,
     "max_lines": 3300,
@@ -143,7 +143,7 @@
       "reason": "Existing auto-synced Xiaojukeji Charge JavaScript payload; preserve until an equivalent Shadowrocket resource form is proven."
     }
   ],
-  "generated_at": "2027-01-01T22:38:40.186606Z",
+  "generated_at": "2027-01-01T22:49:02.140179Z",
   "module_path": "Release/Ronghemokuai.sgmodule",
   "config_path": "Rewrite/Generator/module-budgets.json"
 }

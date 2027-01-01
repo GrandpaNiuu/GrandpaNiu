@@ -7,7 +7,7 @@
 
 ## Summary
 
-- generated_at: `2027-01-02T06:38:49.803433+08:00`
+- generated_at: `2027-01-02T06:49:10.126030+08:00`
 - mode: `equivalent`
 - baseline hostname tokens: `2054`
 - baseline unique hostname tokens: `1236`
@@ -15,7 +15,7 @@
 - same normalized hostname set: `False`
 - same MITM coverage under matcher contract: `True`
 - matcher contract: `shadowrocket-mitm-suffix-wildcard-v1`
-- non-MITM semantic fingerprint: `d61a55e77cedec44a32793c75b4f57e3067b74239521240f4f5151a391b4c099`
+- non-MITM semantic fingerprint: `bd3133c3ae4c42de748ae377c66cb8638eedec1f61191e4d632716d8f0648507`
 - non-MITM fingerprint lines: `2031`
 - wildcard count before: `35`
 - wildcard count after: `35`

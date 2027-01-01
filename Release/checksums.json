@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T22:38:40.015307Z",
+  "generated_at": "2027-01-01T22:49:01.963176Z",
   "algorithm": "sha256",
   "count": 417,
   "files": [
@@ -15,8 +15,8 @@
     },
     {
       "path": "Release/Module.sgmodule",
-      "size": 2787344,
-      "sha256": "c614da87e9afbc5691d6e939cea197f458d61016610e77e9b86e2fe9ba8331f6"
+      "size": 2787341,
+      "sha256": "6b05010bafa1cd45d6e889fdd0961270df2102ad9eee847c281e3e3b648a8dbc"
     },
     {
       "path": "Release/Modules/123-net-work-disk.sgmodule",
@@ -295,8 +295,8 @@
     },
     {
       "path": "Release/Modules/bilibili.sgmodule",
-      "size": 15960,
-      "sha256": "7c83c3b03a4e33f67c29f61ce95dc2896f5d2b9956dcff3b814d8beb2ed9f5eb"
+      "size": 15957,
+      "sha256": "67ef04591a283efdd97f96ce83d9be2ab8d9a85e564fb809cceab6af20001531"
     },
     {
       "path": "Release/Modules/bing.sgmodule",
@@ -2005,8 +2005,8 @@
     },
     {
       "path": "Release/Ronghemokuai.sgmodule",
-      "size": 2787344,
-      "sha256": "c614da87e9afbc5691d6e939cea197f458d61016610e77e9b86e2fe9ba8331f6"
+      "size": 2787341,
+      "sha256": "6b05010bafa1cd45d6e889fdd0961270df2102ad9eee847c281e3e3b648a8dbc"
     },
     {
       "path": "Release/Rules.conf",
@@ -2020,8 +2020,8 @@
     },
     {
       "path": "Release/Stable/Module.sgmodule",
-      "size": 2787344,
-      "sha256": "c614da87e9afbc5691d6e939cea197f458d61016610e77e9b86e2fe9ba8331f6"
+      "size": 2787341,
+      "sha256": "6b05010bafa1cd45d6e889fdd0961270df2102ad9eee847c281e3e3b648a8dbc"
     },
     {
       "path": "Release/Stable/README.md",
@@ -2030,8 +2030,8 @@
     },
     {
       "path": "Release/Stable/Ronghemokuai.sgmodule",
-      "size": 2787344,
-      "sha256": "c614da87e9afbc5691d6e939cea197f458d61016610e77e9b86e2fe9ba8331f6"
+      "size": 2787341,
+      "sha256": "6b05010bafa1cd45d6e889fdd0961270df2102ad9eee847c281e3e3b648a8dbc"
     },
     {
       "path": "Release/Stable/Rules.conf",

@@ -1,22 +1,20 @@
 # Upstream App Module Sync Report
 
-- generated: 2026-12-31T22:43:17Z
-- modules: 396
-- enabled: 388
-- direct_commit: 388
-- updated: 6
-- skipped: 390
+- generated: 2027-01-01T22:48:55Z
+- modules: 397
+- enabled: 389
+- direct_commit: 389
+- updated: 4
+- skipped: 393
 - blocked: 0
 - errors: 0
 
 ## Updated
 | id | upstream | backup | source |
 | --- | --- | --- | --- |
-| crunchyroll | crunchyroll |  | https://raw.githubusercontent.com/fmz200/wool_scripts/main/QuantumultX/rewrite/split/partC/Crunchyroll.snippet |
-| da-shi-xiong | 大师兄 |  | https://raw.githubusercontent.com/fmz200/wool_scripts/main/QuantumultX/rewrite/split/partD/DaShiXiong.snippet |
+| bilibili | 哔哩哔哩增强 | backup/upstream-app-modules/bilibili/20270101-224807.conf | https://raw.githubusercontent.com/kokoryh/Sparkle/master/release/surge/module/bilibili.sgmodule |
 | douyin | 抖音 |  | https://raw.githubusercontent.com/fmz200/wool_scripts/main/QuantumultX/rewrite/split/partD/TikTok.snippet |
 | dragon-read | 番茄小说去广告 |  | https://kelee.one/Tool/Loon/Lpx/DragonRead_remove_ads.lpx |
-| fei-ke-cha-guan | 飞客茶馆 |  | https://raw.githubusercontent.com/fmz200/wool_scripts/main/QuantumultX/rewrite/split/partF/FeiKeChaGuan.snippet |
 | hkdou-yin | 香港抖音去广告 |  | https://kelee.one/Tool/Loon/Lpx/HKDouYin_remove_ads.lpx |
 
 ## Skipped
@@ -76,7 +74,6 @@
 | bbc | unchanged |
 | beike | unchanged |
 | betty-kitchen | unchanged |
-| bilibili | unchanged |
 | bilibili-comic | unchanged |
 | bing | unchanged |
 | biquge | unchanged |
@@ -101,12 +98,15 @@
 | china-unicom | unchanged |
 | chuzhan | unchanged |
 | ci-wei-mao-yue-du | unchanged |
+| cleaner | unchanged |
 | clicli | unchanged |
 | cnn | unchanged |
 | cool-apk | unchanged |
 | coolapk | unchanged |
+| crunchyroll | unchanged |
 | csdn | unchanged |
 | csg | unchanged |
+| da-shi-xiong | unchanged |
 | daily | unchanged |
 | damai | unchanged |
 | dang-dang | unchanged |
@@ -138,6 +138,7 @@
 | fan-deng-reading | unchanged |
 | fan-qie-novel | unchanged |
 | fc-box | unchanged |
+| fei-ke-cha-guan | unchanged |
 | fen-bi | unchanged |
 | feng-huang-xiu | unchanged |
 | ferris-wheel | unchanged |

@@ -1,6 +1,6 @@
 # Android rules build report
 
-- generated: 2027-01-02 06:38:39 Asia/Shanghai
+- generated: 2027-01-02 06:49:01 Asia/Shanghai
 - app rule files: 22
 - main Android rules: 1005
 - source: Android/mihomo/apps/*.yaml

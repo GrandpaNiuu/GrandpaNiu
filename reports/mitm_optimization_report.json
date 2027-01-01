@@ -5690,7 +5690,7 @@
       ]
     },
     {
-      "action": "http-response-jq '.data |= (del(.cm,.cms,.ad_info,.ad_dislike,.special_cell,.activity_url,.banner,.banners,.cm_config,.relate_cm,.ad_reply,.ad_resource,.ad_tag,.ad_args,.commercial_info,.commerce,.ecommerce,.shopping_info,.shopping_card,.goods_info,.goods_card,.recommend_ad,.operation_card,.activity_banner_info,.middle_ad,.bottom_ad,.pop_ad) | if .relates then .relates |= map(select(((.card_goto? // \"\") | test(\"ad|cm|banner|mall|shop|goods\") | not) and ((.goto? // \"\") | test(\"ad|cm|banner|mall|shop|goods\") | not) and (.ad_cb? == null) and (.cm_mark? == null) and (((.uri? // \"\") | test(\"cm\\\\.bilibili|ad\\\\.bilibili|mall\\\\.bilibili|bilicm|ad_|shopping|ecommerce|taobao|tmall|pinduoduo|pdd\")) | not))) else . end | if .cms then .cms = [] else . end)'",
+      "action": "http-response-jq '.data |= (del(.cm,.cms,.ad_info,.ad_dislike,.special_cell,.activity_url,.banner,.banners,.cm_config,.relate_cm,.ad_reply,.ad_resource,.ad_tag,.ad_args,.commercial_info,.commerce,.ecommerce,.shopping_info,.shopping_card,.goods_info,.goods_card,.recommend_ad,.operation_card,.activity_banner_info,.middle_ad,.bottom_ad,.pop_ad) | if .relates then .relates |= map(select(((.card_goto? // \"\") | test(\"ad|cm|banner|mall|shop|goods\") | not) and ((.goto? // \"\") | test(\"ad|cm|banner|mall|shop|goods\") | not) and (.ad_cb? == null) and (.cm_mark? == null) and (((.uri? // \"\") | test(\"cm\\.bilibili|ad\\.bilibili|mall\\.bilibili|bilicm|ad_|shopping|ecommerce|taobao|tmall|pinduoduo|pdd\")) | not))) else . end | if .cms then .cms = [] else . end)'",
       "expression": "(?:^https://(?:app|api).bilibili.com/x/v2/view(?:/unite)?\\?)",
       "host_constraints": [],
       "name": "",
@@ -22177,7 +22177,7 @@
     "grpc.biliapi.net",
     "youtubei.googleapis.com"
   ],
-  "generated_at": "2027-01-02T06:38:49.803433+08:00",
+  "generated_at": "2027-01-02T06:49:10.126030+08:00",
   "host_entries": [
     {
       "normalized": "api.zhihu.com",
@@ -30847,7 +30847,7 @@
   "mode": "equivalent",
   "non_mitm_fingerprint": {
     "line_count": 2031,
-    "sha256": "d61a55e77cedec44a32793c75b4f57e3067b74239521240f4f5151a391b4c099"
+    "sha256": "bd3133c3ae4c42de748ae377c66cb8638eedec1f61191e4d632716d8f0648507"
   },
   "normalized_hostname_token_count": 1191,
   "opaque_retained_count": 152,

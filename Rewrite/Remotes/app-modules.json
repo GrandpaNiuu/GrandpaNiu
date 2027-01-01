@@ -665,7 +665,7 @@
       "risk": "high",
       "backup": true,
       "upstream_project": "kokoryh/Sparkle",
-      "last_sync_mode": "unchanged"
+      "last_sync_mode": "updated"
     },
     {
       "id": "bilibili-comic",
@@ -965,7 +965,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "LOWERTOP/Shadowrocket-First",
-      "last_sync_mode": "updated"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "clicli",
@@ -1025,7 +1025,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "fmz200/wool_scripts",
-      "last_sync_mode": "updated"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "csdn",
@@ -1061,7 +1061,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "fmz200/wool_scripts",
-      "last_sync_mode": "updated"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "daily",
@@ -1469,7 +1469,7 @@
       "risk": "medium",
       "backup": false,
       "upstream_project": "fmz200/wool_scripts",
-      "last_sync_mode": "updated"
+      "last_sync_mode": "unchanged"
     },
     {
       "id": "fen-bi",
