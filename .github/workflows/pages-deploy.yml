@@ -131,7 +131,7 @@ jobs:
           find _site -type f | wc -l
 
       - name: Upload Pages artifact
-        uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b # v4
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
           path: _site
           name: github-pages-${{ github.run_attempt }}
@@ -152,7 +152,7 @@ jobs:
 
       - name: Upload Pages artifact for retry 2
         if: steps.deployment_1.outcome == 'failure'
-        uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b # v4
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
           path: _site
           name: github-pages-${{ github.run_attempt }}-retry-2
@@ -174,7 +174,7 @@ jobs:
 
       - name: Upload Pages artifact for retry 3
         if: steps.deployment_1.outcome == 'failure' && steps.deployment_2.outcome == 'failure'
-        uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b # v4
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
           path: _site
           name: github-pages-${{ github.run_attempt }}-retry-3
