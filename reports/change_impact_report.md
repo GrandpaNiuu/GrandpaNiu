@@ -1,21 +1,11 @@
 # 变更影响报告
 
-- 生成时间：2027-01-01 13:27:05 +0800
+- 生成时间：2027-01-01 13:35:33 +0800
 - 变更识别模式：git diff HEAD~1..HEAD (committed-change mode)
 
 ## 本次修改文件
 
-- `.github/workflows/daily-audit-and-repair.yml`
-- `.github/workflows/daily-invalid-source-repair.yml`
-- `.github/workflows/daily-module-update.yml`
-- `.github/workflows/daily-schedule-watchdog.yml`
-- `.github/workflows/module-factory-build.yml`
 - `.github/workflows/pages-deploy.yml`
-- `.github/workflows/pr-ci.yml`
-- `.github/workflows/repository-health.yml`
-- `.github/workflows/scheduled-module-update.yml`
-- `.github/workflows/upstream-app-module-sync.yml`
-- `.github/workflows/upstream-collect.yml`
 
 ## 新增文件
 
@@ -27,17 +17,7 @@
 
 ## 修改文件
 
-- `.github/workflows/daily-audit-and-repair.yml`
-- `.github/workflows/daily-invalid-source-repair.yml`
-- `.github/workflows/daily-module-update.yml`
-- `.github/workflows/daily-schedule-watchdog.yml`
-- `.github/workflows/module-factory-build.yml`
 - `.github/workflows/pages-deploy.yml`
-- `.github/workflows/pr-ci.yml`
-- `.github/workflows/repository-health.yml`
-- `.github/workflows/scheduled-module-update.yml`
-- `.github/workflows/upstream-app-module-sync.yml`
-- `.github/workflows/upstream-collect.yml`
 
 ## 影响的模块层
 
