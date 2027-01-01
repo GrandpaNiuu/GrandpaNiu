@@ -1,29 +1,23 @@
 # 变更影响报告
 
-- 生成时间：2027-01-01 11:49:00 +0800
+- 生成时间：2027-01-01 12:06:08 +0800
 - 变更识别模式：git diff HEAD~1..HEAD (committed-change mode)
 
 ## 本次修改文件
 
+- `.github/dependabot.yml`
 - `AI_HANDOFF.md`
+- `CHANGELOG.md`
+- `CONTRIBUTING.md`
 - `PROJECT_STATE.md`
-- `Rewrite/Remotes/app-modules.json`
-- `Rewrite/Sources/Apps/cleaner.conf`
-- `docs/ai/DECISIONS.md`
-- `docs/ai/RISK_LOG.md`
-- `docs/ai/TASKS.md`
+- `README.md`
+- `docs/FAILURE_RUNBOOK.md`
 - `docs/ai/WORKLOG.md`
-- `scripts/build_module.py`
-- `scripts/sync_upstream_app_modules.py`
-- `scripts/validate_app_sources.py`
-- `scripts/validate_module_integrity.py`
-- `scripts/validate_repository.py`
-- `tests/test_app_source_conversion.py`
-- `tests/test_protected_rule_compiler.py`
 
 ## 新增文件
 
-- `Rewrite/Sources/Apps/cleaner.conf`
+- `.github/dependabot.yml`
+- `docs/FAILURE_RUNBOOK.md`
 
 ## 删除文件
 
@@ -32,46 +26,35 @@
 ## 修改文件
 
 - `AI_HANDOFF.md`
+- `CHANGELOG.md`
+- `CONTRIBUTING.md`
 - `PROJECT_STATE.md`
-- `Rewrite/Remotes/app-modules.json`
-- `docs/ai/DECISIONS.md`
-- `docs/ai/RISK_LOG.md`
-- `docs/ai/TASKS.md`
+- `README.md`
 - `docs/ai/WORKLOG.md`
-- `scripts/build_module.py`
-- `scripts/sync_upstream_app_modules.py`
-- `scripts/validate_app_sources.py`
-- `scripts/validate_module_integrity.py`
-- `scripts/validate_repository.py`
-- `tests/test_app_source_conversion.py`
-- `tests/test_protected_rule_compiler.py`
 
 ## 影响的模块层
 
 - Other
 - README/docs
-- Remotes
-- Rewrite/Sources
-- Scripts/maintenance
 
 ## 可能影响的 App
 
 - YouTube
 - 知乎
 - Bilibili
-- 微博
-- 饿了么
-- 高德地图
+- 京东
+- 美团
+- 网易云音乐
 
 ## 风险判断
 
-- 是否涉及脚本：是
+- 是否涉及脚本：否
 - 是否涉及 MITM：是
 - 是否涉及 Body Rewrite：是
-- 是否涉及远程规则源：是
+- 是否涉及远程规则源：否
 - 是否需要测试 YouTube：是
 - 是否需要测试知乎：是
-- 是否需要测试登录/支付/验证码：是
+- 是否需要测试登录/支付/验证码：按需
 
 ## 回滚建议
 
